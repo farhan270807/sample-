@@ -1,0 +1,1801 @@
+order_id,order_date,customer_id,city,category,product,quantity,unit_price,discount_pct,revenue,returned,channel,payment_method
+ORD10089,2025-01-02,CUST1388,Mumbai,Home & Kitchen,Mixer Grinder,2,2800,0.15,4760.0,False,Store,Debit Card
+ORD11676,2025-01-02,CUST1020,Mumbai,Fashion,Casual Shirt,1,900,0.1,810.0,False,Website,Credit Card
+ORD11341,2025-01-03,CUST1299,Kolkata,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,Credit Card
+ORD10202,2025-01-04,CUST1261,Chennai,Fashion,Sneakers,1,2100,0.1,1890.0,False,Store,UPI
+ORD10332,2025-01-04,CUST1178,Delhi,Beauty,Hair Dryer,4,1700,0.05,6460.0,False,Mobile App,Cash on Delivery
+ORD11468,2025-01-05,CUST1150,Chennai,Beauty,Skincare Kit,1,1250,0.1,1125.0,False,Store,UPI
+ORD10151,2025-01-05,CUST1239,Hyderabad,Home & Kitchen,Water Bottle,2,500,0.1,0.0,True,Mobile App,Credit Card
+ORD11156,2025-01-05,CUST1085,Pune,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Mobile App,UPI
+ORD10030,2025-01-05,CUST1286,Delhi,Home & Kitchen,Bedsheet Set,3,1100,0.15,2805.0,False,Website,UPI
+ORD10294,2025-01-06,CUST1136,Hyderabad,Electronics,Bluetooth Speaker,3,2400,0.15,6120.0,False,Website,Cash on Delivery
+ORD10564,2025-01-06,CUST1056,Chennai,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,Credit Card
+ORD10475,2025-01-07,CUST1222,Delhi,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Mobile App,UPI
+ORD10499,2025-01-07,CUST1212,Kolkata,Electronics,Smart Watch,1,3200,0.05,3040.0,False,Store,Credit Card
+ORD10807,2025-01-07,CUST1198,Bengaluru,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Mobile App,Debit Card
+ORD11672,2025-01-07,CUST1343,Pune,Home & Kitchen,Bedsheet Set,1,1100,0.05,0.0,True,Store,Cash on Delivery
+ORD10978,2025-01-08,CUST1280,Pune,Home & Kitchen,Water Bottle,4,500,0.05,1900.0,False,Website,UPI
+ORD10051,2025-01-09,CUST1020,Kolkata,Sports,Yoga Mat,2,750,0.0,1500.0,False,Website,Debit Card
+ORD11063,2025-01-09,CUST1386,Delhi,Sports,Yoga Mat,1,750,0.0,0.0,True,Website,Credit Card
+ORD11310,2025-01-09,CUST1202,Mumbai,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Website,Cash on Delivery
+ORD10817,2025-01-10,CUST1346,Hyderabad,Electronics,Smart Watch,1,3200,0.2,2560.0,False,Mobile App,UPI
+ORD10071,2025-01-10,CUST1184,Pune,Fashion,Casual Shirt,2,900,0.1,1620.0,False,Mobile App,UPI
+ORD10638,2025-01-11,CUST1369,Chennai,Home & Kitchen,Bedsheet Set,2,1100,0.15,1870.0,False,Website,Credit Card
+ORD10606,2025-01-11,CUST1003,Chennai,Fashion,Backpack,1,1300,0.05,1235.0,False,Website,Credit Card
+ORD10469,2025-01-11,CUST1261,Bengaluru,Beauty,Face Serum,1,650,0.15,552.5,False,Website,Credit Card
+ORD11744,2025-01-11,CUST1383,Mumbai,Beauty,Face Serum,2,650,0.0,1300.0,False,Store,Debit Card
+ORD10360,2025-01-12,CUST1065,Chennai,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,UPI
+ORD11652,2025-01-13,CUST1297,Chennai,Sports,Cricket Kit,2,2600,0.05,4940.0,False,Store,UPI
+ORD11266,2025-01-13,CUST1105,Chennai,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Website,Cash on Delivery
+ORD10220,2025-01-13,CUST1119,Kolkata,Beauty,Skincare Kit,1,1250,0.1,1125.0,False,Store,Cash on Delivery
+ORD11106,2025-01-13,CUST1009,Pune,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Store,Credit Card
+ORD10868,2025-01-14,CUST1423,Mumbai,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Mobile App,Credit Card
+ORD10560,2025-01-14,CUST1405,Bengaluru,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Store,Cash on Delivery
+ORD10743,2025-01-15,CUST1283,Pune,Fashion,Casual Shirt,2,900,0.15,1530.0,False,Website,Debit Card
+ORD10568,2025-01-15,CUST1085,Hyderabad,Sports,Cricket Kit,1,2600,0.05,0.0,True,Store,Credit Card
+ORD10024,2025-01-16,CUST1171,Bengaluru,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Store,UPI
+ORD11750,2025-01-16,CUST1351,Mumbai,Fashion,Sneakers,1,2100,0.0,2100.0,False,Website,Credit Card
+ORD11109,2025-01-18,CUST1224,Pune,Fashion,Casual Shirt,1,900,0.05,855.0,False,Mobile App,Cash on Delivery
+ORD11297,2025-01-18,CUST1025,Bengaluru,Sports,Cricket Kit,1,2600,0.0,2600.0,False,Mobile App,Debit Card
+ORD10308,2025-01-18,CUST1250,Pune,Electronics,Smart Watch,1,3200,0.05,3040.0,False,Website,Credit Card
+ORD11689,2025-01-18,CUST1128,Delhi,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Mobile App,UPI
+ORD11194,2025-01-19,CUST1231,Bengaluru,Fashion,Sneakers,2,2100,0.1,3780.0,False,Store,UPI
+ORD10399,2025-01-19,CUST1259,Chennai,Electronics,Wireless Earbuds,2,1800,0.15,3060.0,False,Website,UPI
+ORD11137,2025-01-19,CUST1428,Bengaluru,Fashion,Sneakers,2,2100,0.05,3990.0,False,Website,Credit Card
+ORD10845,2025-01-20,CUST1132,Kolkata,Sports,Dumbbells,1,1500,0.0,1500.0,False,Mobile App,UPI
+ORD11454,2025-01-20,CUST1167,Pune,Fashion,Backpack,1,1300,0.2,1040.0,False,Mobile App,Credit Card
+ORD10595,2025-01-21,CUST1285,Kolkata,Fashion,Sneakers,3,2100,0.05,5985.0,False,Website,Cash on Delivery
+ORD10895,2025-01-21,CUST1389,Kolkata,Home & Kitchen,Bedsheet Set,2,1100,0.1,1980.0,False,Website,UPI
+ORD10222,2025-01-22,CUST1185,Kolkata,Beauty,Face Serum,2,650,0.1,1170.0,False,Mobile App,Credit Card
+ORD11521,2025-01-22,CUST1220,Hyderabad,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Mobile App,Cash on Delivery
+ORD10025,2025-01-23,CUST1324,Kolkata,Beauty,Face Serum,1,650,0.0,650.0,False,Website,UPI
+ORD10964,2025-01-23,CUST1153,Pune,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Mobile App,Debit Card
+ORD11251,2025-01-24,CUST1173,Bengaluru,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Mobile App,Cash on Delivery
+ORD11008,2025-01-24,CUST1071,Bengaluru,Fashion,Sneakers,2,2100,0.15,3570.0,False,Mobile App,Debit Card
+ORD10951,2025-01-26,CUST1008,Kolkata,Sports,Dumbbells,1,1500,0.1,1350.0,False,Mobile App,UPI
+ORD10228,2025-01-26,CUST1419,Mumbai,Fashion,Backpack,1,1300,0.1,1170.0,False,Mobile App,Credit Card
+ORD10310,2025-01-26,CUST1170,Bengaluru,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Mobile App,Cash on Delivery
+ORD11779,2025-01-26,CUST1087,Chennai,Sports,Cricket Kit,1,2600,0.0,2600.0,False,Store,UPI
+ORD11174,2025-01-27,CUST1440,Hyderabad,Home & Kitchen,Water Bottle,3,500,0.15,1275.0,False,Mobile App,Debit Card
+ORD11278,2025-01-27,CUST1116,Delhi,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Mobile App,Debit Card
+ORD10412,2025-01-27,CUST1246,Mumbai,Fashion,Casual Shirt,1,900,0.1,810.0,False,Mobile App,Cash on Delivery
+ORD11227,2025-01-27,CUST1293,Hyderabad,Beauty,Hair Dryer,1,1700,0.05,1615.0,False,Store,UPI
+ORD10615,2025-01-28,CUST1054,Pune,Sports,Cricket Kit,1,2600,0.15,2210.0,False,Store,UPI
+ORD10694,2025-01-29,CUST1061,Mumbai,Fashion,Sneakers,4,2100,0.1,7560.0,False,Website,UPI
+ORD10790,2025-01-29,CUST1158,Pune,Electronics,Bluetooth Speaker,2,2400,0.05,4560.0,False,Mobile App,Credit Card
+ORD10605,2025-01-29,CUST1182,Hyderabad,Beauty,Skincare Kit,1,1250,0.15,1062.5,False,Website,UPI
+ORD10181,2025-01-29,CUST1067,Mumbai,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Store,Credit Card
+ORD11464,2025-01-30,CUST1352,Pune,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,UPI
+ORD10809,2025-01-30,CUST1353,Kolkata,Beauty,Hair Dryer,1,1700,0.1,1530.0,False,Mobile App,Credit Card
+ORD11294,2025-01-31,CUST1139,Delhi,Beauty,Hair Dryer,1,1700,0.1,1530.0,False,Website,Credit Card
+ORD10672,2025-01-31,CUST1267,Pune,Fashion,Backpack,1,1300,0.2,0.0,True,Mobile App,Debit Card
+ORD10052,2025-01-31,CUST1307,Kolkata,Sports,Yoga Mat,2,750,0.1,1350.0,False,Website,UPI
+ORD11496,2025-02-01,CUST1184,Hyderabad,Electronics,Smart Watch,2,3200,0.0,6400.0,False,Mobile App,UPI
+ORD11025,2025-02-01,CUST1350,Bengaluru,Sports,Yoga Mat,3,750,0.05,2137.5,False,Mobile App,UPI
+ORD10709,2025-02-01,CUST1312,Delhi,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Mobile App,Cash on Delivery
+ORD11146,2025-02-02,CUST1096,Chennai,Sports,Yoga Mat,2,750,0.1,1350.0,False,Mobile App,UPI
+ORD11582,2025-02-04,CUST1160,Pune,Fashion,Casual Shirt,1,900,0.1,810.0,False,Website,Credit Card
+ORD11466,2025-02-04,CUST1339,Hyderabad,Home & Kitchen,Mixer Grinder,2,2800,0.0,0.0,True,Mobile App,Debit Card
+ORD11643,2025-02-04,CUST1371,Hyderabad,Electronics,Wireless Earbuds,1,1800,0.15,1530.0,False,Website,Debit Card
+ORD10227,2025-02-05,CUST1347,Bengaluru,Electronics,Smart Watch,1,3200,0.05,3040.0,False,Store,Credit Card
+ORD10776,2025-02-06,CUST1380,Pune,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Mobile App,UPI
+ORD11306,2025-02-08,CUST1313,Hyderabad,Fashion,Casual Shirt,4,900,0.1,3240.0,False,Store,UPI
+ORD10347,2025-02-08,CUST1070,Hyderabad,Sports,Dumbbells,1,1500,0.15,1275.0,False,Mobile App,UPI
+ORD11351,2025-02-09,CUST1238,Pune,Fashion,Casual Shirt,2,900,0.0,1800.0,False,Website,UPI
+ORD10633,2025-02-09,CUST1327,Bengaluru,Home & Kitchen,Water Bottle,2,500,0.0,1000.0,False,Website,UPI
+ORD11648,2025-02-09,CUST1072,Kolkata,Fashion,Sneakers,1,2100,0.2,1680.0,False,Website,UPI
+ORD11646,2025-02-10,CUST1041,Pune,Electronics,Wireless Earbuds,2,1800,0.0,3600.0,False,Website,UPI
+ORD11695,2025-02-10,CUST1075,Kolkata,Sports,Yoga Mat,3,750,0.0,2250.0,False,Store,Debit Card
+ORD10167,2025-02-10,CUST1109,Kolkata,Electronics,Wireless Earbuds,2,1800,0.05,3420.0,False,Store,Cash on Delivery
+ORD10613,2025-02-10,CUST1285,Chennai,Home & Kitchen,Mixer Grinder,3,2800,0.15,7140.0,False,Website,Cash on Delivery
+ORD10592,2025-02-11,CUST1288,Bengaluru,Fashion,Sneakers,1,2100,0.15,1785.0,False,Store,Debit Card
+ORD10623,2025-02-11,CUST1346,Bengaluru,Electronics,Smart Watch,2,3200,0.15,5440.0,False,Website,UPI
+ORD10119,2025-02-12,CUST1337,Chennai,Fashion,Sneakers,2,2100,0.15,3570.0,False,Mobile App,UPI
+ORD10297,2025-02-12,CUST1345,Bengaluru,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Mobile App,UPI
+ORD11216,2025-02-12,CUST1410,Delhi,Sports,Dumbbells,1,1500,0.05,1425.0,False,Website,UPI
+ORD10923,2025-02-13,CUST1278,Chennai,Sports,Yoga Mat,1,750,0.05,712.5,False,Store,UPI
+ORD10461,2025-02-13,CUST1343,Hyderabad,Electronics,Bluetooth Speaker,1,2400,0.05,2280.0,False,Website,Cash on Delivery
+ORD11563,2025-02-13,CUST1187,Hyderabad,Fashion,Sneakers,1,2100,0.0,2100.0,False,Website,Cash on Delivery
+ORD10134,2025-02-14,CUST1243,Chennai,Sports,Yoga Mat,1,750,0.1,0.0,True,Store,Credit Card
+ORD10816,2025-02-15,CUST1065,Kolkata,Fashion,Backpack,1,1300,0.0,1300.0,False,Website,UPI
+ORD11037,2025-02-17,CUST1336,Hyderabad,Fashion,Sneakers,2,2100,0.2,3360.0,False,Mobile App,UPI
+ORD10630,2025-02-17,CUST1346,Bengaluru,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Store,Debit Card
+ORD10761,2025-02-17,CUST1310,Delhi,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Mobile App,UPI
+ORD10170,2025-02-18,CUST1228,Mumbai,Fashion,Casual Shirt,3,900,0.0,2700.0,False,Mobile App,UPI
+ORD11215,2025-02-18,CUST1288,Hyderabad,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Store,UPI
+ORD10385,2025-02-18,CUST1004,Pune,Beauty,Skincare Kit,3,1250,0.15,3187.5,False,Mobile App,UPI
+ORD11727,2025-02-19,CUST1163,Pune,Sports,Cricket Kit,1,2600,0.1,2340.0,False,Mobile App,Cash on Delivery
+ORD11747,2025-02-19,CUST1117,Mumbai,Beauty,Face Serum,2,650,0.0,0.0,True,Website,Debit Card
+ORD10123,2025-02-20,CUST1065,Delhi,Fashion,Sneakers,1,2100,0.0,2100.0,False,Mobile App,Credit Card
+ORD10288,2025-02-20,CUST1141,Delhi,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Mobile App,Credit Card
+ORD10864,2025-02-20,CUST1298,Chennai,Beauty,Hair Dryer,2,1700,0.15,2890.0,False,Mobile App,Credit Card
+ORD11479,2025-02-20,CUST1282,Hyderabad,Fashion,Backpack,1,1300,0.0,1300.0,False,Website,UPI
+ORD10681,2025-02-21,CUST1215,Bengaluru,Beauty,Face Serum,2,650,0.1,1170.0,False,Store,UPI
+ORD10357,2025-02-22,CUST1186,Chennai,Fashion,Backpack,1,1300,0.05,1235.0,False,Mobile App,Cash on Delivery
+ORD10850,2025-02-22,CUST1440,Bengaluru,Home & Kitchen,Bedsheet Set,2,1100,0.1,1980.0,False,Mobile App,UPI
+ORD11666,2025-02-23,CUST1061,Pune,Electronics,Wireless Earbuds,2,1800,0.2,2880.0,False,Store,UPI
+ORD11208,2025-02-24,CUST1162,Delhi,Electronics,Smart Watch,3,3200,0.05,9120.0,False,Website,Debit Card
+ORD11647,2025-02-26,CUST1064,Mumbai,Electronics,Smart Watch,4,3200,0.0,12800.0,False,Website,UPI
+ORD10086,2025-02-27,CUST1397,Chennai,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Mobile App,Cash on Delivery
+ORD10528,2025-02-27,CUST1139,Hyderabad,Electronics,Bluetooth Speaker,4,2400,0.1,8640.0,False,Website,UPI
+ORD11123,2025-02-27,CUST1386,Mumbai,Sports,Yoga Mat,2,750,0.1,1350.0,False,Mobile App,Debit Card
+ORD11502,2025-02-27,CUST1255,Hyderabad,Fashion,Backpack,3,1300,0.0,3900.0,False,Mobile App,UPI
+ORD10820,2025-02-28,CUST1315,Bengaluru,Electronics,Bluetooth Speaker,1,2400,0.05,2280.0,False,Store,UPI
+ORD11706,2025-02-28,CUST1069,Delhi,Beauty,Face Serum,1,650,0.0,650.0,False,Mobile App,Debit Card
+ORD10287,2025-02-28,CUST1097,Chennai,Fashion,Casual Shirt,4,900,0.1,3240.0,False,Website,UPI
+ORD10414,2025-03-01,CUST1145,Hyderabad,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Store,Cash on Delivery
+ORD10048,2025-03-02,CUST1428,Kolkata,Fashion,Backpack,1,1300,0.1,1170.0,False,Mobile App,Credit Card
+ORD10180,2025-03-02,CUST1173,Mumbai,Electronics,Wireless Earbuds,1,1800,0.2,1440.0,False,Store,Cash on Delivery
+ORD10206,2025-03-02,CUST1182,Mumbai,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Website,Debit Card
+ORD10056,2025-03-02,CUST1045,Pune,Electronics,Bluetooth Speaker,2,2400,0.0,4800.0,False,Store,Credit Card
+ORD10159,2025-03-02,CUST1239,Mumbai,Beauty,Hair Dryer,1,1700,0.2,1360.0,False,Store,UPI
+ORD10690,2025-03-03,CUST1218,Bengaluru,Fashion,Sneakers,1,2100,0.2,1680.0,False,Website,Credit Card
+ORD10408,2025-03-03,CUST1072,Pune,Fashion,Casual Shirt,1,900,0.0,900.0,False,Website,Credit Card
+ORD10001,2025-03-04,CUST1237,Kolkata,Fashion,Backpack,3,1300,0.1,3510.0,False,Mobile App,Debit Card
+ORD10956,2025-03-04,CUST1038,Bengaluru,Sports,Yoga Mat,1,750,0.1,675.0,False,Website,UPI
+ORD10114,2025-03-04,CUST1061,Chennai,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Mobile App,Cash on Delivery
+ORD10128,2025-03-05,CUST1336,Delhi,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Store,Credit Card
+ORD10984,2025-03-05,CUST1309,Pune,Fashion,Backpack,1,1300,0.0,1300.0,False,Website,UPI
+ORD10103,2025-03-05,CUST1202,Pune,Home & Kitchen,Bedsheet Set,2,1100,0.0,0.0,True,Website,Credit Card
+ORD10901,2025-03-05,CUST1450,Chennai,Fashion,Sneakers,1,2100,0.2,1680.0,False,Mobile App,UPI
+ORD10003,2025-03-06,CUST1316,Chennai,Electronics,Smart Watch,2,3200,0.1,5760.0,False,Store,Cash on Delivery
+ORD11441,2025-03-08,CUST1011,Delhi,Electronics,Smart Watch,3,3200,0.0,9600.0,False,Website,Debit Card
+ORD10062,2025-03-08,CUST1278,Chennai,Home & Kitchen,Water Bottle,2,500,0.1,900.0,False,Mobile App,Credit Card
+ORD10803,2025-03-09,CUST1280,Mumbai,Electronics,Smart Watch,3,3200,0.1,8640.0,False,Mobile App,Debit Card
+ORD11678,2025-03-09,CUST1360,Delhi,Fashion,Backpack,1,1300,0.05,1235.0,False,Store,Credit Card
+ORD10492,2025-03-11,CUST1317,Hyderabad,Sports,Yoga Mat,1,750,0.1,675.0,False,Mobile App,UPI
+ORD11283,2025-03-11,CUST1050,Kolkata,Fashion,Backpack,1,1300,0.15,1105.0,False,Website,UPI
+ORD10146,2025-03-11,CUST1030,Kolkata,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Store,Credit Card
+ORD11097,2025-03-11,CUST1223,Delhi,Electronics,Smart Watch,1,3200,0.2,2560.0,False,Mobile App,UPI
+ORD11555,2025-03-12,CUST1358,Hyderabad,Sports,Yoga Mat,2,750,0.05,1425.0,False,Mobile App,UPI
+ORD11687,2025-03-13,CUST1436,Chennai,Sports,Cricket Kit,1,2600,0.1,2340.0,False,Mobile App,Credit Card
+ORD10795,2025-03-13,CUST1190,Kolkata,Fashion,Backpack,1,1300,0.05,1235.0,False,Mobile App,Credit Card
+ORD11061,2025-03-14,CUST1313,Delhi,Electronics,Wireless Earbuds,2,1800,0.1,3240.0,False,Store,UPI
+ORD11165,2025-03-15,CUST1364,Chennai,Home & Kitchen,Mixer Grinder,1,2800,0.2,2240.0,False,Mobile App,UPI
+ORD11200,2025-03-15,CUST1365,Chennai,Home & Kitchen,Bedsheet Set,1,1100,0.05,1045.0,False,Mobile App,Credit Card
+ORD10549,2025-03-15,CUST1067,Pune,Sports,Dumbbells,1,1500,0.0,1500.0,False,Website,Debit Card
+ORD10489,2025-03-15,CUST1312,Delhi,Home & Kitchen,Water Bottle,2,500,0.15,850.0,False,Mobile App,Credit Card
+ORD10137,2025-03-15,CUST1138,Bengaluru,Fashion,Sneakers,1,2100,0.1,1890.0,False,Mobile App,UPI
+ORD11696,2025-03-16,CUST1430,Delhi,Electronics,Wireless Earbuds,2,1800,0.05,3420.0,False,Mobile App,UPI
+ORD10867,2025-03-17,CUST1122,Pune,Sports,Yoga Mat,1,750,0.1,675.0,False,Mobile App,Debit Card
+ORD11649,2025-03-17,CUST1330,Delhi,Fashion,Sneakers,1,2100,0.0,2100.0,False,Website,Cash on Delivery
+ORD10698,2025-03-17,CUST1245,Chennai,Home & Kitchen,Bedsheet Set,3,1100,0.1,2970.0,False,Website,Debit Card
+ORD10320,2025-03-18,CUST1108,Bengaluru,Sports,Cricket Kit,1,2600,0.1,0.0,True,Mobile App,UPI
+ORD11092,2025-03-18,CUST1335,Mumbai,Fashion,Casual Shirt,1,900,0.05,855.0,False,Mobile App,UPI
+ORD11143,2025-03-18,CUST1015,Kolkata,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Website,Debit Card
+ORD11537,2025-03-18,CUST1404,Pune,Fashion,Backpack,2,1300,0.1,2340.0,False,Mobile App,Debit Card
+ORD11512,2025-03-19,CUST1118,Chennai,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Mobile App,UPI
+ORD11578,2025-03-19,CUST1351,Delhi,Fashion,Sneakers,1,2100,0.2,1680.0,False,Mobile App,Credit Card
+ORD11317,2025-03-19,CUST1180,Delhi,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Website,UPI
+ORD10094,2025-03-19,CUST1211,Delhi,Fashion,Sneakers,1,2100,0.05,1995.0,False,Website,UPI
+ORD11756,2025-03-19,CUST1157,Bengaluru,Beauty,Hair Dryer,2,1700,0.15,2890.0,False,Store,Cash on Delivery
+ORD11711,2025-03-19,CUST1438,Bengaluru,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Mobile App,UPI
+ORD11148,2025-03-20,CUST1281,Hyderabad,Home & Kitchen,Water Bottle,2,500,0.0,1000.0,False,Mobile App,Cash on Delivery
+ORD11777,2025-03-20,CUST1417,Bengaluru,Electronics,Wireless Earbuds,2,1800,0.05,3420.0,False,Website,UPI
+ORD10299,2025-03-21,CUST1048,Hyderabad,Beauty,Face Serum,4,650,0.0,2600.0,False,Mobile App,Debit Card
+ORD10881,2025-03-21,CUST1442,Kolkata,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Mobile App,UPI
+ORD11509,2025-03-22,CUST1429,Pune,Fashion,Casual Shirt,1,900,0.2,720.0,False,Mobile App,UPI
+ORD11406,2025-03-22,CUST1069,Mumbai,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Website,Credit Card
+ORD11224,2025-03-23,CUST1305,Kolkata,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Website,UPI
+ORD10887,2025-03-23,CUST1224,Delhi,Fashion,Casual Shirt,1,900,0.1,810.0,False,Mobile App,UPI
+ORD11418,2025-03-24,CUST1124,Bengaluru,Fashion,Casual Shirt,1,900,0.0,900.0,False,Website,UPI
+ORD10032,2025-03-25,CUST1239,Bengaluru,Fashion,Sneakers,2,2100,0.15,3570.0,False,Website,Debit Card
+ORD11729,2025-03-25,CUST1036,Hyderabad,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Website,UPI
+ORD11584,2025-03-25,CUST1155,Kolkata,Fashion,Casual Shirt,1,900,0.1,810.0,False,Website,Cash on Delivery
+ORD11564,2025-03-25,CUST1112,Pune,Electronics,Smart Watch,2,3200,0.05,6080.0,False,Website,UPI
+ORD11385,2025-03-26,CUST1380,Mumbai,Fashion,Backpack,3,1300,0.0,3900.0,False,Website,Debit Card
+ORD11423,2025-03-26,CUST1224,Bengaluru,Fashion,Backpack,2,1300,0.0,2600.0,False,Mobile App,Credit Card
+ORD10855,2025-03-26,CUST1106,Pune,Sports,Yoga Mat,1,750,0.0,0.0,True,Store,Cash on Delivery
+ORD10283,2025-03-27,CUST1243,Kolkata,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Mobile App,UPI
+ORD10915,2025-03-28,CUST1012,Kolkata,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Mobile App,UPI
+ORD11726,2025-03-28,CUST1183,Hyderabad,Beauty,Face Serum,1,650,0.1,585.0,False,Website,UPI
+ORD10440,2025-03-28,CUST1382,Bengaluru,Sports,Dumbbells,3,1500,0.1,4050.0,False,Mobile App,Debit Card
+ORD11460,2025-03-28,CUST1075,Kolkata,Beauty,Hair Dryer,1,1700,0.0,1700.0,False,Mobile App,UPI
+ORD11692,2025-03-28,CUST1444,Kolkata,Home & Kitchen,Water Bottle,2,500,0.0,1000.0,False,Mobile App,Credit Card
+ORD11642,2025-03-29,CUST1429,Mumbai,Electronics,Smart Watch,2,3200,0.15,5440.0,False,Website,Cash on Delivery
+ORD10518,2025-03-29,CUST1001,Mumbai,Beauty,Hair Dryer,2,1700,0.15,2890.0,False,Website,UPI
+ORD11621,2025-03-29,CUST1296,Delhi,Home & Kitchen,Mixer Grinder,2,2800,0.1,5040.0,False,Mobile App,UPI
+ORD10361,2025-03-29,CUST1149,Bengaluru,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Website,Cash on Delivery
+ORD11609,2025-03-30,CUST1218,Bengaluru,Sports,Cricket Kit,1,2600,0.1,2340.0,False,Store,UPI
+ORD11166,2025-03-30,CUST1337,Mumbai,Fashion,Backpack,1,1300,0.1,1170.0,False,Mobile App,UPI
+ORD10986,2025-03-30,CUST1296,Chennai,Electronics,Wireless Earbuds,1,1800,0.1,0.0,True,Website,UPI
+ORD10398,2025-03-31,CUST1342,Bengaluru,Fashion,Backpack,1,1300,0.05,1235.0,False,Mobile App,UPI
+ORD10754,2025-03-31,CUST1093,Bengaluru,Sports,Dumbbells,1,1500,0.0,1500.0,False,Mobile App,Credit Card
+ORD10535,2025-03-31,CUST1423,Delhi,Sports,Dumbbells,1,1500,0.0,1500.0,False,Website,Debit Card
+ORD10821,2025-04-01,CUST1420,Pune,Fashion,Sneakers,1,2100,0.2,1680.0,False,Mobile App,Credit Card
+ORD10260,2025-04-01,CUST1103,Bengaluru,Beauty,Face Serum,1,650,0.05,617.5,False,Website,UPI
+ORD10045,2025-04-01,CUST1415,Delhi,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Mobile App,Credit Card
+ORD10631,2025-04-01,CUST1068,Kolkata,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Website,Debit Card
+ORD10060,2025-04-01,CUST1354,Pune,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Mobile App,UPI
+ORD11081,2025-04-01,CUST1437,Chennai,Sports,Yoga Mat,1,750,0.0,750.0,False,Mobile App,UPI
+ORD11382,2025-04-02,CUST1171,Chennai,Fashion,Sneakers,1,2100,0.05,1995.0,False,Website,Debit Card
+ORD10476,2025-04-02,CUST1023,Bengaluru,Electronics,Wireless Earbuds,1,1800,0.0,0.0,True,Mobile App,Credit Card
+ORD10947,2025-04-03,CUST1097,Chennai,Sports,Dumbbells,2,1500,0.2,2400.0,False,Website,Cash on Delivery
+ORD11243,2025-04-03,CUST1363,Bengaluru,Fashion,Casual Shirt,2,900,0.1,1620.0,False,Mobile App,Credit Card
+ORD11587,2025-04-03,CUST1090,Chennai,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Mobile App,Debit Card
+ORD10692,2025-04-03,CUST1377,Chennai,Beauty,Skincare Kit,1,1250,0.15,1062.5,False,Store,Debit Card
+ORD10405,2025-04-03,CUST1109,Bengaluru,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Website,UPI
+ORD10833,2025-04-04,CUST1323,Kolkata,Sports,Cricket Kit,2,2600,0.05,4940.0,False,Website,Debit Card
+ORD11190,2025-04-04,CUST1183,Chennai,Beauty,Face Serum,1,650,0.2,520.0,False,Website,UPI
+ORD10292,2025-04-04,CUST1139,Hyderabad,Home & Kitchen,Water Bottle,2,500,0.05,950.0,False,Mobile App,Debit Card
+ORD10925,2025-04-04,CUST1293,Chennai,Beauty,Face Serum,3,650,0.15,1657.5,False,Store,Debit Card
+ORD11187,2025-04-04,CUST1190,Pune,Sports,Dumbbells,1,1500,0.2,1200.0,False,Website,UPI
+ORD11271,2025-04-06,CUST1356,Kolkata,Home & Kitchen,Mixer Grinder,1,2800,0.05,2660.0,False,Store,Debit Card
+ORD10444,2025-04-06,CUST1110,Delhi,Fashion,Casual Shirt,1,900,0.2,720.0,False,Store,Credit Card
+ORD10319,2025-04-07,CUST1423,Chennai,Fashion,Sneakers,4,2100,0.0,8400.0,False,Mobile App,Credit Card
+ORD11355,2025-04-07,CUST1049,Pune,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Website,Debit Card
+ORD11733,2025-04-07,CUST1086,Delhi,Fashion,Backpack,1,1300,0.15,1105.0,False,Mobile App,Credit Card
+ORD10993,2025-04-08,CUST1328,Chennai,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Mobile App,Credit Card
+ORD10046,2025-04-08,CUST1328,Chennai,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Mobile App,Debit Card
+ORD10049,2025-04-08,CUST1122,Delhi,Sports,Cricket Kit,2,2600,0.2,4160.0,False,Mobile App,UPI
+ORD11605,2025-04-08,CUST1290,Chennai,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Mobile App,Cash on Delivery
+ORD10244,2025-04-08,CUST1137,Kolkata,Sports,Dumbbells,1,1500,0.15,0.0,True,Store,UPI
+ORD10204,2025-04-09,CUST1254,Chennai,Beauty,Hair Dryer,1,1700,0.0,1700.0,False,Mobile App,Cash on Delivery
+ORD10375,2025-04-09,CUST1060,Bengaluru,Home & Kitchen,Mixer Grinder,1,2800,0.05,2660.0,False,Store,UPI
+ORD11638,2025-04-09,CUST1341,Bengaluru,Electronics,Wireless Earbuds,2,1800,0.05,0.0,True,Mobile App,Debit Card
+ORD11397,2025-04-09,CUST1402,Kolkata,Beauty,Skincare Kit,1,1250,0.1,1125.0,False,Mobile App,Credit Card
+ORD10016,2025-04-09,CUST1081,Mumbai,Home & Kitchen,Water Bottle,1,500,0.05,0.0,True,Website,UPI
+ORD10917,2025-04-09,CUST1129,Pune,Fashion,Casual Shirt,1,900,0.15,765.0,False,Mobile App,Cash on Delivery
+ORD11203,2025-04-09,CUST1334,Delhi,Electronics,Wireless Earbuds,2,1800,0.1,3240.0,False,Store,Debit Card
+ORD10843,2025-04-09,CUST1061,Chennai,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Website,UPI
+ORD10448,2025-04-09,CUST1282,Delhi,Fashion,Backpack,2,1300,0.0,2600.0,False,Mobile App,Debit Card
+ORD11681,2025-04-10,CUST1091,Chennai,Electronics,Bluetooth Speaker,1,2400,0.15,2040.0,False,Store,UPI
+ORD11362,2025-04-10,CUST1037,Mumbai,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Mobile App,Cash on Delivery
+ORD10614,2025-04-10,CUST1205,Bengaluru,Home & Kitchen,Bedsheet Set,3,1100,0.0,3300.0,False,Website,Credit Card
+ORD10842,2025-04-11,CUST1095,Delhi,Home & Kitchen,Bedsheet Set,2,1100,0.05,2090.0,False,Website,Cash on Delivery
+ORD11005,2025-04-11,CUST1021,Mumbai,Fashion,Sneakers,1,2100,0.15,1785.0,False,Website,Debit Card
+ORD10569,2025-04-11,CUST1208,Bengaluru,Fashion,Sneakers,4,2100,0.0,8400.0,False,Website,Debit Card
+ORD11543,2025-04-11,CUST1388,Kolkata,Home & Kitchen,Mixer Grinder,2,2800,0.1,5040.0,False,Website,Cash on Delivery
+ORD11404,2025-04-12,CUST1204,Delhi,Fashion,Casual Shirt,1,900,0.1,810.0,False,Website,Cash on Delivery
+ORD10371,2025-04-13,CUST1418,Mumbai,Sports,Dumbbells,1,1500,0.1,1350.0,False,Website,UPI
+ORD11639,2025-04-13,CUST1300,Hyderabad,Beauty,Hair Dryer,3,1700,0.0,5100.0,False,Mobile App,UPI
+ORD11111,2025-04-13,CUST1352,Bengaluru,Sports,Dumbbells,2,1500,0.0,3000.0,False,Website,Credit Card
+ORD11054,2025-04-13,CUST1261,Pune,Home & Kitchen,Water Bottle,2,500,0.0,1000.0,False,Website,UPI
+ORD11771,2025-04-14,CUST1290,Chennai,Home & Kitchen,Water Bottle,2,500,0.1,900.0,False,Mobile App,Debit Card
+ORD11410,2025-04-16,CUST1235,Hyderabad,Electronics,Bluetooth Speaker,1,2400,0.05,2280.0,False,Mobile App,UPI
+ORD10471,2025-04-16,CUST1192,Delhi,Fashion,Backpack,1,1300,0.0,0.0,True,Mobile App,UPI
+ORD10258,2025-04-16,CUST1444,Bengaluru,Fashion,Backpack,1,1300,0.0,1300.0,False,Mobile App,UPI
+ORD11083,2025-04-16,CUST1171,Bengaluru,Home & Kitchen,Mixer Grinder,1,2800,0.05,2660.0,False,Store,Cash on Delivery
+ORD10703,2025-04-16,CUST1125,Chennai,Beauty,Hair Dryer,2,1700,0.0,3400.0,False,Mobile App,Credit Card
+ORD10018,2025-04-16,CUST1303,Mumbai,Fashion,Backpack,2,1300,0.0,2600.0,False,Store,Credit Card
+ORD10771,2025-04-17,CUST1383,Pune,Home & Kitchen,Bedsheet Set,1,1100,0.1,990.0,False,Mobile App,Credit Card
+ORD10512,2025-04-17,CUST1197,Bengaluru,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Website,UPI
+ORD10097,2025-04-18,CUST1310,Delhi,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Website,Cash on Delivery
+ORD10304,2025-04-18,CUST1118,Delhi,Beauty,Skincare Kit,1,1250,0.1,1125.0,False,Store,Debit Card
+ORD10929,2025-04-18,CUST1450,Kolkata,Electronics,Bluetooth Speaker,4,2400,0.0,9600.0,False,Store,Credit Card
+ORD10061,2025-04-18,CUST1135,Chennai,Electronics,Smart Watch,2,3200,0.0,0.0,True,Mobile App,UPI
+ORD10652,2025-04-19,CUST1343,Kolkata,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Mobile App,Credit Card
+ORD11693,2025-04-19,CUST1385,Kolkata,Sports,Dumbbells,1,1500,0.15,1275.0,False,Website,UPI
+ORD11577,2025-04-20,CUST1340,Pune,Beauty,Face Serum,2,650,0.0,1300.0,False,Website,Debit Card
+ORD11185,2025-04-20,CUST1401,Delhi,Electronics,Wireless Earbuds,1,1800,0.2,1440.0,False,Website,Debit Card
+ORD11748,2025-04-21,CUST1070,Bengaluru,Sports,Yoga Mat,4,750,0.15,2550.0,False,Store,Debit Card
+ORD11558,2025-04-21,CUST1345,Chennai,Fashion,Casual Shirt,2,900,0.0,1800.0,False,Website,UPI
+ORD11774,2025-04-21,CUST1413,Delhi,Electronics,Bluetooth Speaker,1,2400,0.05,2280.0,False,Website,Debit Card
+ORD10911,2025-04-22,CUST1080,Kolkata,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Mobile App,UPI
+ORD10342,2025-04-22,CUST1016,Chennai,Sports,Cricket Kit,1,2600,0.0,2600.0,False,Website,Credit Card
+ORD11383,2025-04-22,CUST1120,Pune,Fashion,Casual Shirt,3,900,0.0,2700.0,False,Website,UPI
+ORD11447,2025-04-22,CUST1088,Kolkata,Home & Kitchen,Water Bottle,2,500,0.2,800.0,False,Store,UPI
+ORD10372,2025-04-22,CUST1118,Kolkata,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Mobile App,Debit Card
+ORD11451,2025-04-23,CUST1355,Hyderabad,Electronics,Bluetooth Speaker,1,2400,0.2,1920.0,False,Mobile App,UPI
+ORD11101,2025-04-23,CUST1091,Mumbai,Fashion,Casual Shirt,1,900,0.0,900.0,False,Website,Debit Card
+ORD10153,2025-04-24,CUST1005,Bengaluru,Home & Kitchen,Mixer Grinder,2,2800,0.0,0.0,True,Store,Credit Card
+ORD10149,2025-04-24,CUST1445,Pune,Beauty,Face Serum,1,650,0.2,520.0,False,Mobile App,UPI
+ORD10664,2025-04-25,CUST1431,Bengaluru,Home & Kitchen,Mixer Grinder,4,2800,0.0,11200.0,False,Mobile App,UPI
+ORD10485,2025-04-25,CUST1071,Kolkata,Electronics,Wireless Earbuds,4,1800,0.05,0.0,True,Website,UPI
+ORD11520,2025-04-25,CUST1019,Delhi,Home & Kitchen,Bedsheet Set,2,1100,0.0,2200.0,False,Website,Cash on Delivery
+ORD11195,2025-04-26,CUST1129,Pune,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Mobile App,Debit Card
+ORD10466,2025-04-26,CUST1351,Delhi,Home & Kitchen,Water Bottle,3,500,0.05,1425.0,False,Store,UPI
+ORD11087,2025-04-27,CUST1303,Hyderabad,Beauty,Face Serum,1,650,0.0,0.0,True,Mobile App,Credit Card
+ORD11459,2025-04-28,CUST1254,Pune,Home & Kitchen,Bedsheet Set,2,1100,0.15,1870.0,False,Mobile App,Credit Card
+ORD10706,2025-04-28,CUST1370,Bengaluru,Beauty,Hair Dryer,2,1700,0.05,3230.0,False,Mobile App,UPI
+ORD10511,2025-04-28,CUST1397,Kolkata,Fashion,Sneakers,2,2100,0.0,4200.0,False,Mobile App,Credit Card
+ORD11414,2025-04-29,CUST1083,Bengaluru,Home & Kitchen,Bedsheet Set,1,1100,0.15,0.0,True,Mobile App,Credit Card
+ORD11318,2025-04-29,CUST1112,Mumbai,Beauty,Skincare Kit,1,1250,0.2,1000.0,False,Website,Debit Card
+ORD11583,2025-04-30,CUST1266,Chennai,Beauty,Face Serum,3,650,0.0,1950.0,False,Mobile App,Debit Card
+ORD10337,2025-04-30,CUST1106,Kolkata,Home & Kitchen,Mixer Grinder,3,2800,0.05,7980.0,False,Store,UPI
+ORD11740,2025-05-01,CUST1134,Mumbai,Electronics,Bluetooth Speaker,4,2400,0.1,8640.0,False,Website,Cash on Delivery
+ORD11324,2025-05-02,CUST1432,Pune,Home & Kitchen,Water Bottle,2,500,0.2,800.0,False,Website,Debit Card
+ORD10236,2025-05-02,CUST1191,Chennai,Home & Kitchen,Water Bottle,1,500,0.1,450.0,False,Website,UPI
+ORD11545,2025-05-02,CUST1005,Bengaluru,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Store,Cash on Delivery
+ORD10410,2025-05-02,CUST1188,Mumbai,Beauty,Hair Dryer,2,1700,0.15,2890.0,False,Website,UPI
+ORD10713,2025-05-03,CUST1020,Hyderabad,Sports,Yoga Mat,3,750,0.0,2250.0,False,Website,Debit Card
+ORD11493,2025-05-03,CUST1290,Mumbai,Sports,Dumbbells,1,1500,0.1,1350.0,False,Website,UPI
+ORD10379,2025-05-03,CUST1289,Chennai,Electronics,Wireless Earbuds,1,1800,0.15,1530.0,False,Mobile App,UPI
+ORD10318,2025-05-03,CUST1001,Mumbai,Fashion,Backpack,1,1300,0.05,1235.0,False,Website,UPI
+ORD10683,2025-05-04,CUST1285,Hyderabad,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Website,Debit Card
+ORD11100,2025-05-04,CUST1264,Pune,Beauty,Face Serum,1,650,0.1,585.0,False,Website,UPI
+ORD11181,2025-05-05,CUST1179,Bengaluru,Sports,Cricket Kit,2,2600,0.0,5200.0,False,Mobile App,Credit Card
+ORD11311,2025-05-06,CUST1396,Pune,Electronics,Bluetooth Speaker,2,2400,0.1,4320.0,False,Website,UPI
+ORD11498,2025-05-06,CUST1095,Bengaluru,Fashion,Casual Shirt,1,900,0.15,765.0,False,Mobile App,UPI
+ORD11201,2025-05-07,CUST1257,Kolkata,Electronics,Smart Watch,2,3200,0.05,6080.0,False,Mobile App,Credit Card
+ORD11229,2025-05-07,CUST1310,Mumbai,Electronics,Smart Watch,3,3200,0.05,9120.0,False,Mobile App,UPI
+ORD11376,2025-05-08,CUST1152,Hyderabad,Electronics,Bluetooth Speaker,3,2400,0.2,5760.0,False,Store,Credit Card
+ORD10309,2025-05-08,CUST1134,Chennai,Beauty,Face Serum,2,650,0.1,1170.0,False,Mobile App,Cash on Delivery
+ORD11392,2025-05-08,CUST1106,Kolkata,Beauty,Face Serum,1,650,0.0,650.0,False,Mobile App,Cash on Delivery
+ORD11548,2025-05-09,CUST1011,Chennai,Sports,Yoga Mat,2,750,0.0,1500.0,False,Mobile App,UPI
+ORD10334,2025-05-09,CUST1176,Mumbai,Beauty,Hair Dryer,3,1700,0.0,5100.0,False,Mobile App,Credit Card
+ORD10150,2025-05-09,CUST1213,Pune,Sports,Dumbbells,3,1500,0.0,4500.0,False,Website,Debit Card
+ORD11734,2025-05-10,CUST1368,Kolkata,Electronics,Wireless Earbuds,2,1800,0.15,3060.0,False,Website,Credit Card
+ORD10508,2025-05-10,CUST1334,Pune,Sports,Yoga Mat,1,750,0.15,637.5,False,Website,Credit Card
+ORD10184,2025-05-10,CUST1407,Bengaluru,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Store,UPI
+ORD10085,2025-05-11,CUST1099,Mumbai,Beauty,Skincare Kit,2,1250,0.05,2375.0,False,Website,UPI
+ORD11791,2025-05-11,CUST1331,Pune,Home & Kitchen,Water Bottle,3,500,0.0,1500.0,False,Website,UPI
+ORD11176,2025-05-11,CUST1137,Pune,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Mobile App,UPI
+ORD11086,2025-05-12,CUST1331,Hyderabad,Home & Kitchen,Mixer Grinder,2,2800,0.15,4760.0,False,Mobile App,UPI
+ORD10497,2025-05-12,CUST1323,Bengaluru,Electronics,Smart Watch,3,3200,0.0,9600.0,False,Website,UPI
+ORD10370,2025-05-12,CUST1236,Hyderabad,Sports,Yoga Mat,1,750,0.0,750.0,False,Website,Cash on Delivery
+ORD10404,2025-05-12,CUST1156,Mumbai,Beauty,Face Serum,2,650,0.0,1300.0,False,Mobile App,UPI
+ORD10356,2025-05-13,CUST1167,Pune,Fashion,Backpack,1,1300,0.0,1300.0,False,Website,UPI
+ORD11514,2025-05-14,CUST1002,Hyderabad,Home & Kitchen,Water Bottle,2,500,0.0,1000.0,False,Mobile App,Credit Card
+ORD11742,2025-05-14,CUST1399,Mumbai,Home & Kitchen,Bedsheet Set,2,1100,0.1,1980.0,False,Mobile App,UPI
+ORD11600,2025-05-15,CUST1003,Hyderabad,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Mobile App,Credit Card
+ORD10374,2025-05-15,CUST1093,Pune,Fashion,Casual Shirt,1,900,0.05,855.0,False,Mobile App,Debit Card
+ORD10188,2025-05-15,CUST1419,Kolkata,Home & Kitchen,Bedsheet Set,1,1100,0.1,990.0,False,Mobile App,Credit Card
+ORD10373,2025-05-16,CUST1374,Bengaluru,Beauty,Hair Dryer,2,1700,0.15,2890.0,False,Website,Credit Card
+ORD11664,2025-05-16,CUST1255,Chennai,Electronics,Smart Watch,3,3200,0.0,9600.0,False,Mobile App,Debit Card
+ORD11386,2025-05-17,CUST1398,Kolkata,Home & Kitchen,Water Bottle,1,500,0.1,450.0,False,Mobile App,Credit Card
+ORD10970,2025-05-17,CUST1239,Hyderabad,Beauty,Skincare Kit,1,1250,0.15,1062.5,False,Website,Credit Card
+ORD10198,2025-05-18,CUST1073,Chennai,Beauty,Skincare Kit,4,1250,0.15,4250.0,False,Mobile App,UPI
+ORD10063,2025-05-18,CUST1252,Kolkata,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Store,Credit Card
+ORD11682,2025-05-18,CUST1118,Mumbai,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Website,Credit Card
+ORD11736,2025-05-19,CUST1006,Mumbai,Electronics,Bluetooth Speaker,1,2400,0.05,2280.0,False,Store,Cash on Delivery
+ORD10823,2025-05-19,CUST1427,Pune,Beauty,Hair Dryer,4,1700,0.2,5440.0,False,Mobile App,UPI
+ORD10918,2025-05-19,CUST1224,Bengaluru,Fashion,Sneakers,1,2100,0.15,1785.0,False,Store,UPI
+ORD11228,2025-05-20,CUST1422,Kolkata,Electronics,Wireless Earbuds,1,1800,0.15,1530.0,False,Mobile App,Credit Card
+ORD10770,2025-05-20,CUST1231,Hyderabad,Fashion,Sneakers,1,2100,0.0,2100.0,False,Website,Cash on Delivery
+ORD11508,2025-05-22,CUST1021,Delhi,Sports,Cricket Kit,1,2600,0.05,2470.0,False,Mobile App,Debit Card
+ORD10958,2025-05-22,CUST1076,Kolkata,Beauty,Skincare Kit,1,1250,0.1,1125.0,False,Mobile App,Cash on Delivery
+ORD10916,2025-05-23,CUST1245,Chennai,Electronics,Wireless Earbuds,1,1800,0.2,1440.0,False,Store,Credit Card
+ORD11029,2025-05-23,CUST1197,Pune,Electronics,Wireless Earbuds,2,1800,0.0,3600.0,False,Website,UPI
+ORD11487,2025-05-24,CUST1245,Delhi,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Website,UPI
+ORD10736,2025-05-24,CUST1172,Hyderabad,Electronics,Wireless Earbuds,2,1800,0.2,2880.0,False,Website,UPI
+ORD10655,2025-05-24,CUST1179,Hyderabad,Fashion,Sneakers,2,2100,0.1,3780.0,False,Mobile App,Credit Card
+ORD10538,2025-05-25,CUST1113,Pune,Home & Kitchen,Water Bottle,1,500,0.1,450.0,False,Store,UPI
+ORD10333,2025-05-26,CUST1311,Chennai,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Mobile App,UPI
+ORD10509,2025-05-26,CUST1398,Bengaluru,Beauty,Face Serum,1,650,0.1,585.0,False,Mobile App,Credit Card
+ORD11547,2025-05-27,CUST1201,Hyderabad,Electronics,Smart Watch,3,3200,0.0,9600.0,False,Website,UPI
+ORD10402,2025-05-28,CUST1439,Pune,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Website,Debit Card
+ORD11455,2025-05-28,CUST1172,Pune,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Store,Cash on Delivery
+ORD10634,2025-05-28,CUST1109,Mumbai,Home & Kitchen,Bedsheet Set,2,1100,0.05,2090.0,False,Website,UPI
+ORD10110,2025-05-28,CUST1282,Chennai,Fashion,Backpack,2,1300,0.15,2210.0,False,Mobile App,Credit Card
+ORD10293,2025-05-28,CUST1314,Hyderabad,Fashion,Backpack,1,1300,0.0,1300.0,False,Mobile App,UPI
+ORD11546,2025-05-28,CUST1103,Kolkata,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Store,UPI
+ORD11017,2025-05-29,CUST1086,Delhi,Fashion,Sneakers,2,2100,0.15,3570.0,False,Website,UPI
+ORD10207,2025-05-29,CUST1125,Hyderabad,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Store,UPI
+ORD10513,2025-05-30,CUST1266,Pune,Home & Kitchen,Water Bottle,2,500,0.15,850.0,False,Mobile App,UPI
+ORD11242,2025-05-30,CUST1034,Bengaluru,Home & Kitchen,Bedsheet Set,1,1100,0.1,990.0,False,Store,UPI
+ORD11482,2025-05-31,CUST1324,Kolkata,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Website,UPI
+ORD11320,2025-05-31,CUST1250,Hyderabad,Electronics,Bluetooth Speaker,2,2400,0.15,4080.0,False,Store,Debit Card
+ORD11088,2025-06-02,CUST1101,Mumbai,Fashion,Casual Shirt,1,900,0.0,900.0,False,Website,UPI
+ORD11315,2025-06-03,CUST1156,Pune,Fashion,Casual Shirt,3,900,0.0,0.0,True,Mobile App,Cash on Delivery
+ORD10992,2025-06-03,CUST1358,Bengaluru,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Mobile App,UPI
+ORD10468,2025-06-03,CUST1209,Bengaluru,Beauty,Face Serum,2,650,0.05,1235.0,False,Store,Credit Card
+ORD10484,2025-06-04,CUST1302,Mumbai,Fashion,Backpack,1,1300,0.0,1300.0,False,Mobile App,UPI
+ORD11048,2025-06-04,CUST1058,Mumbai,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Website,UPI
+ORD10603,2025-06-04,CUST1203,Bengaluru,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Mobile App,Debit Card
+ORD10969,2025-06-04,CUST1257,Delhi,Home & Kitchen,Bedsheet Set,1,1100,0.1,990.0,False,Store,UPI
+ORD11128,2025-06-05,CUST1118,Kolkata,Fashion,Sneakers,2,2100,0.15,3570.0,False,Store,Credit Card
+ORD11326,2025-06-05,CUST1301,Hyderabad,Beauty,Skincare Kit,3,1250,0.15,3187.5,False,Mobile App,Cash on Delivery
+ORD10472,2025-06-05,CUST1298,Delhi,Home & Kitchen,Water Bottle,3,500,0.2,1200.0,False,Mobile App,Credit Card
+ORD10621,2025-06-05,CUST1155,Hyderabad,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Mobile App,UPI
+ORD11059,2025-06-06,CUST1341,Chennai,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Mobile App,Debit Card
+ORD10141,2025-06-06,CUST1228,Mumbai,Electronics,Smart Watch,2,3200,0.0,6400.0,False,Mobile App,Debit Card
+ORD11328,2025-06-07,CUST1315,Mumbai,Home & Kitchen,Mixer Grinder,3,2800,0.1,7560.0,False,Store,Credit Card
+ORD11014,2025-06-07,CUST1163,Pune,Electronics,Bluetooth Speaker,1,2400,0.15,2040.0,False,Website,UPI
+ORD10899,2025-06-08,CUST1254,Pune,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,UPI
+ORD10264,2025-06-08,CUST1238,Bengaluru,Beauty,Hair Dryer,2,1700,0.2,2720.0,False,Mobile App,Credit Card
+ORD11588,2025-06-09,CUST1208,Delhi,Beauty,Skincare Kit,2,1250,0.05,2375.0,False,Mobile App,Debit Card
+ORD10635,2025-06-09,CUST1214,Bengaluru,Home & Kitchen,Water Bottle,4,500,0.0,2000.0,False,Website,Debit Card
+ORD11149,2025-06-09,CUST1215,Pune,Sports,Dumbbells,2,1500,0.1,2700.0,False,Mobile App,UPI
+ORD11307,2025-06-09,CUST1131,Bengaluru,Fashion,Casual Shirt,1,900,0.15,765.0,False,Mobile App,Debit Card
+ORD10766,2025-06-10,CUST1112,Chennai,Fashion,Casual Shirt,2,900,0.0,1800.0,False,Website,UPI
+ORD10450,2025-06-10,CUST1335,Kolkata,Electronics,Bluetooth Speaker,1,2400,0.2,1920.0,False,Store,Credit Card
+ORD10438,2025-06-11,CUST1437,Mumbai,Beauty,Skincare Kit,1,1250,0.15,1062.5,False,Website,Credit Card
+ORD10194,2025-06-11,CUST1083,Bengaluru,Fashion,Sneakers,1,2100,0.1,1890.0,False,Website,Credit Card
+ORD10540,2025-06-12,CUST1367,Delhi,Beauty,Face Serum,1,650,0.1,585.0,False,Store,UPI
+ORD10139,2025-06-13,CUST1129,Bengaluru,Beauty,Face Serum,1,650,0.05,617.5,False,Website,Credit Card
+ORD11568,2025-06-13,CUST1078,Mumbai,Home & Kitchen,Mixer Grinder,3,2800,0.1,7560.0,False,Website,Credit Card
+ORD11626,2025-06-14,CUST1378,Pune,Beauty,Hair Dryer,2,1700,0.05,3230.0,False,Mobile App,Credit Card
+ORD10570,2025-06-14,CUST1234,Delhi,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Website,Debit Card
+ORD11207,2025-06-15,CUST1228,Pune,Fashion,Casual Shirt,2,900,0.15,1530.0,False,Store,Debit Card
+ORD10080,2025-06-16,CUST1344,Pune,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,Cash on Delivery
+ORD10386,2025-06-16,CUST1243,Chennai,Electronics,Wireless Earbuds,2,1800,0.15,3060.0,False,Website,Credit Card
+ORD10038,2025-06-17,CUST1333,Hyderabad,Beauty,Skincare Kit,2,1250,0.1,2250.0,False,Mobile App,Credit Card
+ORD10166,2025-06-17,CUST1397,Kolkata,Fashion,Sneakers,1,2100,0.15,1785.0,False,Mobile App,Credit Card
+ORD10193,2025-06-17,CUST1125,Bengaluru,Beauty,Skincare Kit,2,1250,0.05,2375.0,False,Mobile App,UPI
+ORD11755,2025-06-17,CUST1354,Chennai,Fashion,Casual Shirt,2,900,0.1,1620.0,False,Store,UPI
+ORD10007,2025-06-17,CUST1352,Pune,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Mobile App,Debit Card
+ORD10235,2025-06-18,CUST1017,Chennai,Sports,Dumbbells,3,1500,0.15,3825.0,False,Mobile App,Credit Card
+ORD10425,2025-06-18,CUST1329,Hyderabad,Electronics,Bluetooth Speaker,2,2400,0.15,4080.0,False,Mobile App,Credit Card
+ORD11790,2025-06-18,CUST1152,Delhi,Fashion,Backpack,3,1300,0.0,3900.0,False,Mobile App,Credit Card
+ORD11772,2025-06-19,CUST1244,Mumbai,Beauty,Hair Dryer,2,1700,0.0,3400.0,False,Website,Credit Card
+ORD11358,2025-06-19,CUST1210,Delhi,Home & Kitchen,Water Bottle,2,500,0.05,950.0,False,Website,UPI
+ORD11246,2025-06-19,CUST1255,Hyderabad,Fashion,Sneakers,1,2100,0.2,0.0,True,Mobile App,Credit Card
+ORD10653,2025-06-19,CUST1156,Mumbai,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Website,UPI
+ORD11608,2025-06-20,CUST1404,Kolkata,Electronics,Wireless Earbuds,2,1800,0.1,3240.0,False,Website,UPI
+ORD10624,2025-06-21,CUST1114,Hyderabad,Fashion,Casual Shirt,2,900,0.0,1800.0,False,Website,Cash on Delivery
+ORD10400,2025-06-21,CUST1261,Hyderabad,Home & Kitchen,Water Bottle,2,500,0.05,950.0,False,Website,Cash on Delivery
+ORD10648,2025-06-22,CUST1249,Chennai,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Website,Debit Card
+ORD11366,2025-06-22,CUST1279,Bengaluru,Home & Kitchen,Water Bottle,2,500,0.05,950.0,False,Mobile App,Cash on Delivery
+ORD10728,2025-06-23,CUST1137,Delhi,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Mobile App,UPI
+ORD10647,2025-06-24,CUST1425,Hyderabad,Fashion,Casual Shirt,2,900,0.1,1620.0,False,Website,UPI
+ORD11723,2025-06-24,CUST1116,Kolkata,Beauty,Hair Dryer,1,1700,0.1,1530.0,False,Mobile App,UPI
+ORD11175,2025-06-25,CUST1394,Kolkata,Electronics,Smart Watch,2,3200,0.1,5760.0,False,Mobile App,Credit Card
+ORD11356,2025-06-26,CUST1274,Kolkata,Home & Kitchen,Bedsheet Set,1,1100,0.15,935.0,False,Mobile App,UPI
+ORD11152,2025-06-27,CUST1195,Hyderabad,Beauty,Face Serum,3,650,0.05,1852.5,False,Website,Debit Card
+ORD10877,2025-06-27,CUST1179,Delhi,Home & Kitchen,Mixer Grinder,1,2800,0.2,0.0,True,Website,Cash on Delivery
+ORD10403,2025-06-27,CUST1243,Delhi,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Mobile App,Debit Card
+ORD10090,2025-06-28,CUST1144,Hyderabad,Sports,Dumbbells,2,1500,0.0,3000.0,False,Mobile App,Cash on Delivery
+ORD11182,2025-06-28,CUST1210,Pune,Fashion,Casual Shirt,3,900,0.0,2700.0,False,Mobile App,UPI
+ORD10974,2025-06-28,CUST1443,Bengaluru,Sports,Cricket Kit,2,2600,0.15,4420.0,False,Mobile App,Credit Card
+ORD10238,2025-06-28,CUST1363,Hyderabad,Fashion,Sneakers,1,2100,0.0,2100.0,False,Store,UPI
+ORD11070,2025-06-28,CUST1394,Delhi,Beauty,Skincare Kit,2,1250,0.0,2500.0,False,Website,Cash on Delivery
+ORD10589,2025-06-30,CUST1034,Chennai,Fashion,Casual Shirt,1,900,0.05,855.0,False,Mobile App,UPI
+ORD10543,2025-06-30,CUST1009,Hyderabad,Electronics,Wireless Earbuds,1,1800,0.15,1530.0,False,Mobile App,UPI
+ORD10755,2025-07-01,CUST1078,Bengaluru,Electronics,Wireless Earbuds,4,1800,0.15,6120.0,False,Website,Credit Card
+ORD10804,2025-07-01,CUST1418,Hyderabad,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Mobile App,Credit Card
+ORD10696,2025-07-01,CUST1341,Bengaluru,Fashion,Backpack,1,1300,0.0,1300.0,False,Mobile App,UPI
+ORD11295,2025-07-01,CUST1142,Pune,Beauty,Hair Dryer,1,1700,0.1,1530.0,False,Mobile App,Debit Card
+ORD10644,2025-07-01,CUST1347,Bengaluru,Beauty,Face Serum,3,650,0.05,1852.5,False,Mobile App,UPI
+ORD10792,2025-07-02,CUST1210,Mumbai,Fashion,Sneakers,1,2100,0.2,1680.0,False,Mobile App,UPI
+ORD10972,2025-07-02,CUST1305,Kolkata,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Mobile App,Credit Card
+ORD10323,2025-07-02,CUST1130,Delhi,Beauty,Skincare Kit,1,1250,0.15,0.0,True,Website,UPI
+ORD11102,2025-07-03,CUST1003,Kolkata,Sports,Dumbbells,2,1500,0.2,2400.0,False,Store,UPI
+ORD10590,2025-07-03,CUST1190,Pune,Sports,Cricket Kit,1,2600,0.0,2600.0,False,Mobile App,UPI
+ORD10082,2025-07-03,CUST1115,Bengaluru,Electronics,Bluetooth Speaker,1,2400,0.15,2040.0,False,Store,UPI
+ORD10432,2025-07-03,CUST1014,Hyderabad,Beauty,Face Serum,2,650,0.1,0.0,True,Store,Debit Card
+ORD10550,2025-07-04,CUST1199,Delhi,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Website,Debit Card
+ORD11724,2025-07-04,CUST1134,Pune,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Mobile App,Cash on Delivery
+ORD10014,2025-07-04,CUST1202,Kolkata,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Mobile App,UPI
+ORD11601,2025-07-05,CUST1033,Bengaluru,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Store,Cash on Delivery
+ORD10769,2025-07-05,CUST1368,Delhi,Home & Kitchen,Water Bottle,2,500,0.0,1000.0,False,Store,Debit Card
+ORD10388,2025-07-05,CUST1100,Bengaluru,Fashion,Casual Shirt,1,900,0.0,900.0,False,Store,Debit Card
+ORD10793,2025-07-05,CUST1449,Kolkata,Fashion,Sneakers,1,2100,0.1,1890.0,False,Store,Credit Card
+ORD11115,2025-07-06,CUST1425,Bengaluru,Fashion,Sneakers,1,2100,0.0,2100.0,False,Store,Debit Card
+ORD11749,2025-07-06,CUST1290,Bengaluru,Fashion,Backpack,1,1300,0.2,1040.0,False,Mobile App,UPI
+ORD11000,2025-07-06,CUST1223,Mumbai,Sports,Yoga Mat,1,750,0.0,750.0,False,Website,Cash on Delivery
+ORD10625,2025-07-06,CUST1432,Mumbai,Fashion,Backpack,2,1300,0.0,2600.0,False,Website,Credit Card
+ORD11478,2025-07-06,CUST1022,Chennai,Electronics,Smart Watch,1,3200,0.05,3040.0,False,Mobile App,Credit Card
+ORD10880,2025-07-06,CUST1363,Delhi,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Store,Cash on Delivery
+ORD10987,2025-07-06,CUST1314,Bengaluru,Home & Kitchen,Bedsheet Set,1,1100,0.15,935.0,False,Mobile App,Credit Card
+ORD11697,2025-07-07,CUST1084,Pune,Sports,Cricket Kit,1,2600,0.0,2600.0,False,Mobile App,Debit Card
+ORD10253,2025-07-07,CUST1342,Hyderabad,Electronics,Wireless Earbuds,2,1800,0.05,3420.0,False,Website,UPI
+ORD10787,2025-07-07,CUST1427,Kolkata,Sports,Cricket Kit,2,2600,0.15,4420.0,False,Website,Debit Card
+ORD11751,2025-07-08,CUST1380,Delhi,Beauty,Hair Dryer,2,1700,0.0,0.0,True,Store,Cash on Delivery
+ORD11619,2025-07-08,CUST1198,Delhi,Fashion,Sneakers,1,2100,0.05,1995.0,False,Mobile App,UPI
+ORD11419,2025-07-09,CUST1141,Kolkata,Home & Kitchen,Bedsheet Set,2,1100,0.0,2200.0,False,Website,UPI
+ORD10252,2025-07-09,CUST1095,Mumbai,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Mobile App,Credit Card
+ORD10162,2025-07-09,CUST1167,Chennai,Home & Kitchen,Water Bottle,1,500,0.1,450.0,False,Website,UPI
+ORD10394,2025-07-09,CUST1134,Bengaluru,Home & Kitchen,Bedsheet Set,2,1100,0.1,1980.0,False,Website,Credit Card
+ORD10457,2025-07-10,CUST1244,Bengaluru,Beauty,Face Serum,1,650,0.0,650.0,False,Website,UPI
+ORD10731,2025-07-10,CUST1048,Kolkata,Fashion,Sneakers,1,2100,0.1,1890.0,False,Store,UPI
+ORD10674,2025-07-10,CUST1131,Kolkata,Beauty,Face Serum,1,650,0.0,650.0,False,Mobile App,UPI
+ORD10656,2025-07-11,CUST1388,Pune,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,UPI
+ORD10768,2025-07-11,CUST1339,Bengaluru,Electronics,Bluetooth Speaker,1,2400,0.05,2280.0,False,Website,Credit Card
+ORD10700,2025-07-13,CUST1016,Chennai,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Mobile App,Credit Card
+ORD11252,2025-07-15,CUST1042,Bengaluru,Fashion,Casual Shirt,2,900,0.05,0.0,True,Store,UPI
+ORD10179,2025-07-15,CUST1327,Mumbai,Fashion,Sneakers,1,2100,0.0,2100.0,False,Store,Credit Card
+ORD10445,2025-07-16,CUST1242,Kolkata,Home & Kitchen,Water Bottle,1,500,0.15,425.0,False,Mobile App,Credit Card
+ORD11259,2025-07-17,CUST1135,Hyderabad,Sports,Cricket Kit,1,2600,0.2,2080.0,False,Mobile App,Cash on Delivery
+ORD11312,2025-07-17,CUST1296,Mumbai,Home & Kitchen,Bedsheet Set,1,1100,0.05,1045.0,False,Store,Cash on Delivery
+ORD10663,2025-07-17,CUST1034,Pune,Fashion,Backpack,1,1300,0.0,1300.0,False,Mobile App,UPI
+ORD11110,2025-07-18,CUST1022,Pune,Beauty,Face Serum,1,650,0.0,650.0,False,Website,Credit Card
+ORD11705,2025-07-18,CUST1081,Bengaluru,Electronics,Bluetooth Speaker,2,2400,0.0,0.0,True,Store,UPI
+ORD10463,2025-07-18,CUST1040,Bengaluru,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Mobile App,Debit Card
+ORD10995,2025-07-18,CUST1192,Bengaluru,Electronics,Bluetooth Speaker,2,2400,0.1,4320.0,False,Website,Cash on Delivery
+ORD10436,2025-07-18,CUST1090,Delhi,Beauty,Hair Dryer,2,1700,0.1,3060.0,False,Mobile App,Debit Card
+ORD10557,2025-07-19,CUST1405,Pune,Electronics,Smart Watch,2,3200,0.2,5120.0,False,Mobile App,UPI
+ORD11287,2025-07-19,CUST1389,Chennai,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Website,Credit Card
+ORD11179,2025-07-19,CUST1165,Delhi,Beauty,Hair Dryer,1,1700,0.05,1615.0,False,Mobile App,UPI
+ORD10335,2025-07-19,CUST1353,Delhi,Fashion,Sneakers,2,2100,0.05,3990.0,False,Mobile App,UPI
+ORD11782,2025-07-19,CUST1251,Hyderabad,Fashion,Casual Shirt,2,900,0.0,1800.0,False,Store,Cash on Delivery
+ORD11684,2025-07-20,CUST1383,Bengaluru,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Mobile App,Debit Card
+ORD11316,2025-07-20,CUST1147,Mumbai,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Store,Credit Card
+ORD10138,2025-07-20,CUST1018,Chennai,Beauty,Face Serum,3,650,0.0,0.0,True,Mobile App,Debit Card
+ORD11597,2025-07-21,CUST1113,Hyderabad,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Mobile App,UPI
+ORD10031,2025-07-21,CUST1420,Kolkata,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Mobile App,UPI
+ORD11225,2025-07-22,CUST1072,Chennai,Electronics,Wireless Earbuds,1,1800,0.1,0.0,True,Website,UPI
+ORD11367,2025-07-22,CUST1046,Mumbai,Fashion,Backpack,1,1300,0.15,1105.0,False,Mobile App,UPI
+ORD11763,2025-07-22,CUST1217,Bengaluru,Fashion,Backpack,3,1300,0.05,3705.0,False,Store,Cash on Delivery
+ORD10871,2025-07-23,CUST1420,Mumbai,Electronics,Smart Watch,1,3200,0.05,3040.0,False,Mobile App,UPI
+ORD10389,2025-07-23,CUST1011,Kolkata,Home & Kitchen,Water Bottle,1,500,0.1,450.0,False,Website,UPI
+ORD10720,2025-07-24,CUST1338,Mumbai,Beauty,Skincare Kit,1,1250,0.1,1125.0,False,Website,UPI
+ORD11270,2025-07-24,CUST1036,Delhi,Fashion,Casual Shirt,1,900,0.0,900.0,False,Website,Debit Card
+ORD10977,2025-07-25,CUST1273,Bengaluru,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Mobile App,UPI
+ORD11062,2025-07-25,CUST1002,Kolkata,Beauty,Skincare Kit,1,1250,0.2,1000.0,False,Mobile App,Credit Card
+ORD10684,2025-07-26,CUST1303,Hyderabad,Beauty,Face Serum,2,650,0.0,1300.0,False,Mobile App,UPI
+ORD11770,2025-07-26,CUST1307,Delhi,Electronics,Bluetooth Speaker,1,2400,0.15,2040.0,False,Mobile App,Cash on Delivery
+ORD11661,2025-07-26,CUST1299,Pune,Electronics,Wireless Earbuds,4,1800,0.0,7200.0,False,Store,Cash on Delivery
+ORD10433,2025-07-26,CUST1213,Delhi,Sports,Dumbbells,1,1500,0.15,1275.0,False,Website,UPI
+ORD10143,2025-07-27,CUST1146,Delhi,Fashion,Sneakers,1,2100,0.1,1890.0,False,Store,Debit Card
+ORD11388,2025-07-27,CUST1247,Hyderabad,Home & Kitchen,Mixer Grinder,1,2800,0.05,2660.0,False,Mobile App,Credit Card
+ORD10673,2025-07-27,CUST1364,Pune,Beauty,Face Serum,1,650,0.15,552.5,False,Mobile App,UPI
+ORD11108,2025-07-27,CUST1356,Chennai,Sports,Dumbbells,1,1500,0.0,1500.0,False,Store,Credit Card
+ORD11007,2025-07-27,CUST1339,Pune,Home & Kitchen,Water Bottle,1,500,0.1,450.0,False,Store,Credit Card
+ORD11057,2025-07-27,CUST1121,Kolkata,Beauty,Face Serum,3,650,0.0,1950.0,False,Website,UPI
+ORD11043,2025-07-28,CUST1096,Mumbai,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Mobile App,UPI
+ORD11446,2025-07-28,CUST1312,Mumbai,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Mobile App,Debit Card
+ORD10023,2025-07-28,CUST1101,Kolkata,Sports,Cricket Kit,3,2600,0.1,7020.0,False,Mobile App,UPI
+ORD10738,2025-07-28,CUST1244,Hyderabad,Beauty,Face Serum,1,650,0.0,650.0,False,Website,Debit Card
+ORD10328,2025-07-29,CUST1410,Kolkata,Sports,Yoga Mat,2,750,0.15,1275.0,False,Website,Cash on Delivery
+ORD11494,2025-07-29,CUST1228,Mumbai,Home & Kitchen,Mixer Grinder,1,2800,0.05,2660.0,False,Store,Credit Card
+ORD10178,2025-07-29,CUST1344,Mumbai,Home & Kitchen,Water Bottle,3,500,0.2,1200.0,False,Mobile App,UPI
+ORD11688,2025-07-29,CUST1279,Chennai,Fashion,Casual Shirt,1,900,0.1,810.0,False,Mobile App,UPI
+ORD10340,2025-07-30,CUST1237,Kolkata,Electronics,Wireless Earbuds,3,1800,0.0,5400.0,False,Website,Credit Card
+ORD10395,2025-07-30,CUST1384,Hyderabad,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Store,UPI
+ORD10828,2025-07-30,CUST1153,Bengaluru,Beauty,Hair Dryer,1,1700,0.0,1700.0,False,Website,Credit Card
+ORD10101,2025-07-30,CUST1350,Bengaluru,Fashion,Backpack,3,1300,0.1,3510.0,False,Mobile App,UPI
+ORD11579,2025-07-31,CUST1064,Delhi,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Website,Debit Card
+ORD11018,2025-07-31,CUST1135,Bengaluru,Electronics,Smart Watch,2,3200,0.0,6400.0,False,Website,UPI
+ORD10262,2025-08-01,CUST1120,Bengaluru,Fashion,Backpack,1,1300,0.15,1105.0,False,Store,UPI
+ORD11462,2025-08-01,CUST1271,Bengaluru,Home & Kitchen,Water Bottle,1,500,0.1,450.0,False,Website,Debit Card
+ORD11627,2025-08-01,CUST1148,Bengaluru,Fashion,Backpack,1,1300,0.1,1170.0,False,Website,UPI
+ORD10070,2025-08-03,CUST1088,Mumbai,Sports,Yoga Mat,1,750,0.0,750.0,False,Mobile App,Credit Card
+ORD11550,2025-08-04,CUST1246,Chennai,Electronics,Bluetooth Speaker,1,2400,0.05,2280.0,False,Website,Credit Card
+ORD10940,2025-08-04,CUST1211,Pune,Home & Kitchen,Mixer Grinder,2,2800,0.05,5320.0,False,Mobile App,UPI
+ORD10573,2025-08-04,CUST1299,Delhi,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Store,Cash on Delivery
+ORD10232,2025-08-04,CUST1071,Delhi,Beauty,Hair Dryer,1,1700,0.15,1445.0,False,Store,Cash on Delivery
+ORD10963,2025-08-05,CUST1020,Mumbai,Beauty,Face Serum,1,650,0.1,585.0,False,Mobile App,Credit Card
+ORD11540,2025-08-07,CUST1344,Mumbai,Fashion,Casual Shirt,2,900,0.05,1710.0,False,Mobile App,Cash on Delivery
+ORD11576,2025-08-07,CUST1419,Delhi,Sports,Dumbbells,3,1500,0.0,4500.0,False,Mobile App,Cash on Delivery
+ORD11549,2025-08-08,CUST1233,Delhi,Fashion,Sneakers,1,2100,0.1,1890.0,False,Website,Credit Card
+ORD10983,2025-08-08,CUST1393,Hyderabad,Fashion,Casual Shirt,2,900,0.1,1620.0,False,Website,Credit Card
+ORD10349,2025-08-08,CUST1205,Chennai,Home & Kitchen,Mixer Grinder,2,2800,0.05,5320.0,False,Store,UPI
+ORD11268,2025-08-08,CUST1173,Delhi,Home & Kitchen,Bedsheet Set,1,1100,0.0,0.0,True,Website,UPI
+ORD10514,2025-08-08,CUST1221,Mumbai,Electronics,Bluetooth Speaker,2,2400,0.1,4320.0,False,Website,Debit Card
+ORD10908,2025-08-09,CUST1221,Delhi,Sports,Cricket Kit,2,2600,0.0,5200.0,False,Mobile App,UPI
+ORD10431,2025-08-09,CUST1067,Chennai,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Mobile App,Debit Card
+ORD11058,2025-08-09,CUST1214,Pune,Sports,Dumbbells,2,1500,0.1,2700.0,False,Mobile App,Debit Card
+ORD11134,2025-08-09,CUST1064,Chennai,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Website,UPI
+ORD10788,2025-08-09,CUST1422,Mumbai,Home & Kitchen,Bedsheet Set,1,1100,0.2,880.0,False,Mobile App,UPI
+ORD10251,2025-08-10,CUST1159,Kolkata,Fashion,Backpack,3,1300,0.1,3510.0,False,Mobile App,UPI
+ORD10883,2025-08-10,CUST1391,Hyderabad,Electronics,Bluetooth Speaker,2,2400,0.05,4560.0,False,Website,UPI
+ORD11427,2025-08-10,CUST1083,Mumbai,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Store,Debit Card
+ORD10757,2025-08-10,CUST1347,Bengaluru,Home & Kitchen,Mixer Grinder,1,2800,0.05,2660.0,False,Website,UPI
+ORD10805,2025-08-10,CUST1392,Chennai,Sports,Yoga Mat,2,750,0.05,1425.0,False,Store,Credit Card
+ORD11503,2025-08-10,CUST1158,Mumbai,Sports,Dumbbells,2,1500,0.0,3000.0,False,Website,UPI
+ORD10715,2025-08-12,CUST1102,Kolkata,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Website,UPI
+ORD10384,2025-08-12,CUST1030,Mumbai,Fashion,Sneakers,1,2100,0.0,2100.0,False,Website,Cash on Delivery
+ORD11450,2025-08-12,CUST1154,Mumbai,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Mobile App,UPI
+ORD10860,2025-08-12,CUST1405,Chennai,Fashion,Sneakers,1,2100,0.05,0.0,True,Mobile App,UPI
+ORD11197,2025-08-13,CUST1119,Delhi,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Website,Credit Card
+ORD11035,2025-08-13,CUST1385,Delhi,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Store,UPI
+ORD10021,2025-08-13,CUST1247,Chennai,Sports,Yoga Mat,1,750,0.0,750.0,False,Store,Debit Card
+ORD10617,2025-08-13,CUST1122,Bengaluru,Fashion,Backpack,2,1300,0.1,2340.0,False,Mobile App,UPI
+ORD10629,2025-08-14,CUST1233,Hyderabad,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Website,Cash on Delivery
+ORD11313,2025-08-14,CUST1319,Hyderabad,Home & Kitchen,Water Bottle,2,500,0.1,900.0,False,Website,Credit Card
+ORD10596,2025-08-14,CUST1305,Bengaluru,Home & Kitchen,Water Bottle,3,500,0.05,1425.0,False,Mobile App,Credit Card
+ORD11575,2025-08-15,CUST1386,Chennai,Fashion,Backpack,2,1300,0.1,2340.0,False,Mobile App,UPI
+ORD11712,2025-08-15,CUST1249,Bengaluru,Fashion,Sneakers,1,2100,0.1,1890.0,False,Website,UPI
+ORD11040,2025-08-15,CUST1042,Kolkata,Fashion,Casual Shirt,1,900,0.05,855.0,False,Website,Credit Card
+ORD11342,2025-08-16,CUST1433,Kolkata,Sports,Dumbbells,1,1500,0.0,1500.0,False,Website,Credit Card
+ORD11226,2025-08-16,CUST1089,Kolkata,Home & Kitchen,Mixer Grinder,2,2800,0.1,5040.0,False,Mobile App,UPI
+ORD11332,2025-08-16,CUST1237,Bengaluru,Electronics,Wireless Earbuds,2,1800,0.05,3420.0,False,Website,UPI
+ORD11424,2025-08-16,CUST1204,Chennai,Fashion,Sneakers,1,2100,0.1,1890.0,False,Website,Credit Card
+ORD10079,2025-08-16,CUST1244,Delhi,Fashion,Backpack,2,1300,0.0,2600.0,False,Store,Debit Card
+ORD11746,2025-08-16,CUST1255,Kolkata,Electronics,Bluetooth Speaker,3,2400,0.05,6840.0,False,Mobile App,Debit Card
+ORD11026,2025-08-17,CUST1448,Chennai,Sports,Yoga Mat,1,750,0.1,675.0,False,Mobile App,UPI
+ORD10416,2025-08-17,CUST1091,Delhi,Fashion,Casual Shirt,2,900,0.15,1530.0,False,Mobile App,Debit Card
+ORD10267,2025-08-17,CUST1159,Kolkata,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Mobile App,Credit Card
+ORD10282,2025-08-19,CUST1131,Pune,Fashion,Sneakers,1,2100,0.1,1890.0,False,Store,Credit Card
+ORD11754,2025-08-19,CUST1007,Delhi,Fashion,Sneakers,1,2100,0.1,1890.0,False,Mobile App,Debit Card
+ORD10520,2025-08-19,CUST1017,Hyderabad,Fashion,Sneakers,2,2100,0.0,4200.0,False,Mobile App,UPI
+ORD10912,2025-08-19,CUST1359,Bengaluru,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Mobile App,Cash on Delivery
+ORD11569,2025-08-19,CUST1302,Chennai,Beauty,Hair Dryer,2,1700,0.0,3400.0,False,Mobile App,UPI
+ORD10668,2025-08-20,CUST1314,Hyderabad,Home & Kitchen,Bedsheet Set,2,1100,0.0,2200.0,False,Store,Credit Card
+ORD10695,2025-08-20,CUST1252,Chennai,Electronics,Smart Watch,2,3200,0.15,5440.0,False,Mobile App,UPI
+ORD10377,2025-08-20,CUST1202,Pune,Beauty,Face Serum,1,650,0.15,552.5,False,Website,Debit Card
+ORD11431,2025-08-20,CUST1223,Hyderabad,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,UPI
+ORD11674,2025-08-20,CUST1155,Kolkata,Fashion,Sneakers,1,2100,0.15,1785.0,False,Mobile App,Cash on Delivery
+ORD11365,2025-08-21,CUST1271,Pune,Home & Kitchen,Water Bottle,3,500,0.2,1200.0,False,Store,UPI
+ORD10120,2025-08-21,CUST1148,Mumbai,Electronics,Wireless Earbuds,3,1800,0.15,4590.0,False,Mobile App,Credit Card
+ORD11713,2025-08-21,CUST1119,Chennai,Fashion,Casual Shirt,1,900,0.0,900.0,False,Website,Credit Card
+ORD10112,2025-08-21,CUST1090,Hyderabad,Home & Kitchen,Mixer Grinder,1,2800,0.2,2240.0,False,Mobile App,Cash on Delivery
+ORD11245,2025-08-22,CUST1096,Hyderabad,Fashion,Backpack,2,1300,0.05,2470.0,False,Mobile App,UPI
+ORD10418,2025-08-22,CUST1334,Delhi,Sports,Cricket Kit,1,2600,0.05,2470.0,False,Website,UPI
+ORD10678,2025-08-22,CUST1450,Mumbai,Sports,Yoga Mat,1,750,0.05,712.5,False,Mobile App,UPI
+ORD10254,2025-08-23,CUST1093,Pune,Fashion,Sneakers,2,2100,0.05,3990.0,False,Website,Credit Card
+ORD10507,2025-08-23,CUST1221,Mumbai,Beauty,Hair Dryer,3,1700,0.1,4590.0,False,Store,Debit Card
+ORD10266,2025-08-23,CUST1189,Chennai,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Website,UPI
+ORD11114,2025-08-24,CUST1317,Bengaluru,Electronics,Bluetooth Speaker,1,2400,0.15,2040.0,False,Mobile App,Credit Card
+ORD10351,2025-08-24,CUST1125,Bengaluru,Home & Kitchen,Bedsheet Set,1,1100,0.1,990.0,False,Website,Debit Card
+ORD10626,2025-08-25,CUST1295,Mumbai,Home & Kitchen,Mixer Grinder,2,2800,0.0,0.0,True,Mobile App,Credit Card
+ORD10496,2025-08-25,CUST1152,Hyderabad,Electronics,Wireless Earbuds,2,1800,0.0,3600.0,False,Mobile App,UPI
+ORD10789,2025-08-25,CUST1016,Pune,Electronics,Bluetooth Speaker,2,2400,0.15,4080.0,False,Website,Debit Card
+ORD10725,2025-08-25,CUST1273,Kolkata,Electronics,Wireless Earbuds,2,1800,0.1,3240.0,False,Mobile App,UPI
+ORD11767,2025-08-25,CUST1245,Mumbai,Fashion,Backpack,3,1300,0.2,3120.0,False,Mobile App,Credit Card
+ORD11457,2025-08-26,CUST1098,Mumbai,Beauty,Hair Dryer,1,1700,0.05,1615.0,False,Website,Credit Card
+ORD11506,2025-08-26,CUST1038,Pune,Beauty,Face Serum,3,650,0.0,1950.0,False,Mobile App,UPI
+ORD10953,2025-08-26,CUST1146,Delhi,Home & Kitchen,Mixer Grinder,2,2800,0.15,4760.0,False,Website,UPI
+ORD11371,2025-08-26,CUST1314,Hyderabad,Electronics,Wireless Earbuds,4,1800,0.1,6480.0,False,Mobile App,Cash on Delivery
+ORD11775,2025-08-26,CUST1106,Chennai,Sports,Dumbbells,3,1500,0.1,4050.0,False,Store,Credit Card
+ORD11089,2025-08-27,CUST1079,Chennai,Fashion,Sneakers,1,2100,0.0,0.0,True,Mobile App,UPI
+ORD10649,2025-08-27,CUST1142,Pune,Sports,Yoga Mat,1,750,0.05,712.5,False,Mobile App,Debit Card
+ORD11495,2025-08-27,CUST1045,Hyderabad,Sports,Yoga Mat,2,750,0.1,1350.0,False,Mobile App,UPI
+ORD10914,2025-08-27,CUST1077,Chennai,Fashion,Sneakers,1,2100,0.15,1785.0,False,Mobile App,UPI
+ORD10234,2025-08-27,CUST1301,Delhi,Beauty,Hair Dryer,3,1700,0.0,5100.0,False,Website,Credit Card
+ORD10689,2025-08-27,CUST1072,Pune,Fashion,Backpack,1,1300,0.05,1235.0,False,Website,Credit Card
+ORD11395,2025-08-28,CUST1096,Kolkata,Beauty,Face Serum,1,650,0.0,650.0,False,Website,UPI
+ORD10839,2025-08-28,CUST1194,Bengaluru,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Website,Cash on Delivery
+ORD11490,2025-08-28,CUST1283,Pune,Fashion,Backpack,4,1300,0.15,4420.0,False,Store,Credit Card
+ORD10824,2025-08-29,CUST1148,Mumbai,Fashion,Sneakers,1,2100,0.2,1680.0,False,Website,Debit Card
+ORD10113,2025-08-29,CUST1205,Bengaluru,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Website,Credit Card
+ORD11658,2025-08-30,CUST1282,Bengaluru,Home & Kitchen,Water Bottle,1,500,0.15,425.0,False,Website,UPI
+ORD11585,2025-08-30,CUST1016,Pune,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Website,Credit Card
+ORD10910,2025-08-30,CUST1161,Pune,Electronics,Wireless Earbuds,2,1800,0.1,3240.0,False,Mobile App,Debit Card
+ORD10429,2025-08-30,CUST1193,Delhi,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Mobile App,Credit Card
+ORD10523,2025-08-30,CUST1348,Hyderabad,Sports,Cricket Kit,2,2600,0.15,4420.0,False,Mobile App,Credit Card
+ORD11762,2025-08-30,CUST1447,Pune,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Website,UPI
+ORD11618,2025-08-31,CUST1027,Mumbai,Fashion,Casual Shirt,2,900,0.0,1800.0,False,Mobile App,Debit Card
+ORD10747,2025-09-01,CUST1215,Kolkata,Beauty,Hair Dryer,1,1700,0.0,1700.0,False,Store,UPI
+ORD11737,2025-09-02,CUST1283,Mumbai,Electronics,Bluetooth Speaker,3,2400,0.15,6120.0,False,Website,Debit Card
+ORD11781,2025-09-02,CUST1143,Pune,Electronics,Wireless Earbuds,2,1800,0.0,3600.0,False,Mobile App,UPI
+ORD11732,2025-09-03,CUST1330,Chennai,Fashion,Backpack,1,1300,0.05,1235.0,False,Website,Credit Card
+ORD10316,2025-09-03,CUST1196,Bengaluru,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Store,Cash on Delivery
+ORD11217,2025-09-04,CUST1177,Bengaluru,Sports,Cricket Kit,1,2600,0.05,2470.0,False,Website,Credit Card
+ORD10324,2025-09-04,CUST1040,Chennai,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,Cash on Delivery
+ORD10782,2025-09-05,CUST1142,Chennai,Fashion,Sneakers,2,2100,0.0,4200.0,False,Store,Cash on Delivery
+ORD10554,2025-09-05,CUST1129,Hyderabad,Fashion,Sneakers,1,2100,0.0,2100.0,False,Website,Cash on Delivery
+ORD10837,2025-09-05,CUST1398,Delhi,Fashion,Sneakers,1,2100,0.0,2100.0,False,Mobile App,UPI
+ORD11715,2025-09-05,CUST1415,Bengaluru,Fashion,Backpack,2,1300,0.0,2600.0,False,Mobile App,UPI
+ORD11289,2025-09-06,CUST1082,Hyderabad,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Website,Credit Card
+ORD11363,2025-09-06,CUST1243,Chennai,Beauty,Face Serum,1,650,0.0,650.0,False,Mobile App,Credit Card
+ORD11622,2025-09-06,CUST1269,Delhi,Fashion,Casual Shirt,1,900,0.05,855.0,False,Website,UPI
+ORD10481,2025-09-07,CUST1401,Mumbai,Home & Kitchen,Bedsheet Set,2,1100,0.1,1980.0,False,Mobile App,Debit Card
+ORD10474,2025-09-07,CUST1280,Pune,Sports,Cricket Kit,4,2600,0.0,10400.0,False,Website,UPI
+ORD11690,2025-09-07,CUST1266,Hyderabad,Home & Kitchen,Bedsheet Set,1,1100,0.15,935.0,False,Mobile App,Credit Card
+ORD10486,2025-09-07,CUST1103,Hyderabad,Sports,Dumbbells,2,1500,0.05,2850.0,False,Store,Debit Card
+ORD11158,2025-09-08,CUST1197,Hyderabad,Sports,Cricket Kit,1,2600,0.05,2470.0,False,Mobile App,Cash on Delivery
+ORD10242,2025-09-08,CUST1235,Delhi,Fashion,Casual Shirt,2,900,0.1,1620.0,False,Mobile App,UPI
+ORD10919,2025-09-08,CUST1144,Hyderabad,Home & Kitchen,Mixer Grinder,1,2800,0.05,2660.0,False,Website,UPI
+ORD11488,2025-09-09,CUST1316,Chennai,Fashion,Sneakers,1,2100,0.2,1680.0,False,Mobile App,UPI
+ORD11235,2025-09-09,CUST1304,Kolkata,Fashion,Sneakers,1,2100,0.05,1995.0,False,Website,UPI
+ORD10898,2025-09-10,CUST1379,Mumbai,Sports,Yoga Mat,3,750,0.0,2250.0,False,Mobile App,UPI
+ORD10980,2025-09-10,CUST1116,Delhi,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Mobile App,UPI
+ORD10719,2025-09-11,CUST1023,Kolkata,Electronics,Bluetooth Speaker,1,2400,0.2,1920.0,False,Website,UPI
+ORD10798,2025-09-11,CUST1062,Kolkata,Sports,Yoga Mat,1,750,0.05,712.5,False,Mobile App,Debit Card
+ORD10135,2025-09-11,CUST1318,Mumbai,Sports,Cricket Kit,3,2600,0.0,7800.0,False,Mobile App,UPI
+ORD11384,2025-09-12,CUST1274,Chennai,Fashion,Casual Shirt,3,900,0.05,2565.0,False,Store,UPI
+ORD11403,2025-09-12,CUST1168,Pune,Fashion,Backpack,1,1300,0.1,1170.0,False,Website,Credit Card
+ORD11050,2025-09-12,CUST1325,Delhi,Beauty,Hair Dryer,1,1700,0.05,1615.0,False,Store,Debit Card
+ORD10935,2025-09-12,CUST1198,Bengaluru,Fashion,Sneakers,1,2100,0.05,1995.0,False,Mobile App,Cash on Delivery
+ORD10727,2025-09-14,CUST1229,Delhi,Beauty,Face Serum,1,650,0.0,650.0,False,Mobile App,Debit Card
+ORD11374,2025-09-15,CUST1180,Kolkata,Electronics,Bluetooth Speaker,1,2400,0.2,1920.0,False,Mobile App,Debit Card
+ORD10413,2025-09-16,CUST1214,Chennai,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Website,Cash on Delivery
+ORD10552,2025-09-17,CUST1102,Bengaluru,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Website,Debit Card
+ORD11016,2025-09-17,CUST1019,Chennai,Home & Kitchen,Water Bottle,2,500,0.0,1000.0,False,Mobile App,Debit Card
+ORD11789,2025-09-17,CUST1426,Chennai,Fashion,Backpack,1,1300,0.2,1040.0,False,Website,UPI
+ORD10122,2025-09-18,CUST1071,Kolkata,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Website,Credit Card
+ORD10380,2025-09-18,CUST1411,Hyderabad,Electronics,Wireless Earbuds,4,1800,0.1,6480.0,False,Website,Credit Card
+ORD10190,2025-09-19,CUST1045,Kolkata,Beauty,Hair Dryer,3,1700,0.0,5100.0,False,Website,UPI
+ORD10390,2025-09-20,CUST1344,Pune,Home & Kitchen,Bedsheet Set,1,1100,0.1,990.0,False,Website,UPI
+ORD11274,2025-09-20,CUST1242,Bengaluru,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Store,UPI
+ORD10117,2025-09-20,CUST1050,Delhi,Beauty,Hair Dryer,1,1700,0.05,1615.0,False,Mobile App,UPI
+ORD11261,2025-09-21,CUST1232,Delhi,Electronics,Smart Watch,1,3200,0.2,2560.0,False,Mobile App,Debit Card
+ORD10542,2025-09-21,CUST1394,Mumbai,Sports,Dumbbells,1,1500,0.2,1200.0,False,Store,UPI
+ORD11631,2025-09-21,CUST1083,Delhi,Fashion,Backpack,1,1300,0.1,1170.0,False,Mobile App,Credit Card
+ORD10058,2025-09-21,CUST1201,Bengaluru,Fashion,Backpack,2,1300,0.1,2340.0,False,Store,UPI
+ORD11456,2025-09-21,CUST1093,Bengaluru,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Mobile App,UPI
+ORD10442,2025-09-22,CUST1002,Bengaluru,Fashion,Backpack,1,1300,0.0,1300.0,False,Mobile App,Debit Card
+ORD10276,2025-09-22,CUST1055,Pune,Sports,Yoga Mat,3,750,0.0,2250.0,False,Mobile App,Credit Card
+ORD10483,2025-09-23,CUST1365,Hyderabad,Fashion,Backpack,2,1300,0.0,2600.0,False,Mobile App,UPI
+ORD10752,2025-09-23,CUST1077,Pune,Beauty,Skincare Kit,2,1250,0.1,0.0,True,Website,UPI
+ORD11154,2025-09-23,CUST1120,Chennai,Beauty,Face Serum,4,650,0.1,2340.0,False,Website,Debit Card
+ORD11080,2025-09-23,CUST1335,Chennai,Home & Kitchen,Mixer Grinder,1,2800,0.05,2660.0,False,Mobile App,UPI
+ORD10306,2025-09-23,CUST1378,Pune,Electronics,Bluetooth Speaker,1,2400,0.05,2280.0,False,Website,UPI
+ORD10870,2025-09-23,CUST1437,Mumbai,Home & Kitchen,Mixer Grinder,2,2800,0.05,5320.0,False,Mobile App,Cash on Delivery
+ORD10311,2025-09-24,CUST1385,Chennai,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Mobile App,Debit Card
+ORD11592,2025-09-25,CUST1290,Kolkata,Home & Kitchen,Water Bottle,3,500,0.0,1500.0,False,Mobile App,Cash on Delivery
+ORD11184,2025-09-25,CUST1268,Bengaluru,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Mobile App,UPI
+ORD10275,2025-09-25,CUST1229,Mumbai,Electronics,Bluetooth Speaker,2,2400,0.15,4080.0,False,Website,Credit Card
+ORD10884,2025-09-25,CUST1007,Pune,Beauty,Hair Dryer,2,1700,0.2,2720.0,False,Mobile App,UPI
+ORD10961,2025-09-25,CUST1313,Delhi,Home & Kitchen,Bedsheet Set,1,1100,0.15,0.0,True,Mobile App,Debit Card
+ORD10797,2025-09-26,CUST1145,Pune,Beauty,Hair Dryer,3,1700,0.0,5100.0,False,Website,UPI
+ORD10111,2025-09-26,CUST1153,Chennai,Home & Kitchen,Water Bottle,3,500,0.05,1425.0,False,Mobile App,UPI
+ORD11572,2025-09-26,CUST1049,Bengaluru,Fashion,Backpack,2,1300,0.15,2210.0,False,Mobile App,UPI
+ORD11220,2025-09-26,CUST1025,Mumbai,Electronics,Wireless Earbuds,2,1800,0.05,3420.0,False,Website,UPI
+ORD11177,2025-09-27,CUST1276,Kolkata,Home & Kitchen,Bedsheet Set,1,1100,0.05,1045.0,False,Store,Credit Card
+ORD11075,2025-09-27,CUST1374,Pune,Fashion,Backpack,1,1300,0.1,1170.0,False,Mobile App,UPI
+ORD11232,2025-09-28,CUST1339,Bengaluru,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Website,UPI
+ORD11534,2025-09-28,CUST1024,Bengaluru,Electronics,Bluetooth Speaker,1,2400,0.0,0.0,True,Store,UPI
+ORD11090,2025-09-28,CUST1263,Hyderabad,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Mobile App,UPI
+ORD10931,2025-09-29,CUST1332,Pune,Beauty,Skincare Kit,2,1250,0.0,0.0,True,Mobile App,UPI
+ORD11780,2025-09-30,CUST1294,Pune,Electronics,Bluetooth Speaker,1,2400,0.05,2280.0,False,Mobile App,UPI
+ORD10303,2025-09-30,CUST1045,Bengaluru,Home & Kitchen,Mixer Grinder,1,2800,0.2,2240.0,False,Mobile App,UPI
+ORD10459,2025-10-01,CUST1049,Pune,Fashion,Casual Shirt,1,900,0.0,900.0,False,Website,Credit Card
+ORD11159,2025-10-01,CUST1137,Kolkata,Beauty,Face Serum,1,650,0.15,552.5,False,Website,Debit Card
+ORD10363,2025-10-01,CUST1197,Kolkata,Electronics,Bluetooth Speaker,2,2400,0.05,4560.0,False,Website,Cash on Delivery
+ORD10786,2025-10-01,CUST1088,Mumbai,Fashion,Backpack,1,1300,0.0,1300.0,False,Mobile App,Cash on Delivery
+ORD10209,2025-10-02,CUST1387,Kolkata,Beauty,Skincare Kit,2,1250,0.0,0.0,True,Website,Credit Card
+ORD10121,2025-10-02,CUST1041,Mumbai,Fashion,Sneakers,1,2100,0.0,2100.0,False,Store,UPI
+ORD10290,2025-10-02,CUST1046,Delhi,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Mobile App,Cash on Delivery
+ORD11686,2025-10-02,CUST1274,Kolkata,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Website,UPI
+ORD11142,2025-10-03,CUST1055,Pune,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Website,Debit Card
+ORD11222,2025-10-04,CUST1165,Mumbai,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Mobile App,UPI
+ORD10191,2025-10-04,CUST1377,Bengaluru,Home & Kitchen,Mixer Grinder,3,2800,0.1,7560.0,False,Website,Credit Card
+ORD10952,2025-10-05,CUST1172,Chennai,Sports,Yoga Mat,2,750,0.1,1350.0,False,Mobile App,Debit Card
+ORD11157,2025-10-05,CUST1405,Delhi,Beauty,Hair Dryer,1,1700,0.0,1700.0,False,Store,UPI
+ORD11343,2025-10-05,CUST1416,Delhi,Fashion,Sneakers,2,2100,0.05,3990.0,False,Website,Debit Card
+ORD10422,2025-10-06,CUST1006,Bengaluru,Fashion,Casual Shirt,3,900,0.0,2700.0,False,Mobile App,Credit Card
+ORD10362,2025-10-06,CUST1291,Pune,Electronics,Wireless Earbuds,1,1800,0.2,1440.0,False,Store,UPI
+ORD10599,2025-10-06,CUST1062,Pune,Sports,Dumbbells,1,1500,0.1,1350.0,False,Mobile App,UPI
+ORD10449,2025-10-06,CUST1175,Chennai,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Store,UPI
+ORD10522,2025-10-06,CUST1114,Chennai,Fashion,Sneakers,4,2100,0.1,7560.0,False,Mobile App,Credit Card
+ORD10876,2025-10-07,CUST1337,Mumbai,Sports,Dumbbells,2,1500,0.05,2850.0,False,Store,UPI
+ORD11244,2025-10-07,CUST1090,Mumbai,Electronics,Wireless Earbuds,2,1800,0.0,3600.0,False,Website,Cash on Delivery
+ORD11417,2025-10-07,CUST1435,Chennai,Sports,Dumbbells,2,1500,0.2,2400.0,False,Website,UPI
+ORD11064,2025-10-08,CUST1232,Kolkata,Fashion,Backpack,1,1300,0.0,1300.0,False,Website,Credit Card
+ORD11574,2025-10-08,CUST1359,Delhi,Fashion,Sneakers,1,2100,0.05,1995.0,False,Mobile App,Cash on Delivery
+ORD11359,2025-10-08,CUST1349,Kolkata,Fashion,Sneakers,1,2100,0.0,2100.0,False,Mobile App,UPI
+ORD10140,2025-10-08,CUST1265,Delhi,Sports,Cricket Kit,4,2600,0.0,10400.0,False,Website,Cash on Delivery
+ORD11784,2025-10-09,CUST1091,Mumbai,Home & Kitchen,Bedsheet Set,2,1100,0.15,1870.0,False,Store,Debit Card
+ORD10261,2025-10-09,CUST1168,Bengaluru,Electronics,Smart Watch,2,3200,0.0,6400.0,False,Website,UPI
+ORD10454,2025-10-09,CUST1065,Bengaluru,Home & Kitchen,Bedsheet Set,3,1100,0.1,2970.0,False,Website,Cash on Delivery
+ORD10756,2025-10-10,CUST1210,Chennai,Electronics,Smart Watch,2,3200,0.2,5120.0,False,Mobile App,UPI
+ORD11769,2025-10-10,CUST1027,Delhi,Beauty,Hair Dryer,1,1700,0.15,1445.0,False,Website,Credit Card
+ORD11002,2025-10-10,CUST1046,Chennai,Home & Kitchen,Bedsheet Set,4,1100,0.1,3960.0,False,Website,UPI
+ORD10583,2025-10-12,CUST1370,Kolkata,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Mobile App,UPI
+ORD10825,2025-10-12,CUST1404,Bengaluru,Beauty,Hair Dryer,4,1700,0.0,6800.0,False,Website,UPI
+ORD11273,2025-10-12,CUST1142,Pune,Beauty,Face Serum,1,650,0.1,585.0,False,Website,UPI
+ORD11523,2025-10-12,CUST1049,Delhi,Sports,Cricket Kit,1,2600,0.05,2470.0,False,Store,Credit Card
+ORD10502,2025-10-13,CUST1248,Hyderabad,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Mobile App,Credit Card
+ORD10949,2025-10-14,CUST1146,Mumbai,Fashion,Sneakers,1,2100,0.2,1680.0,False,Mobile App,Cash on Delivery
+ORD10005,2025-10-15,CUST1309,Mumbai,Fashion,Casual Shirt,1,900,0.0,900.0,False,Website,Credit Card
+ORD11223,2025-10-15,CUST1341,Mumbai,Home & Kitchen,Mixer Grinder,2,2800,0.15,4760.0,False,Mobile App,UPI
+ORD10794,2025-10-15,CUST1333,Pune,Home & Kitchen,Mixer Grinder,3,2800,0.1,7560.0,False,Mobile App,Cash on Delivery
+ORD11121,2025-10-16,CUST1069,Bengaluru,Fashion,Casual Shirt,2,900,0.1,1620.0,False,Mobile App,UPI
+ORD11323,2025-10-16,CUST1393,Chennai,Fashion,Backpack,1,1300,0.0,1300.0,False,Mobile App,Credit Card
+ORD11793,2025-10-16,CUST1326,Chennai,Beauty,Hair Dryer,1,1700,0.05,1615.0,False,Mobile App,UPI
+ORD10717,2025-10-16,CUST1345,Kolkata,Fashion,Backpack,1,1300,0.15,1105.0,False,Website,Cash on Delivery
+ORD10127,2025-10-17,CUST1277,Kolkata,Fashion,Backpack,2,1300,0.1,2340.0,False,Website,UPI
+ORD10359,2025-10-18,CUST1102,Hyderabad,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Mobile App,Credit Card
+ORD11082,2025-10-18,CUST1187,Hyderabad,Home & Kitchen,Water Bottle,1,500,0.2,400.0,False,Website,UPI
+ORD10671,2025-10-18,CUST1193,Kolkata,Electronics,Smart Watch,1,3200,0.15,2720.0,False,Mobile App,Debit Card
+ORD10882,2025-10-19,CUST1445,Mumbai,Fashion,Sneakers,4,2100,0.0,8400.0,False,Website,UPI
+ORD10591,2025-10-20,CUST1346,Chennai,Home & Kitchen,Water Bottle,1,500,0.1,450.0,False,Store,UPI
+ORD10059,2025-10-20,CUST1208,Mumbai,Home & Kitchen,Water Bottle,2,500,0.2,800.0,False,Mobile App,Credit Card
+ORD11589,2025-10-21,CUST1110,Bengaluru,Beauty,Hair Dryer,1,1700,0.0,1700.0,False,Mobile App,UPI
+ORD11299,2025-10-21,CUST1421,Bengaluru,Fashion,Backpack,2,1300,0.1,2340.0,False,Mobile App,Cash on Delivery
+ORD11168,2025-10-21,CUST1381,Hyderabad,Home & Kitchen,Water Bottle,1,500,0.0,0.0,True,Store,UPI
+ORD10588,2025-10-21,CUST1442,Mumbai,Fashion,Sneakers,1,2100,0.1,1890.0,False,Website,UPI
+ORD10075,2025-10-21,CUST1237,Pune,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Store,Credit Card
+ORD10587,2025-10-22,CUST1358,Delhi,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Mobile App,Credit Card
+ORD11679,2025-10-23,CUST1176,Kolkata,Fashion,Sneakers,4,2100,0.05,7980.0,False,Store,Credit Card
+ORD11280,2025-10-23,CUST1033,Bengaluru,Fashion,Sneakers,2,2100,0.0,4200.0,False,Website,UPI
+ORD10760,2025-10-24,CUST1295,Chennai,Electronics,Wireless Earbuds,2,1800,0.05,3420.0,False,Website,Cash on Delivery
+ORD10966,2025-10-25,CUST1428,Chennai,Sports,Yoga Mat,1,750,0.05,712.5,False,Website,UPI
+ORD11369,2025-10-25,CUST1116,Bengaluru,Sports,Dumbbells,4,1500,0.15,5100.0,False,Mobile App,Cash on Delivery
+ORD10548,2025-10-25,CUST1350,Chennai,Electronics,Bluetooth Speaker,3,2400,0.0,7200.0,False,Website,Credit Card
+ORD10116,2025-10-25,CUST1037,Bengaluru,Beauty,Face Serum,2,650,0.05,1235.0,False,Website,Cash on Delivery
+ORD11334,2025-10-25,CUST1294,Hyderabad,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Website,Debit Card
+ORD11794,2025-10-26,CUST1026,Kolkata,Fashion,Sneakers,1,2100,0.15,1785.0,False,Website,Debit Card
+ORD10607,2025-10-27,CUST1144,Hyderabad,Beauty,Face Serum,1,650,0.1,585.0,False,Website,Cash on Delivery
+ORD11474,2025-10-27,CUST1069,Bengaluru,Electronics,Smart Watch,2,3200,0.0,6400.0,False,Mobile App,Credit Card
+ORD10763,2025-10-27,CUST1336,Bengaluru,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Store,Debit Card
+ORD11432,2025-10-27,CUST1148,Hyderabad,Home & Kitchen,Bedsheet Set,2,1100,0.2,1760.0,False,Mobile App,UPI
+ORD11505,2025-10-27,CUST1133,Mumbai,Electronics,Bluetooth Speaker,1,2400,0.15,2040.0,False,Mobile App,Credit Card
+ORD10654,2025-10-27,CUST1042,Bengaluru,Fashion,Sneakers,1,2100,0.0,2100.0,False,Store,Cash on Delivery
+ORD11164,2025-10-28,CUST1416,Pune,Fashion,Casual Shirt,2,900,0.15,1530.0,False,Website,Credit Card
+ORD11499,2025-10-29,CUST1411,Pune,Fashion,Casual Shirt,1,900,0.0,900.0,False,Store,UPI
+ORD10073,2025-10-29,CUST1382,Mumbai,Home & Kitchen,Bedsheet Set,3,1100,0.0,3300.0,False,Website,UPI
+ORD11051,2025-10-29,CUST1440,Delhi,Electronics,Smart Watch,2,3200,0.15,5440.0,False,Website,Debit Card
+ORD11260,2025-10-30,CUST1254,Bengaluru,Beauty,Face Serum,1,650,0.1,585.0,False,Mobile App,Debit Card
+ORD11296,2025-10-31,CUST1345,Bengaluru,Home & Kitchen,Bedsheet Set,1,1100,0.1,990.0,False,Mobile App,Credit Card
+ORD10326,2025-11-01,CUST1046,Bengaluru,Home & Kitchen,Water Bottle,1,500,0.1,0.0,True,Mobile App,UPI
+ORD10428,2025-11-01,CUST1225,Chennai,Beauty,Hair Dryer,1,1700,0.15,1445.0,False,Mobile App,UPI
+ORD11445,2025-11-01,CUST1136,Kolkata,Electronics,Smart Watch,2,3200,0.05,6080.0,False,Mobile App,Credit Card
+ORD10346,2025-11-02,CUST1267,Kolkata,Sports,Cricket Kit,1,2600,0.0,2600.0,False,Mobile App,Debit Card
+ORD10547,2025-11-03,CUST1038,Bengaluru,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,UPI
+ORD10584,2025-11-03,CUST1312,Bengaluru,Fashion,Sneakers,2,2100,0.0,4200.0,False,Website,UPI
+ORD10922,2025-11-04,CUST1032,Delhi,Sports,Dumbbells,1,1500,0.15,1275.0,False,Mobile App,UPI
+ORD11004,2025-11-04,CUST1390,Pune,Fashion,Casual Shirt,1,900,0.1,810.0,False,Mobile App,UPI
+ORD11009,2025-11-04,CUST1119,Kolkata,Electronics,Bluetooth Speaker,1,2400,0.05,2280.0,False,Mobile App,Credit Card
+ORD10453,2025-11-05,CUST1111,Bengaluru,Electronics,Smart Watch,1,3200,0.2,2560.0,False,Mobile App,Debit Card
+ORD11645,2025-11-06,CUST1204,Mumbai,Home & Kitchen,Water Bottle,3,500,0.15,1275.0,False,Store,UPI
+ORD10219,2025-11-06,CUST1056,Mumbai,Home & Kitchen,Bedsheet Set,2,1100,0.05,2090.0,False,Mobile App,UPI
+ORD10109,2025-11-07,CUST1002,Bengaluru,Sports,Yoga Mat,3,750,0.15,1912.5,False,Mobile App,UPI
+ORD11013,2025-11-07,CUST1331,Bengaluru,Home & Kitchen,Mixer Grinder,1,2800,0.2,2240.0,False,Mobile App,Debit Card
+ORD10284,2025-11-07,CUST1376,Kolkata,Electronics,Smart Watch,2,3200,0.05,6080.0,False,Mobile App,Credit Card
+ORD11596,2025-11-07,CUST1252,Hyderabad,Home & Kitchen,Bedsheet Set,1,1100,0.1,990.0,False,Website,UPI
+ORD11613,2025-11-08,CUST1007,Delhi,Home & Kitchen,Mixer Grinder,2,2800,0.05,5320.0,False,Mobile App,Cash on Delivery
+ORD10280,2025-11-08,CUST1383,Chennai,Sports,Yoga Mat,2,750,0.15,1275.0,False,Mobile App,Credit Card
+ORD10928,2025-11-08,CUST1239,Bengaluru,Sports,Yoga Mat,1,750,0.0,750.0,False,Website,Credit Card
+ORD10044,2025-11-08,CUST1023,Hyderabad,Beauty,Skincare Kit,3,1250,0.0,3750.0,False,Mobile App,UPI
+ORD10285,2025-11-08,CUST1320,Bengaluru,Beauty,Skincare Kit,3,1250,0.0,3750.0,False,Store,Credit Card
+ORD10226,2025-11-08,CUST1252,Pune,Home & Kitchen,Water Bottle,1,500,0.1,450.0,False,Website,Credit Card
+ORD11531,2025-11-09,CUST1161,Mumbai,Electronics,Bluetooth Speaker,1,2400,0.15,2040.0,False,Mobile App,Debit Card
+ORD11321,2025-11-10,CUST1124,Mumbai,Home & Kitchen,Water Bottle,2,500,0.0,1000.0,False,Website,Debit Card
+ORD10493,2025-11-10,CUST1418,Bengaluru,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Website,Credit Card
+ORD10973,2025-11-10,CUST1091,Chennai,Sports,Yoga Mat,1,750,0.1,675.0,False,Mobile App,UPI
+ORD10561,2025-11-10,CUST1278,Bengaluru,Home & Kitchen,Water Bottle,2,500,0.0,1000.0,False,Mobile App,UPI
+ORD10067,2025-11-11,CUST1417,Pune,Fashion,Backpack,2,1300,0.1,2340.0,False,Website,UPI
+ORD10093,2025-11-11,CUST1131,Hyderabad,Fashion,Casual Shirt,1,900,0.05,0.0,True,Store,UPI
+ORD11132,2025-11-12,CUST1232,Delhi,Fashion,Backpack,1,1300,0.1,1170.0,False,Store,Cash on Delivery
+ORD11055,2025-11-13,CUST1180,Delhi,Home & Kitchen,Bedsheet Set,2,1100,0.15,1870.0,False,Store,UPI
+ORD10693,2025-11-13,CUST1299,Mumbai,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Mobile App,Credit Card
+ORD10053,2025-11-13,CUST1410,Hyderabad,Beauty,Face Serum,1,650,0.15,552.5,False,Website,UPI
+ORD10982,2025-11-14,CUST1410,Mumbai,Beauty,Face Serum,1,650,0.15,552.5,False,Website,Debit Card
+ORD10147,2025-11-14,CUST1148,Delhi,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Mobile App,Debit Card
+ORD11625,2025-11-14,CUST1106,Chennai,Electronics,Smart Watch,2,3200,0.05,6080.0,False,Store,Credit Card
+ORD10729,2025-11-14,CUST1234,Delhi,Electronics,Smart Watch,2,3200,0.0,6400.0,False,Mobile App,UPI
+ORD10576,2025-11-14,CUST1336,Chennai,Sports,Cricket Kit,4,2600,0.1,9360.0,False,Store,UPI
+ORD10802,2025-11-15,CUST1220,Kolkata,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Mobile App,UPI
+ORD10602,2025-11-16,CUST1175,Kolkata,Home & Kitchen,Water Bottle,1,500,0.1,450.0,False,Mobile App,UPI
+ORD10556,2025-11-16,CUST1408,Mumbai,Fashion,Casual Shirt,3,900,0.15,2295.0,False,Mobile App,Credit Card
+ORD11768,2025-11-16,CUST1013,Bengaluru,Sports,Cricket Kit,1,2600,0.15,2210.0,False,Mobile App,Debit Card
+ORD11340,2025-11-16,CUST1288,Delhi,Electronics,Smart Watch,2,3200,0.0,6400.0,False,Website,Credit Card
+ORD10322,2025-11-17,CUST1215,Delhi,Sports,Cricket Kit,1,2600,0.1,2340.0,False,Mobile App,Credit Card
+ORD10812,2025-11-17,CUST1262,Bengaluru,Sports,Yoga Mat,1,750,0.1,675.0,False,Store,UPI
+ORD11787,2025-11-17,CUST1125,Kolkata,Fashion,Sneakers,3,2100,0.05,5985.0,False,Mobile App,Cash on Delivery
+ORD10350,2025-11-18,CUST1383,Chennai,Sports,Dumbbells,2,1500,0.1,2700.0,False,Mobile App,Debit Card
+ORD11193,2025-11-18,CUST1393,Kolkata,Electronics,Bluetooth Speaker,2,2400,0.0,4800.0,False,Mobile App,Credit Card
+ORD10383,2025-11-19,CUST1362,Mumbai,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Website,Cash on Delivery
+ORD11422,2025-11-19,CUST1123,Kolkata,Beauty,Hair Dryer,1,1700,0.05,1615.0,False,Website,UPI
+ORD11091,2025-11-19,CUST1199,Kolkata,Home & Kitchen,Bedsheet Set,2,1100,0.1,1980.0,False,Store,UPI
+ORD11130,2025-11-19,CUST1149,Mumbai,Sports,Cricket Kit,1,2600,0.0,2600.0,False,Mobile App,UPI
+ORD10859,2025-11-20,CUST1303,Mumbai,Fashion,Sneakers,1,2100,0.0,2100.0,False,Mobile App,Credit Card
+ORD11486,2025-11-20,CUST1400,Chennai,Beauty,Hair Dryer,2,1700,0.2,2720.0,False,Store,UPI
+ORD11735,2025-11-21,CUST1433,Bengaluru,Sports,Dumbbells,1,1500,0.0,1500.0,False,Mobile App,UPI
+ORD10358,2025-11-21,CUST1308,Mumbai,Fashion,Sneakers,2,2100,0.05,3990.0,False,Website,UPI
+ORD10155,2025-11-21,CUST1048,Chennai,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Website,UPI
+ORD10988,2025-11-21,CUST1317,Pune,Electronics,Smart Watch,3,3200,0.0,9600.0,False,Store,Credit Card
+ORD11231,2025-11-21,CUST1257,Mumbai,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Store,UPI
+ORD11288,2025-11-22,CUST1093,Pune,Fashion,Backpack,2,1300,0.2,2080.0,False,Mobile App,Credit Card
+ORD11292,2025-11-22,CUST1273,Hyderabad,Sports,Cricket Kit,1,2600,0.15,2210.0,False,Website,Cash on Delivery
+ORD10818,2025-11-22,CUST1084,Bengaluru,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Store,Credit Card
+ORD10281,2025-11-23,CUST1085,Bengaluru,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Website,Credit Card
+ORD11325,2025-11-23,CUST1137,Mumbai,Fashion,Sneakers,2,2100,0.05,3990.0,False,Website,Cash on Delivery
+ORD10530,2025-11-24,CUST1364,Kolkata,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Mobile App,Credit Card
+ORD10107,2025-11-24,CUST1443,Kolkata,Sports,Yoga Mat,1,750,0.0,750.0,False,Website,Credit Card
+ORD10937,2025-11-24,CUST1041,Hyderabad,Electronics,Wireless Earbuds,3,1800,0.2,4320.0,False,Store,Debit Card
+ORD11151,2025-11-24,CUST1350,Delhi,Sports,Yoga Mat,1,750,0.05,0.0,True,Mobile App,UPI
+ORD11738,2025-11-24,CUST1033,Pune,Fashion,Sneakers,1,2100,0.1,1890.0,False,Mobile App,Credit Card
+ORD11788,2025-11-26,CUST1339,Pune,Fashion,Casual Shirt,1,900,0.1,810.0,False,Mobile App,UPI
+ORD10183,2025-11-26,CUST1056,Mumbai,Fashion,Casual Shirt,3,900,0.05,2565.0,False,Website,UPI
+ORD11532,2025-11-26,CUST1427,Hyderabad,Fashion,Sneakers,1,2100,0.0,2100.0,False,Website,Cash on Delivery
+ORD11677,2025-11-26,CUST1414,Bengaluru,Electronics,Wireless Earbuds,2,1800,0.0,3600.0,False,Website,UPI
+ORD10277,2025-11-26,CUST1116,Mumbai,Electronics,Wireless Earbuds,4,1800,0.05,6840.0,False,Store,UPI
+ORD10367,2025-11-28,CUST1324,Kolkata,Home & Kitchen,Water Bottle,2,500,0.0,1000.0,False,Mobile App,Credit Card
+ORD10959,2025-11-28,CUST1287,Mumbai,Fashion,Casual Shirt,2,900,0.05,1710.0,False,Store,UPI
+ORD11116,2025-11-28,CUST1279,Mumbai,Beauty,Hair Dryer,1,1700,0.0,1700.0,False,Mobile App,Cash on Delivery
+ORD11683,2025-11-28,CUST1065,Mumbai,Beauty,Face Serum,2,650,0.05,0.0,True,Mobile App,UPI
+ORD11066,2025-11-29,CUST1024,Delhi,Fashion,Sneakers,4,2100,0.05,7980.0,False,Store,Debit Card
+ORD11437,2025-11-29,CUST1439,Bengaluru,Beauty,Face Serum,1,650,0.0,0.0,True,Mobile App,UPI
+ORD11467,2025-11-29,CUST1255,Hyderabad,Electronics,Bluetooth Speaker,3,2400,0.05,6840.0,False,Store,Cash on Delivery
+ORD11665,2025-11-29,CUST1431,Chennai,Beauty,Face Serum,1,650,0.0,650.0,False,Mobile App,UPI
+ORD11561,2025-11-29,CUST1405,Pune,Home & Kitchen,Bedsheet Set,1,1100,0.15,935.0,False,Website,Credit Card
+ORD10944,2025-11-30,CUST1305,Hyderabad,Fashion,Sneakers,1,2100,0.0,2100.0,False,Store,Debit Card
+ORD11120,2025-11-30,CUST1347,Pune,Sports,Yoga Mat,1,750,0.05,712.5,False,Website,Credit Card
+ORD11381,2025-11-30,CUST1252,Delhi,Fashion,Backpack,2,1300,0.0,2600.0,False,Store,Credit Card
+ORD10174,2025-12-01,CUST1175,Hyderabad,Electronics,Bluetooth Speaker,2,2400,0.0,4800.0,False,Store,Debit Card
+ORD10050,2025-12-01,CUST1195,Chennai,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Mobile App,Credit Card
+ORD11099,2025-12-01,CUST1388,Delhi,Electronics,Bluetooth Speaker,2,2400,0.1,4320.0,False,Store,Cash on Delivery
+ORD10765,2025-12-02,CUST1301,Hyderabad,Sports,Yoga Mat,1,750,0.1,675.0,False,Store,UPI
+ORD11565,2025-12-03,CUST1071,Chennai,Beauty,Face Serum,1,650,0.1,585.0,False,Website,UPI
+ORD10364,2025-12-04,CUST1178,Mumbai,Home & Kitchen,Water Bottle,4,500,0.0,2000.0,False,Mobile App,UPI
+ORD11743,2025-12-04,CUST1203,Chennai,Fashion,Backpack,2,1300,0.15,2210.0,False,Mobile App,UPI
+ORD11611,2025-12-04,CUST1028,Delhi,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Website,UPI
+ORD11527,2025-12-05,CUST1419,Kolkata,Electronics,Wireless Earbuds,2,1800,0.0,3600.0,False,Mobile App,UPI
+ORD10847,2025-12-06,CUST1411,Kolkata,Fashion,Backpack,1,1300,0.1,1170.0,False,Mobile App,UPI
+ORD10851,2025-12-07,CUST1124,Delhi,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Mobile App,Cash on Delivery
+ORD10491,2025-12-08,CUST1142,Mumbai,Sports,Yoga Mat,1,750,0.15,637.5,False,Mobile App,Debit Card
+ORD10286,2025-12-08,CUST1312,Hyderabad,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Store,Debit Card
+ORD10598,2025-12-08,CUST1294,Kolkata,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Store,Credit Card
+ORD10524,2025-12-09,CUST1427,Mumbai,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Website,Debit Card
+ORD11430,2025-12-09,CUST1194,Bengaluru,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Mobile App,Debit Card
+ORD11538,2025-12-10,CUST1281,Mumbai,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Store,Credit Card
+ORD11476,2025-12-10,CUST1143,Pune,Fashion,Backpack,2,1300,0.1,2340.0,False,Mobile App,Credit Card
+ORD10897,2025-12-10,CUST1085,Pune,Electronics,Smart Watch,1,3200,0.05,3040.0,False,Website,UPI
+ORD11241,2025-12-10,CUST1070,Kolkata,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Mobile App,UPI
+ORD10666,2025-12-12,CUST1240,Bengaluru,Home & Kitchen,Mixer Grinder,3,2800,0.0,8400.0,False,Mobile App,Cash on Delivery
+ORD10187,2025-12-12,CUST1337,Delhi,Fashion,Backpack,1,1300,0.15,1105.0,False,Mobile App,Credit Card
+ORD11511,2025-12-13,CUST1076,Delhi,Sports,Dumbbells,1,1500,0.1,1350.0,False,Mobile App,UPI
+ORD11212,2025-12-13,CUST1304,Hyderabad,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Mobile App,UPI
+ORD11124,2025-12-15,CUST1052,Chennai,Beauty,Hair Dryer,1,1700,0.2,0.0,True,Store,UPI
+ORD11032,2025-12-15,CUST1274,Delhi,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Mobile App,UPI
+ORD10473,2025-12-16,CUST1222,Delhi,Electronics,Bluetooth Speaker,2,2400,0.2,3840.0,False,Store,UPI
+ORD10989,2025-12-16,CUST1072,Chennai,Electronics,Bluetooth Speaker,2,2400,0.15,4080.0,False,Store,UPI
+ORD11338,2025-12-16,CUST1353,Chennai,Home & Kitchen,Water Bottle,3,500,0.15,1275.0,False,Website,Credit Card
+ORD11214,2025-12-16,CUST1195,Pune,Electronics,Wireless Earbuds,2,1800,0.15,3060.0,False,Store,UPI
+ORD11500,2025-12-17,CUST1414,Chennai,Fashion,Backpack,1,1300,0.15,0.0,True,Store,Credit Card
+ORD10458,2025-12-17,CUST1412,Kolkata,Fashion,Casual Shirt,3,900,0.0,2700.0,False,Store,Debit Card
+ORD11210,2025-12-18,CUST1112,Pune,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Mobile App,UPI
+ORD10933,2025-12-18,CUST1078,Pune,Beauty,Skincare Kit,1,1250,0.1,1125.0,False,Website,Cash on Delivery
+ORD11542,2025-12-18,CUST1070,Chennai,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Website,Credit Card
+ORD11765,2025-12-19,CUST1244,Hyderabad,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Mobile App,UPI
+ORD11098,2025-12-20,CUST1181,Bengaluru,Beauty,Hair Dryer,3,1700,0.0,5100.0,False,Store,UPI
+ORD11607,2025-12-20,CUST1099,Bengaluru,Home & Kitchen,Mixer Grinder,2,2800,0.2,4480.0,False,Store,Credit Card
+ORD10212,2025-12-20,CUST1349,Delhi,Fashion,Sneakers,2,2100,0.15,3570.0,False,Mobile App,Credit Card
+ORD11764,2025-12-20,CUST1070,Pune,Fashion,Backpack,2,1300,0.0,2600.0,False,Store,Credit Card
+ORD10077,2025-12-21,CUST1049,Kolkata,Fashion,Backpack,1,1300,0.1,1170.0,False,Website,Debit Card
+ORD11657,2025-12-21,CUST1001,Bengaluru,Electronics,Bluetooth Speaker,2,2400,0.0,4800.0,False,Mobile App,UPI
+ORD10994,2025-12-21,CUST1202,Kolkata,Fashion,Sneakers,3,2100,0.05,5985.0,False,Mobile App,Credit Card
+ORD10745,2025-12-21,CUST1039,Hyderabad,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Mobile App,UPI
+ORD11571,2025-12-21,CUST1239,Bengaluru,Fashion,Casual Shirt,2,900,0.2,1440.0,False,Mobile App,UPI
+ORD10579,2025-12-21,CUST1081,Bengaluru,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Website,Credit Card
+ORD10751,2025-12-21,CUST1065,Mumbai,Electronics,Smart Watch,1,3200,0.0,0.0,True,Mobile App,Cash on Delivery
+ORD11221,2025-12-21,CUST1027,Mumbai,Electronics,Bluetooth Speaker,2,2400,0.0,4800.0,False,Website,Credit Card
+ORD11541,2025-12-22,CUST1449,Bengaluru,Fashion,Sneakers,1,2100,0.05,1995.0,False,Mobile App,UPI
+ORD10878,2025-12-22,CUST1229,Kolkata,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Website,Credit Card
+ORD10057,2025-12-23,CUST1186,Bengaluru,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Website,UPI
+ORD10904,2025-12-24,CUST1353,Kolkata,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Website,UPI
+ORD11387,2025-12-24,CUST1433,Chennai,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Website,Debit Card
+ORD10519,2025-12-24,CUST1035,Chennai,Fashion,Sneakers,1,2100,0.1,1890.0,False,Website,Credit Card
+ORD11510,2025-12-24,CUST1123,Kolkata,Electronics,Smart Watch,1,3200,0.2,2560.0,False,Website,UPI
+ORD11167,2025-12-25,CUST1011,Pune,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Mobile App,Debit Card
+ORD10002,2025-12-25,CUST1182,Delhi,Fashion,Casual Shirt,1,900,0.15,765.0,False,Mobile App,UPI
+ORD11003,2025-12-25,CUST1261,Bengaluru,Beauty,Skincare Kit,1,1250,0.1,1125.0,False,Store,UPI
+ORD10230,2025-12-25,CUST1291,Mumbai,Electronics,Smart Watch,1,3200,0.0,0.0,True,Mobile App,Debit Card
+ORD10482,2025-12-27,CUST1381,Chennai,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,UPI
+ORD11248,2025-12-27,CUST1310,Hyderabad,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Store,Credit Card
+ORD10676,2025-12-28,CUST1177,Delhi,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Website,UPI
+ORD10455,2025-12-28,CUST1033,Bengaluru,Fashion,Sneakers,2,2100,0.0,4200.0,False,Store,Credit Card
+ORD10341,2025-12-28,CUST1115,Delhi,Beauty,Hair Dryer,1,1700,0.05,1615.0,False,Mobile App,UPI
+ORD10365,2025-12-28,CUST1115,Delhi,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Website,Debit Card
+ORD10424,2025-12-28,CUST1065,Bengaluru,Home & Kitchen,Mixer Grinder,1,2800,0.2,2240.0,False,Website,Debit Card
+ORD10239,2025-12-29,CUST1283,Kolkata,Fashion,Sneakers,1,2100,0.0,2100.0,False,Website,UPI
+ORD10724,2025-12-29,CUST1450,Mumbai,Beauty,Face Serum,3,650,0.15,1657.5,False,Store,Debit Card
+ORD11443,2025-12-30,CUST1294,Hyderabad,Electronics,Smart Watch,2,3200,0.15,5440.0,False,Mobile App,Debit Card
+ORD10608,2025-12-30,CUST1056,Kolkata,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Website,Debit Card
+ORD10353,2025-12-31,CUST1304,Pune,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Website,Cash on Delivery
+ORD10610,2025-12-31,CUST1259,Pune,Home & Kitchen,Bedsheet Set,1,1100,0.1,990.0,False,Mobile App,UPI
+ORD11133,2025-12-31,CUST1249,Kolkata,Sports,Cricket Kit,1,2600,0.15,2210.0,False,Mobile App,Debit Card
+ORD10029,2025-12-31,CUST1379,Hyderabad,Sports,Yoga Mat,1,750,0.1,675.0,False,Website,UPI
+ORD10446,2025-12-31,CUST1145,Delhi,Home & Kitchen,Bedsheet Set,3,1100,0.0,3300.0,False,Store,Credit Card
+ORD11407,2025-12-31,CUST1352,Bengaluru,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Mobile App,UPI
+ORD11036,2025-12-31,CUST1286,Bengaluru,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Mobile App,Cash on Delivery
+ORD11103,2026-01-01,CUST1040,Chennai,Beauty,Skincare Kit,2,1250,0.15,2125.0,False,Mobile App,Debit Card
+ORD11399,2026-01-01,CUST1256,Chennai,Fashion,Casual Shirt,3,900,0.05,2565.0,False,Mobile App,UPI
+ORD10247,2026-01-02,CUST1011,Chennai,Home & Kitchen,Water Bottle,1,500,0.2,400.0,False,Website,UPI
+ORD10872,2026-01-02,CUST1380,Kolkata,Home & Kitchen,Water Bottle,2,500,0.05,950.0,False,Mobile App,UPI
+ORD11604,2026-01-02,CUST1232,Hyderabad,Beauty,Hair Dryer,3,1700,0.0,5100.0,False,Mobile App,Credit Card
+ORD10164,2026-01-03,CUST1296,Kolkata,Sports,Dumbbells,2,1500,0.1,0.0,True,Mobile App,Cash on Delivery
+ORD10105,2026-01-03,CUST1323,Kolkata,Home & Kitchen,Water Bottle,2,500,0.1,900.0,False,Mobile App,Credit Card
+ORD10643,2026-01-03,CUST1018,Mumbai,Electronics,Wireless Earbuds,1,1800,0.15,1530.0,False,Website,Cash on Delivery
+ORD10205,2026-01-03,CUST1110,Kolkata,Home & Kitchen,Water Bottle,4,500,0.05,1900.0,False,Website,Debit Card
+ORD10773,2026-01-04,CUST1439,Mumbai,Fashion,Backpack,1,1300,0.05,0.0,True,Store,Credit Card
+ORD10924,2026-01-04,CUST1225,Bengaluru,Beauty,Face Serum,1,650,0.0,0.0,True,Website,UPI
+ORD10441,2026-01-04,CUST1447,Mumbai,Sports,Cricket Kit,1,2600,0.05,2470.0,False,Website,UPI
+ORD10936,2026-01-05,CUST1027,Delhi,Sports,Cricket Kit,1,2600,0.1,2340.0,False,Website,UPI
+ORD11209,2026-01-05,CUST1363,Kolkata,Beauty,Face Serum,4,650,0.2,2080.0,False,Website,Cash on Delivery
+ORD11675,2026-01-05,CUST1219,Chennai,Electronics,Bluetooth Speaker,1,2400,0.15,2040.0,False,Mobile App,UPI
+ORD11557,2026-01-05,CUST1189,Pune,Fashion,Backpack,1,1300,0.15,1105.0,False,Mobile App,Cash on Delivery
+ORD10670,2026-01-06,CUST1148,Chennai,Home & Kitchen,Water Bottle,3,500,0.15,1275.0,False,Mobile App,Debit Card
+ORD11074,2026-01-06,CUST1434,Pune,Fashion,Backpack,1,1300,0.05,1235.0,False,Mobile App,UPI
+ORD11192,2026-01-07,CUST1136,Mumbai,Fashion,Backpack,1,1300,0.1,1170.0,False,Store,UPI
+ORD10163,2026-01-07,CUST1352,Mumbai,Electronics,Wireless Earbuds,2,1800,0.05,3420.0,False,Mobile App,UPI
+ORD11293,2026-01-07,CUST1213,Kolkata,Sports,Cricket Kit,1,2600,0.1,2340.0,False,Website,Cash on Delivery
+ORD10415,2026-01-07,CUST1391,Hyderabad,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Website,UPI
+ORD10345,2026-01-08,CUST1229,Pune,Electronics,Bluetooth Speaker,3,2400,0.15,6120.0,False,Mobile App,Credit Card
+ORD10741,2026-01-08,CUST1215,Bengaluru,Electronics,Smart Watch,2,3200,0.0,6400.0,False,Store,Debit Card
+ORD10098,2026-01-08,CUST1112,Kolkata,Electronics,Smart Watch,2,3200,0.15,5440.0,False,Mobile App,Credit Card
+ORD10237,2026-01-08,CUST1080,Hyderabad,Fashion,Backpack,1,1300,0.1,1170.0,False,Website,UPI
+ORD11602,2026-01-09,CUST1391,Bengaluru,Fashion,Backpack,2,1300,0.1,0.0,True,Website,UPI
+ORD11024,2026-01-09,CUST1188,Delhi,Sports,Cricket Kit,1,2600,0.05,2470.0,False,Mobile App,Cash on Delivery
+ORD10948,2026-01-10,CUST1308,Delhi,Electronics,Bluetooth Speaker,1,2400,0.05,2280.0,False,Website,Debit Card
+ORD10257,2026-01-10,CUST1047,Delhi,Fashion,Casual Shirt,4,900,0.0,3600.0,False,Website,Credit Card
+ORD11033,2026-01-10,CUST1020,Hyderabad,Fashion,Backpack,2,1300,0.1,2340.0,False,Store,Cash on Delivery
+ORD10544,2026-01-11,CUST1200,Delhi,Sports,Dumbbells,2,1500,0.15,2550.0,False,Website,UPI
+ORD10527,2026-01-11,CUST1118,Hyderabad,Electronics,Smart Watch,2,3200,0.05,6080.0,False,Mobile App,UPI
+ORD10401,2026-01-11,CUST1382,Chennai,Sports,Dumbbells,3,1500,0.1,4050.0,False,Website,UPI
+ORD11700,2026-01-11,CUST1199,Delhi,Electronics,Smart Watch,2,3200,0.05,6080.0,False,Website,Credit Card
+ORD10036,2026-01-11,CUST1427,Chennai,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Website,UPI
+ORD10210,2026-01-11,CUST1439,Mumbai,Electronics,Bluetooth Speaker,2,2400,0.2,3840.0,False,Store,Credit Card
+ORD11629,2026-01-12,CUST1401,Chennai,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Website,UPI
+ORD10464,2026-01-12,CUST1397,Delhi,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Store,Debit Card
+ORD11492,2026-01-13,CUST1214,Pune,Beauty,Skincare Kit,2,1250,0.1,2250.0,False,Store,Credit Card
+ORD10397,2026-01-13,CUST1252,Kolkata,Home & Kitchen,Mixer Grinder,4,2800,0.1,10080.0,False,Mobile App,UPI
+ORD11238,2026-01-13,CUST1156,Bengaluru,Beauty,Hair Dryer,2,1700,0.15,2890.0,False,Mobile App,Credit Card
+ORD11485,2026-01-15,CUST1082,Hyderabad,Electronics,Bluetooth Speaker,1,2400,0.05,2280.0,False,Website,Credit Card
+ORD10019,2026-01-15,CUST1129,Hyderabad,Fashion,Sneakers,1,2100,0.05,1995.0,False,Store,Cash on Delivery
+ORD10020,2026-01-15,CUST1110,Pune,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Mobile App,Debit Card
+ORD11211,2026-01-15,CUST1408,Hyderabad,Electronics,Smart Watch,3,3200,0.0,9600.0,False,Store,Cash on Delivery
+ORD11620,2026-01-17,CUST1170,Chennai,Home & Kitchen,Mixer Grinder,3,2800,0.0,8400.0,False,Store,Debit Card
+ORD10827,2026-01-17,CUST1075,Hyderabad,Electronics,Wireless Earbuds,2,1800,0.0,3600.0,False,Store,UPI
+ORD11144,2026-01-17,CUST1098,Hyderabad,Beauty,Face Serum,1,650,0.05,617.5,False,Website,UPI
+ORD11047,2026-01-17,CUST1400,Chennai,Electronics,Smart Watch,1,3200,0.05,3040.0,False,Mobile App,Credit Card
+ORD10259,2026-01-18,CUST1397,Mumbai,Sports,Cricket Kit,1,2600,0.2,2080.0,False,Store,Credit Card
+ORD10581,2026-01-18,CUST1258,Kolkata,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Store,UPI
+ORD10355,2026-01-18,CUST1223,Bengaluru,Beauty,Hair Dryer,2,1700,0.1,3060.0,False,Mobile App,UPI
+ORD11553,2026-01-19,CUST1189,Chennai,Electronics,Bluetooth Speaker,2,2400,0.0,4800.0,False,Mobile App,UPI
+ORD11105,2026-01-19,CUST1127,Delhi,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Website,Debit Card
+ORD10479,2026-01-19,CUST1287,Pune,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Mobile App,Credit Card
+ORD10826,2026-01-20,CUST1036,Hyderabad,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Store,UPI
+ORD10657,2026-01-20,CUST1018,Delhi,Beauty,Face Serum,1,650,0.0,650.0,False,Mobile App,Cash on Delivery
+ORD10594,2026-01-21,CUST1414,Hyderabad,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Website,Credit Card
+ORD10279,2026-01-21,CUST1053,Pune,Fashion,Backpack,2,1300,0.0,0.0,True,Website,Credit Card
+ORD11044,2026-01-21,CUST1006,Hyderabad,Home & Kitchen,Bedsheet Set,2,1100,0.0,0.0,True,Store,Cash on Delivery
+ORD10702,2026-01-21,CUST1417,Pune,Beauty,Hair Dryer,1,1700,0.1,1530.0,False,Mobile App,UPI
+ORD10273,2026-01-21,CUST1224,Kolkata,Beauty,Hair Dryer,1,1700,0.2,1360.0,False,Store,UPI
+ORD11379,2026-01-22,CUST1056,Kolkata,Beauty,Face Serum,1,650,0.15,552.5,False,Mobile App,UPI
+ORD10968,2026-01-22,CUST1353,Mumbai,Fashion,Backpack,1,1300,0.05,1235.0,False,Store,Cash on Delivery
+ORD10740,2026-01-22,CUST1398,Delhi,Fashion,Sneakers,1,2100,0.1,1890.0,False,Store,UPI
+ORD11720,2026-01-23,CUST1178,Chennai,Electronics,Bluetooth Speaker,1,2400,0.15,2040.0,False,Website,Credit Card
+ORD11173,2026-01-24,CUST1162,Chennai,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Mobile App,Cash on Delivery
+ORD11436,2026-01-24,CUST1347,Mumbai,Home & Kitchen,Water Bottle,1,500,0.1,450.0,False,Store,Cash on Delivery
+ORD10008,2026-01-24,CUST1295,Mumbai,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Mobile App,Debit Card
+ORD11405,2026-01-24,CUST1018,Delhi,Beauty,Face Serum,2,650,0.1,1170.0,False,Mobile App,UPI
+ORD11778,2026-01-26,CUST1242,Chennai,Home & Kitchen,Bedsheet Set,2,1100,0.0,2200.0,False,Store,Cash on Delivery
+ORD11785,2026-01-26,CUST1271,Bengaluru,Sports,Dumbbells,1,1500,0.1,1350.0,False,Mobile App,Credit Card
+ORD11352,2026-01-26,CUST1018,Pune,Sports,Yoga Mat,1,750,0.1,675.0,False,Website,UPI
+ORD11161,2026-01-26,CUST1086,Hyderabad,Sports,Dumbbells,1,1500,0.0,1500.0,False,Store,Credit Card
+ORD10517,2026-01-27,CUST1064,Mumbai,Sports,Dumbbells,2,1500,0.1,2700.0,False,Mobile App,UPI
+ORD11524,2026-01-27,CUST1125,Hyderabad,Fashion,Sneakers,1,2100,0.0,2100.0,False,Mobile App,UPI
+ORD10339,2026-01-27,CUST1252,Pune,Fashion,Backpack,3,1300,0.0,3900.0,False,Store,UPI
+ORD11526,2026-01-27,CUST1075,Pune,Beauty,Skincare Kit,2,1250,0.15,2125.0,False,Mobile App,UPI
+ORD10467,2026-01-29,CUST1298,Pune,Beauty,Skincare Kit,3,1250,0.15,3187.5,False,Website,Cash on Delivery
+ORD11759,2026-01-30,CUST1252,Delhi,Home & Kitchen,Water Bottle,4,500,0.1,1800.0,False,Mobile App,Debit Card
+ORD10893,2026-01-31,CUST1152,Pune,Electronics,Wireless Earbuds,2,1800,0.0,3600.0,False,Mobile App,UPI
+ORD10447,2026-01-31,CUST1401,Mumbai,Fashion,Backpack,2,1300,0.0,2600.0,False,Website,UPI
+ORD10779,2026-01-31,CUST1212,Mumbai,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Store,Credit Card
+ORD10796,2026-01-31,CUST1406,Chennai,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Mobile App,UPI
+ORD11113,2026-02-01,CUST1189,Kolkata,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,UPI
+ORD10601,2026-02-01,CUST1436,Delhi,Electronics,Smart Watch,1,3200,0.05,3040.0,False,Mobile App,Credit Card
+ORD11006,2026-02-02,CUST1350,Bengaluru,Fashion,Casual Shirt,2,900,0.05,1710.0,False,Mobile App,Cash on Delivery
+ORD10979,2026-02-03,CUST1260,Bengaluru,Electronics,Bluetooth Speaker,2,2400,0.0,4800.0,False,Store,Debit Card
+ORD11776,2026-02-04,CUST1088,Hyderabad,Sports,Cricket Kit,3,2600,0.1,7020.0,False,Mobile App,Cash on Delivery
+ORD10296,2026-02-04,CUST1414,Pune,Electronics,Bluetooth Speaker,1,2400,0.15,2040.0,False,Website,UPI
+ORD10393,2026-02-04,CUST1268,Bengaluru,Electronics,Bluetooth Speaker,2,2400,0.05,4560.0,False,Store,UPI
+ORD10991,2026-02-04,CUST1036,Bengaluru,Fashion,Sneakers,2,2100,0.1,3780.0,False,Website,Credit Card
+ORD11761,2026-02-04,CUST1182,Chennai,Electronics,Smart Watch,1,3200,0.05,3040.0,False,Website,UPI
+ORD10921,2026-02-05,CUST1066,Hyderabad,Beauty,Hair Dryer,3,1700,0.15,4335.0,False,Website,Debit Card
+ORD10865,2026-02-05,CUST1021,Pune,Beauty,Hair Dryer,2,1700,0.15,2890.0,False,Website,Credit Card
+ORD11525,2026-02-05,CUST1307,Bengaluru,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,Debit Card
+ORD10312,2026-02-05,CUST1435,Kolkata,Home & Kitchen,Mixer Grinder,3,2800,0.05,0.0,True,Store,Credit Card
+ORD10934,2026-02-06,CUST1124,Pune,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Website,Debit Card
+ORD10920,2026-02-06,CUST1121,Hyderabad,Home & Kitchen,Bedsheet Set,1,1100,0.05,1045.0,False,Website,Credit Card
+ORD11139,2026-02-06,CUST1410,Chennai,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Store,UPI
+ORD10009,2026-02-06,CUST1157,Mumbai,Home & Kitchen,Water Bottle,1,500,0.0,0.0,True,Website,UPI
+ORD10172,2026-02-06,CUST1102,Delhi,Fashion,Casual Shirt,1,900,0.2,720.0,False,Store,UPI
+ORD11012,2026-02-07,CUST1394,Kolkata,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Website,Cash on Delivery
+ORD11710,2026-02-07,CUST1276,Chennai,Electronics,Wireless Earbuds,1,1800,0.2,1440.0,False,Mobile App,UPI
+ORD10849,2026-02-08,CUST1109,Delhi,Home & Kitchen,Water Bottle,1,500,0.1,450.0,False,Mobile App,UPI
+ORD10161,2026-02-08,CUST1361,Kolkata,Fashion,Sneakers,1,2100,0.1,1890.0,False,Mobile App,UPI
+ORD10735,2026-02-08,CUST1198,Bengaluru,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Mobile App,UPI
+ORD11301,2026-02-09,CUST1059,Bengaluru,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Mobile App,Debit Card
+ORD10537,2026-02-09,CUST1344,Pune,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Store,UPI
+ORD11544,2026-02-09,CUST1450,Bengaluru,Fashion,Backpack,1,1300,0.0,1300.0,False,Store,Credit Card
+ORD11691,2026-02-09,CUST1376,Hyderabad,Beauty,Hair Dryer,1,1700,0.0,1700.0,False,Mobile App,UPI
+ORD11595,2026-02-10,CUST1405,Chennai,Electronics,Smart Watch,3,3200,0.15,8160.0,False,Mobile App,UPI
+ORD10197,2026-02-10,CUST1290,Delhi,Home & Kitchen,Water Bottle,1,500,0.1,450.0,False,Website,UPI
+ORD10857,2026-02-11,CUST1210,Chennai,Sports,Yoga Mat,4,750,0.05,2850.0,False,Website,UPI
+ORD11347,2026-02-11,CUST1391,Pune,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Website,UPI
+ORD10578,2026-02-11,CUST1292,Kolkata,Home & Kitchen,Mixer Grinder,1,2800,0.05,2660.0,False,Mobile App,Cash on Delivery
+ORD10622,2026-02-11,CUST1310,Kolkata,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Mobile App,UPI
+ORD10173,2026-02-12,CUST1164,Hyderabad,Sports,Cricket Kit,2,2600,0.05,4940.0,False,Mobile App,Cash on Delivery
+ORD11202,2026-02-14,CUST1193,Bengaluru,Fashion,Backpack,3,1300,0.1,3510.0,False,Website,Credit Card
+ORD10836,2026-02-15,CUST1144,Chennai,Sports,Cricket Kit,2,2600,0.15,4420.0,False,Store,Cash on Delivery
+ORD11254,2026-02-16,CUST1095,Pune,Electronics,Wireless Earbuds,3,1800,0.0,5400.0,False,Mobile App,Debit Card
+ORD11708,2026-02-17,CUST1026,Mumbai,Fashion,Backpack,2,1300,0.0,2600.0,False,Store,UPI
+ORD10130,2026-02-17,CUST1314,Chennai,Sports,Cricket Kit,1,2600,0.1,2340.0,False,Mobile App,UPI
+ORD10249,2026-02-17,CUST1245,Bengaluru,Sports,Cricket Kit,1,2600,0.1,2340.0,False,Website,Debit Card
+ORD10541,2026-02-17,CUST1401,Mumbai,Home & Kitchen,Bedsheet Set,2,1100,0.0,2200.0,False,Website,Debit Card
+ORD11795,2026-02-18,CUST1236,Kolkata,Electronics,Smart Watch,3,3200,0.1,8640.0,False,Website,Credit Card
+ORD11183,2026-02-18,CUST1156,Hyderabad,Electronics,Wireless Earbuds,2,1800,0.2,2880.0,False,Website,UPI
+ORD11049,2026-02-20,CUST1264,Mumbai,Fashion,Casual Shirt,4,900,0.1,3240.0,False,Mobile App,Credit Card
+ORD10240,2026-02-20,CUST1064,Delhi,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Mobile App,Cash on Delivery
+ORD10879,2026-02-20,CUST1443,Kolkata,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Website,UPI
+ORD10660,2026-02-21,CUST1419,Delhi,Beauty,Skincare Kit,1,1250,0.1,1125.0,False,Website,Debit Card
+ORD10932,2026-02-21,CUST1047,Pune,Fashion,Sneakers,1,2100,0.0,2100.0,False,Store,Credit Card
+ORD10095,2026-02-22,CUST1112,Kolkata,Fashion,Casual Shirt,2,900,0.0,1800.0,False,Website,Credit Card
+ORD10611,2026-02-23,CUST1058,Delhi,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Website,Debit Card
+ORD11300,2026-02-23,CUST1190,Chennai,Home & Kitchen,Water Bottle,2,500,0.05,0.0,True,Store,Debit Card
+ORD11375,2026-02-23,CUST1052,Delhi,Electronics,Smart Watch,2,3200,0.15,5440.0,False,Mobile App,Cash on Delivery
+ORD11141,2026-02-24,CUST1213,Kolkata,Sports,Cricket Kit,3,2600,0.0,7800.0,False,Website,Credit Card
+ORD10510,2026-02-25,CUST1196,Pune,Electronics,Smart Watch,1,3200,0.05,3040.0,False,Website,Credit Card
+ORD11481,2026-02-26,CUST1236,Mumbai,Beauty,Skincare Kit,2,1250,0.05,2375.0,False,Mobile App,Credit Card
+ORD11529,2026-02-26,CUST1291,Pune,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Mobile App,Cash on Delivery
+ORD10118,2026-02-26,CUST1081,Delhi,Electronics,Bluetooth Speaker,3,2400,0.0,7200.0,False,Website,UPI
+ORD11011,2026-02-26,CUST1243,Delhi,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Store,UPI
+ORD11198,2026-02-26,CUST1101,Hyderabad,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Website,Debit Card
+ORD10999,2026-02-26,CUST1215,Kolkata,Electronics,Bluetooth Speaker,3,2400,0.2,5760.0,False,Mobile App,Cash on Delivery
+ORD10685,2026-02-27,CUST1044,Mumbai,Electronics,Bluetooth Speaker,2,2400,0.0,4800.0,False,Mobile App,Cash on Delivery
+ORD11530,2026-02-27,CUST1316,Bengaluru,Electronics,Wireless Earbuds,3,1800,0.15,4590.0,False,Store,Debit Card
+ORD10040,2026-02-27,CUST1083,Pune,Fashion,Casual Shirt,1,900,0.0,900.0,False,Website,Cash on Delivery
+ORD10462,2026-02-28,CUST1355,Mumbai,Fashion,Sneakers,1,2100,0.1,1890.0,False,Mobile App,Credit Card
+ORD11085,2026-02-28,CUST1103,Pune,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Mobile App,Debit Card
+ORD10443,2026-03-01,CUST1330,Mumbai,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Store,UPI
+ORD11346,2026-03-01,CUST1052,Chennai,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Website,Credit Card
+ORD10866,2026-03-01,CUST1101,Bengaluru,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Website,Cash on Delivery
+ORD11671,2026-03-01,CUST1377,Bengaluru,Electronics,Wireless Earbuds,1,1800,0.2,1440.0,False,Mobile App,UPI
+ORD10013,2026-03-01,CUST1223,Pune,Electronics,Smart Watch,1,3200,0.2,2560.0,False,Website,Cash on Delivery
+ORD10215,2026-03-03,CUST1106,Pune,Sports,Dumbbells,1,1500,0.1,1350.0,False,Mobile App,Debit Card
+ORD11507,2026-03-04,CUST1090,Mumbai,Beauty,Hair Dryer,1,1700,0.0,1700.0,False,Store,Credit Card
+ORD10301,2026-03-04,CUST1092,Bengaluru,Beauty,Hair Dryer,2,1700,0.15,2890.0,False,Mobile App,UPI
+ORD10423,2026-03-04,CUST1063,Kolkata,Sports,Yoga Mat,1,750,0.2,600.0,False,Store,Credit Card
+ORD10799,2026-03-04,CUST1178,Bengaluru,Sports,Yoga Mat,1,750,0.0,750.0,False,Website,Credit Card
+ORD10885,2026-03-04,CUST1204,Kolkata,Home & Kitchen,Mixer Grinder,2,2800,0.05,5320.0,False,Website,Cash on Delivery
+ORD10407,2026-03-05,CUST1427,Mumbai,Fashion,Backpack,4,1300,0.1,4680.0,False,Website,Debit Card
+ORD10452,2026-03-05,CUST1007,Kolkata,Electronics,Wireless Earbuds,2,1800,0.0,3600.0,False,Mobile App,Debit Card
+ORD11030,2026-03-05,CUST1145,Mumbai,Home & Kitchen,Bedsheet Set,3,1100,0.0,3300.0,False,Mobile App,UPI
+ORD10943,2026-03-06,CUST1293,Chennai,Beauty,Hair Dryer,1,1700,0.0,1700.0,False,Mobile App,Cash on Delivery
+ORD11741,2026-03-06,CUST1006,Mumbai,Home & Kitchen,Bedsheet Set,1,1100,0.2,880.0,False,Mobile App,UPI
+ORD11516,2026-03-06,CUST1084,Delhi,Beauty,Hair Dryer,1,1700,0.2,1360.0,False,Website,Credit Card
+ORD10785,2026-03-07,CUST1296,Pune,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Mobile App,UPI
+ORD10888,2026-03-08,CUST1364,Bengaluru,Fashion,Sneakers,1,2100,0.0,2100.0,False,Mobile App,UPI
+ORD10477,2026-03-08,CUST1100,Hyderabad,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Mobile App,UPI
+ORD10829,2026-03-08,CUST1170,Pune,Sports,Yoga Mat,2,750,0.1,1350.0,False,Mobile App,UPI
+ORD11275,2026-03-09,CUST1193,Pune,Fashion,Casual Shirt,1,900,0.15,765.0,False,Mobile App,Debit Card
+ORD10620,2026-03-09,CUST1235,Bengaluru,Sports,Yoga Mat,1,750,0.0,750.0,False,Mobile App,Debit Card
+ORD10152,2026-03-09,CUST1071,Chennai,Fashion,Casual Shirt,2,900,0.15,1530.0,False,Website,Credit Card
+ORD10376,2026-03-09,CUST1179,Delhi,Home & Kitchen,Bedsheet Set,1,1100,0.1,990.0,False,Mobile App,UPI
+ORD11239,2026-03-11,CUST1377,Kolkata,Beauty,Hair Dryer,1,1700,0.15,1445.0,False,Website,Credit Card
+ORD10822,2026-03-11,CUST1121,Pune,Sports,Cricket Kit,2,2600,0.05,4940.0,False,Mobile App,Credit Card
+ORD10196,2026-03-12,CUST1162,Mumbai,Home & Kitchen,Bedsheet Set,3,1100,0.15,2805.0,False,Website,UPI
+ORD11513,2026-03-12,CUST1438,Chennai,Electronics,Smart Watch,3,3200,0.1,8640.0,False,Mobile App,Credit Card
+ORD10580,2026-03-12,CUST1030,Pune,Fashion,Casual Shirt,2,900,0.0,1800.0,False,Website,UPI
+ORD10749,2026-03-13,CUST1430,Mumbai,Fashion,Backpack,1,1300,0.05,1235.0,False,Website,Debit Card
+ORD11196,2026-03-13,CUST1448,Mumbai,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Website,Debit Card
+ORD10392,2026-03-13,CUST1312,Hyderabad,Sports,Dumbbells,1,1500,0.15,1275.0,False,Mobile App,Debit Card
+ORD11290,2026-03-13,CUST1061,Mumbai,Sports,Cricket Kit,2,2600,0.15,4420.0,False,Store,UPI
+ORD11656,2026-03-14,CUST1290,Kolkata,Fashion,Casual Shirt,4,900,0.0,3600.0,False,Store,UPI
+ORD11250,2026-03-14,CUST1329,Bengaluru,Electronics,Smart Watch,1,3200,0.05,3040.0,False,Mobile App,Credit Card
+ORD10687,2026-03-14,CUST1378,Chennai,Beauty,Hair Dryer,1,1700,0.1,1530.0,False,Store,UPI
+ORD10830,2026-03-14,CUST1417,Pune,Home & Kitchen,Bedsheet Set,2,1100,0.0,2200.0,False,Mobile App,UPI
+ORD11305,2026-03-14,CUST1107,Kolkata,Home & Kitchen,Mixer Grinder,1,2800,0.2,2240.0,False,Store,Credit Card
+ORD10171,2026-03-15,CUST1433,Mumbai,Fashion,Backpack,2,1300,0.0,2600.0,False,Website,UPI
+ORD11522,2026-03-15,CUST1115,Mumbai,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Store,UPI
+ORD11721,2026-03-16,CUST1169,Pune,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Mobile App,UPI
+ORD11796,2026-03-16,CUST1229,Delhi,Electronics,Wireless Earbuds,4,1800,0.1,6480.0,False,Store,Cash on Delivery
+ORD10189,2026-03-16,CUST1270,Delhi,Home & Kitchen,Bedsheet Set,2,1100,0.05,2090.0,False,Website,UPI
+ORD10200,2026-03-16,CUST1333,Bengaluru,Fashion,Backpack,2,1300,0.1,2340.0,False,Store,UPI
+ORD11360,2026-03-17,CUST1346,Mumbai,Fashion,Backpack,4,1300,0.1,4680.0,False,Website,Debit Card
+ORD10495,2026-03-18,CUST1060,Kolkata,Beauty,Skincare Kit,1,1250,0.1,1125.0,False,Website,UPI
+ORD10572,2026-03-19,CUST1317,Chennai,Home & Kitchen,Water Bottle,1,500,0.15,425.0,False,Store,UPI
+ORD10691,2026-03-19,CUST1384,Kolkata,Fashion,Sneakers,1,2100,0.1,1890.0,False,Website,UPI
+ORD11380,2026-03-20,CUST1197,Mumbai,Home & Kitchen,Bedsheet Set,3,1100,0.15,2805.0,False,Mobile App,Debit Card
+ORD11559,2026-03-21,CUST1341,Bengaluru,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Mobile App,UPI
+ORD10531,2026-03-21,CUST1190,Bengaluru,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Store,UPI
+ORD10411,2026-03-21,CUST1378,Pune,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Mobile App,Credit Card
+ORD10100,2026-03-21,CUST1316,Bengaluru,Electronics,Wireless Earbuds,1,1800,0.0,0.0,True,Mobile App,Debit Card
+ORD10043,2026-03-21,CUST1432,Kolkata,Beauty,Face Serum,1,650,0.2,520.0,False,Store,Credit Card
+ORD10125,2026-03-22,CUST1340,Hyderabad,Electronics,Bluetooth Speaker,3,2400,0.05,6840.0,False,Store,UPI
+ORD11716,2026-03-22,CUST1095,Kolkata,Electronics,Smart Watch,2,3200,0.1,5760.0,False,Mobile App,Debit Card
+ORD11391,2026-03-22,CUST1222,Chennai,Home & Kitchen,Bedsheet Set,2,1100,0.0,2200.0,False,Website,UPI
+ORD10835,2026-03-23,CUST1449,Kolkata,Fashion,Sneakers,2,2100,0.0,4200.0,False,Website,Credit Card
+ORD11286,2026-03-23,CUST1149,Bengaluru,Beauty,Skincare Kit,1,1250,0.2,1000.0,False,Store,Cash on Delivery
+ORD10169,2026-03-23,CUST1058,Hyderabad,Home & Kitchen,Bedsheet Set,1,1100,0.05,1045.0,False,Mobile App,Debit Card
+ORD11444,2026-03-24,CUST1116,Pune,Home & Kitchen,Water Bottle,2,500,0.0,1000.0,False,Website,Cash on Delivery
+ORD10913,2026-03-25,CUST1339,Pune,Electronics,Bluetooth Speaker,3,2400,0.1,6480.0,False,Store,Credit Card
+ORD11428,2026-03-25,CUST1419,Hyderabad,Home & Kitchen,Bedsheet Set,2,1100,0.2,1760.0,False,Mobile App,UPI
+ORD11218,2026-03-26,CUST1207,Chennai,Electronics,Wireless Earbuds,2,1800,0.1,3240.0,False,Mobile App,Credit Card
+ORD11353,2026-03-26,CUST1445,Hyderabad,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Website,Credit Card
+ORD10722,2026-03-26,CUST1442,Mumbai,Beauty,Hair Dryer,2,1700,0.15,2890.0,False,Website,UPI
+ORD10742,2026-03-27,CUST1269,Bengaluru,Electronics,Bluetooth Speaker,4,2400,0.0,9600.0,False,Website,Credit Card
+ORD11581,2026-03-27,CUST1322,Kolkata,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Website,UPI
+ORD11416,2026-03-27,CUST1085,Chennai,Fashion,Sneakers,1,2100,0.15,1785.0,False,Mobile App,UPI
+ORD11551,2026-03-27,CUST1396,Delhi,Beauty,Skincare Kit,2,1250,0.05,2375.0,False,Mobile App,UPI
+ORD10456,2026-03-28,CUST1303,Delhi,Electronics,Wireless Earbuds,2,1800,0.0,0.0,True,Website,UPI
+ORD10501,2026-03-28,CUST1256,Bengaluru,Fashion,Backpack,3,1300,0.0,3900.0,False,Mobile App,UPI
+ORD10571,2026-03-29,CUST1254,Pune,Fashion,Backpack,1,1300,0.15,1105.0,False,Mobile App,UPI
+ORD10503,2026-03-30,CUST1442,Bengaluru,Fashion,Casual Shirt,1,900,0.1,810.0,False,Website,Cash on Delivery
+ORD10069,2026-04-01,CUST1019,Mumbai,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,UPI
+ORD10391,2026-04-01,CUST1308,Bengaluru,Fashion,Casual Shirt,1,900,0.05,855.0,False,Mobile App,UPI
+ORD10156,2026-04-01,CUST1155,Bengaluru,Fashion,Backpack,1,1300,0.0,1300.0,False,Mobile App,UPI
+ORD10831,2026-04-01,CUST1043,Hyderabad,Beauty,Face Serum,1,650,0.0,650.0,False,Website,UPI
+ORD11491,2026-04-02,CUST1447,Chennai,Home & Kitchen,Bedsheet Set,2,1100,0.1,1980.0,False,Mobile App,Debit Card
+ORD11660,2026-04-03,CUST1368,Kolkata,Electronics,Bluetooth Speaker,2,2400,0.2,3840.0,False,Website,Credit Card
+ORD11077,2026-04-03,CUST1388,Hyderabad,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Website,Credit Card
+ORD10336,2026-04-03,CUST1353,Delhi,Beauty,Skincare Kit,1,1250,0.1,1125.0,False,Website,Debit Card
+ORD11042,2026-04-03,CUST1317,Pune,Fashion,Backpack,1,1300,0.1,1170.0,False,Website,Debit Card
+ORD11053,2026-04-03,CUST1007,Delhi,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Mobile App,Cash on Delivery
+ORD10348,2026-04-04,CUST1355,Hyderabad,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Mobile App,UPI
+ORD10813,2026-04-04,CUST1031,Chennai,Fashion,Sneakers,1,2100,0.1,1890.0,False,Mobile App,Cash on Delivery
+ORD10406,2026-04-05,CUST1397,Mumbai,Home & Kitchen,Bedsheet Set,3,1100,0.0,3300.0,False,Website,Debit Card
+ORD11258,2026-04-06,CUST1043,Mumbai,Fashion,Casual Shirt,2,900,0.2,1440.0,False,Store,UPI
+ORD10214,2026-04-06,CUST1044,Bengaluru,Sports,Cricket Kit,1,2600,0.05,2470.0,False,Mobile App,UPI
+ORD10271,2026-04-06,CUST1084,Bengaluru,Fashion,Sneakers,1,2100,0.05,1995.0,False,Store,Credit Card
+ORD10182,2026-04-07,CUST1282,Kolkata,Electronics,Smart Watch,2,3200,0.1,5760.0,False,Website,UPI
+ORD11593,2026-04-08,CUST1395,Bengaluru,Sports,Yoga Mat,1,750,0.1,675.0,False,Website,Credit Card
+ORD10962,2026-04-09,CUST1430,Bengaluru,Fashion,Sneakers,1,2100,0.05,1995.0,False,Website,Credit Card
+ORD10778,2026-04-10,CUST1412,Bengaluru,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Mobile App,UPI
+ORD10369,2026-04-10,CUST1293,Kolkata,Fashion,Casual Shirt,1,900,0.15,765.0,False,Website,Debit Card
+ORD10714,2026-04-10,CUST1280,Pune,Fashion,Sneakers,3,2100,0.15,0.0,True,Mobile App,Credit Card
+ORD10521,2026-04-10,CUST1015,Bengaluru,Fashion,Sneakers,3,2100,0.05,5985.0,False,Website,UPI
+ORD10559,2026-04-11,CUST1404,Bengaluru,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Store,UPI
+ORD11504,2026-04-11,CUST1439,Mumbai,Home & Kitchen,Water Bottle,3,500,0.05,1425.0,False,Website,Credit Card
+ORD11586,2026-04-12,CUST1055,Mumbai,Fashion,Backpack,1,1300,0.0,1300.0,False,Mobile App,UPI
+ORD11659,2026-04-12,CUST1445,Delhi,Home & Kitchen,Mixer Grinder,2,2800,0.05,5320.0,False,Website,Credit Card
+ORD11267,2026-04-12,CUST1287,Delhi,Fashion,Casual Shirt,3,900,0.0,2700.0,False,Mobile App,UPI
+ORD10819,2026-04-12,CUST1426,Bengaluru,Beauty,Face Serum,1,650,0.1,585.0,False,Store,UPI
+ORD10945,2026-04-13,CUST1247,Chennai,Electronics,Wireless Earbuds,2,1800,0.15,3060.0,False,Store,Cash on Delivery
+ORD11472,2026-04-13,CUST1396,Pune,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Website,UPI
+ORD10270,2026-04-13,CUST1339,Bengaluru,Beauty,Skincare Kit,2,1250,0.15,2125.0,False,Mobile App,UPI
+ORD10041,2026-04-14,CUST1221,Pune,Fashion,Backpack,1,1300,0.05,1235.0,False,Store,Credit Card
+ORD11269,2026-04-14,CUST1326,Pune,Sports,Cricket Kit,1,2600,0.0,2600.0,False,Mobile App,Cash on Delivery
+ORD11336,2026-04-16,CUST1253,Mumbai,Beauty,Hair Dryer,2,1700,0.15,2890.0,False,Store,Cash on Delivery
+ORD10574,2026-04-17,CUST1083,Kolkata,Beauty,Skincare Kit,1,1250,0.15,1062.5,False,Website,Credit Card
+ORD10084,2026-04-17,CUST1349,Chennai,Beauty,Hair Dryer,2,1700,0.2,2720.0,False,Website,Credit Card
+ORD10177,2026-04-17,CUST1163,Kolkata,Beauty,Skincare Kit,2,1250,0.2,2000.0,False,Website,Debit Card
+ORD11390,2026-04-17,CUST1429,Chennai,Fashion,Casual Shirt,2,900,0.05,1710.0,False,Mobile App,Credit Card
+ORD10203,2026-04-18,CUST1404,Mumbai,Home & Kitchen,Mixer Grinder,4,2800,0.0,11200.0,False,Store,UPI
+ORD11718,2026-04-18,CUST1288,Pune,Fashion,Sneakers,3,2100,0.1,5670.0,False,Mobile App,Debit Card
+ORD11319,2026-04-19,CUST1247,Mumbai,Beauty,Face Serum,2,650,0.05,1235.0,False,Store,UPI
+ORD10017,2026-04-19,CUST1202,Chennai,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Mobile App,UPI
+ORD10004,2026-04-19,CUST1335,Pune,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Mobile App,Cash on Delivery
+ORD11725,2026-04-19,CUST1346,Chennai,Home & Kitchen,Mixer Grinder,1,2800,0.1,0.0,True,Website,Credit Card
+ORD11135,2026-04-20,CUST1195,Pune,Home & Kitchen,Water Bottle,2,500,0.0,1000.0,False,Website,UPI
+ORD11632,2026-04-20,CUST1015,Chennai,Electronics,Bluetooth Speaker,1,2400,0.15,2040.0,False,Website,UPI
+ORD10748,2026-04-20,CUST1061,Mumbai,Fashion,Backpack,1,1300,0.1,1170.0,False,Store,UPI
+ORD10382,2026-04-21,CUST1012,Delhi,Fashion,Backpack,3,1300,0.0,3900.0,False,Mobile App,Credit Card
+ORD10852,2026-04-21,CUST1047,Hyderabad,Beauty,Hair Dryer,1,1700,0.0,1700.0,False,Mobile App,UPI
+ORD10551,2026-04-21,CUST1408,Pune,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Store,UPI
+ORD11073,2026-04-21,CUST1050,Chennai,Fashion,Casual Shirt,2,900,0.0,1800.0,False,Mobile App,UPI
+ORD10558,2026-04-21,CUST1295,Chennai,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Website,Cash on Delivery
+ORD11434,2026-04-22,CUST1141,Delhi,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Mobile App,UPI
+ORD10721,2026-04-22,CUST1308,Chennai,Sports,Yoga Mat,2,750,0.2,1200.0,False,Website,Credit Card
+ORD11378,2026-04-22,CUST1185,Kolkata,Fashion,Sneakers,1,2100,0.1,1890.0,False,Store,Debit Card
+ORD10526,2026-04-22,CUST1413,Delhi,Beauty,Face Serum,1,650,0.1,585.0,False,Website,UPI
+ORD11021,2026-04-22,CUST1183,Pune,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Mobile App,Cash on Delivery
+ORD10451,2026-04-22,CUST1348,Hyderabad,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Website,UPI
+ORD11448,2026-04-23,CUST1434,Delhi,Electronics,Smart Watch,2,3200,0.1,5760.0,False,Website,UPI
+ORD10750,2026-04-23,CUST1422,Delhi,Sports,Dumbbells,1,1500,0.05,1425.0,False,Store,Debit Card
+ORD10710,2026-04-24,CUST1445,Pune,Home & Kitchen,Water Bottle,1,500,0.15,425.0,False,Mobile App,UPI
+ORD11694,2026-04-25,CUST1117,Bengaluru,Beauty,Face Serum,4,650,0.0,2600.0,False,Website,Debit Card
+ORD11020,2026-04-25,CUST1285,Bengaluru,Sports,Cricket Kit,2,2600,0.2,4160.0,False,Website,UPI
+ORD10774,2026-04-25,CUST1352,Pune,Beauty,Face Serum,2,650,0.0,1300.0,False,Store,UPI
+ORD11023,2026-04-25,CUST1433,Delhi,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Mobile App,UPI
+ORD11079,2026-04-26,CUST1373,Kolkata,Electronics,Smart Watch,1,3200,0.15,2720.0,False,Mobile App,Credit Card
+ORD11205,2026-04-27,CUST1302,Delhi,Fashion,Casual Shirt,2,900,0.0,1800.0,False,Mobile App,UPI
+ORD11370,2026-04-28,CUST1277,Mumbai,Beauty,Hair Dryer,3,1700,0.2,4080.0,False,Mobile App,Cash on Delivery
+ORD11800,2026-04-28,CUST1313,Hyderabad,Sports,Cricket Kit,2,2600,0.0,5200.0,False,Website,Debit Card
+ORD10723,2026-04-28,CUST1388,Kolkata,Home & Kitchen,Bedsheet Set,2,1100,0.0,2200.0,False,Mobile App,Cash on Delivery
+ORD11145,2026-04-28,CUST1073,Hyderabad,Sports,Cricket Kit,1,2600,0.15,2210.0,False,Website,UPI
+ORD10900,2026-04-29,CUST1182,Kolkata,Home & Kitchen,Water Bottle,2,500,0.2,800.0,False,Mobile App,Debit Card
+ORD11230,2026-04-29,CUST1188,Mumbai,Beauty,Skincare Kit,2,1250,0.0,2500.0,False,Store,Cash on Delivery
+ORD11170,2026-04-29,CUST1030,Pune,Beauty,Hair Dryer,2,1700,0.0,3400.0,False,Mobile App,UPI
+ORD11515,2026-04-30,CUST1148,Delhi,Electronics,Bluetooth Speaker,2,2400,0.0,4800.0,False,Website,UPI
+ORD11393,2026-04-30,CUST1046,Chennai,Sports,Dumbbells,1,1500,0.0,1500.0,False,Mobile App,UPI
+ORD10545,2026-05-01,CUST1233,Chennai,Electronics,Smart Watch,3,3200,0.1,8640.0,False,Mobile App,Debit Card
+ORD10811,2026-05-01,CUST1331,Kolkata,Fashion,Backpack,3,1300,0.1,3510.0,False,Website,Credit Card
+ORD10641,2026-05-02,CUST1263,Hyderabad,Fashion,Sneakers,1,2100,0.1,1890.0,False,Mobile App,UPI
+ORD10990,2026-05-02,CUST1244,Hyderabad,Sports,Cricket Kit,3,2600,0.2,6240.0,False,Store,Credit Card
+ORD10419,2026-05-04,CUST1149,Chennai,Home & Kitchen,Water Bottle,2,500,0.1,900.0,False,Website,UPI
+ORD10195,2026-05-05,CUST1165,Mumbai,Fashion,Casual Shirt,1,900,0.1,810.0,False,Mobile App,Cash on Delivery
+ORD11337,2026-05-06,CUST1319,Bengaluru,Sports,Cricket Kit,3,2600,0.05,7410.0,False,Mobile App,UPI
+ORD10516,2026-05-06,CUST1276,Bengaluru,Beauty,Skincare Kit,3,1250,0.05,3562.5,False,Mobile App,Credit Card
+ORD10890,2026-05-07,CUST1200,Pune,Home & Kitchen,Bedsheet Set,2,1100,0.15,1870.0,False,Website,Credit Card
+ORD11685,2026-05-07,CUST1158,Pune,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Mobile App,Cash on Delivery
+ORD11699,2026-05-08,CUST1091,Mumbai,Sports,Cricket Kit,1,2600,0.15,2210.0,False,Website,Credit Card
+ORD10873,2026-05-08,CUST1020,Kolkata,Electronics,Bluetooth Speaker,2,2400,0.1,4320.0,False,Website,Debit Card
+ORD11560,2026-05-09,CUST1101,Mumbai,Electronics,Wireless Earbuds,2,1800,0.1,3240.0,False,Store,Credit Card
+ORD10066,2026-05-09,CUST1229,Chennai,Fashion,Backpack,1,1300,0.1,1170.0,False,Store,Cash on Delivery
+ORD10708,2026-05-09,CUST1236,Hyderabad,Beauty,Skincare Kit,1,1250,0.1,1125.0,False,Mobile App,UPI
+ORD10996,2026-05-10,CUST1065,Delhi,Fashion,Casual Shirt,2,900,0.1,1620.0,False,Mobile App,Debit Card
+ORD11234,2026-05-10,CUST1041,Kolkata,Fashion,Casual Shirt,1,900,0.15,765.0,False,Website,Debit Card
+ORD10732,2026-05-10,CUST1433,Bengaluru,Beauty,Face Serum,4,650,0.15,0.0,True,Website,Debit Card
+ORD11373,2026-05-10,CUST1399,Bengaluru,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Website,UPI
+ORD11573,2026-05-11,CUST1111,Bengaluru,Sports,Cricket Kit,1,2600,0.05,2470.0,False,Mobile App,Debit Card
+ORD10231,2026-05-11,CUST1181,Pune,Home & Kitchen,Mixer Grinder,1,2800,0.2,2240.0,False,Website,Credit Card
+ORD10546,2026-05-12,CUST1269,Hyderabad,Home & Kitchen,Mixer Grinder,2,2800,0.2,4480.0,False,Mobile App,Credit Card
+ORD11477,2026-05-12,CUST1049,Kolkata,Beauty,Face Serum,4,650,0.05,2470.0,False,Mobile App,Debit Card
+ORD10331,2026-05-14,CUST1373,Kolkata,Beauty,Skincare Kit,1,1250,0.15,1062.5,False,Mobile App,Debit Card
+ORD11169,2026-05-15,CUST1331,Hyderabad,Home & Kitchen,Water Bottle,1,500,0.15,425.0,False,Mobile App,Credit Card
+ORD10148,2026-05-15,CUST1433,Hyderabad,Fashion,Sneakers,1,2100,0.0,2100.0,False,Website,UPI
+ORD11056,2026-05-16,CUST1349,Hyderabad,Fashion,Backpack,1,1300,0.05,1235.0,False,Mobile App,Debit Card
+ORD11539,2026-05-16,CUST1286,Chennai,Fashion,Backpack,1,1300,0.15,1105.0,False,Store,Credit Card
+ORD10314,2026-05-16,CUST1352,Pune,Electronics,Wireless Earbuds,3,1800,0.2,4320.0,False,Mobile App,UPI
+ORD10942,2026-05-16,CUST1313,Hyderabad,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Website,Cash on Delivery
+ORD10586,2026-05-17,CUST1149,Chennai,Electronics,Bluetooth Speaker,2,2400,0.1,4320.0,False,Website,Credit Card
+ORD10012,2026-05-17,CUST1075,Chennai,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Website,Credit Card
+ORD10577,2026-05-17,CUST1325,Mumbai,Sports,Yoga Mat,3,750,0.0,2250.0,False,Website,UPI
+ORD11630,2026-05-18,CUST1376,Pune,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Website,Cash on Delivery
+ORD11331,2026-05-19,CUST1085,Chennai,Beauty,Skincare Kit,2,1250,0.2,2000.0,False,Mobile App,Debit Card
+ORD10784,2026-05-19,CUST1076,Hyderabad,Beauty,Hair Dryer,1,1700,0.15,0.0,True,Mobile App,UPI
+ORD10500,2026-05-19,CUST1382,Mumbai,Fashion,Casual Shirt,1,900,0.0,900.0,False,Website,UPI
+ORD11122,2026-05-20,CUST1381,Hyderabad,Home & Kitchen,Bedsheet Set,3,1100,0.05,3135.0,False,Website,UPI
+ORD11262,2026-05-20,CUST1244,Pune,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Store,Credit Card
+ORD10015,2026-05-20,CUST1222,Delhi,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Mobile App,Credit Card
+ORD10764,2026-05-21,CUST1422,Pune,Sports,Cricket Kit,4,2600,0.0,10400.0,False,Website,UPI
+ORD11339,2026-05-22,CUST1204,Pune,Home & Kitchen,Mixer Grinder,4,2800,0.1,10080.0,False,Store,Credit Card
+ORD11409,2026-05-22,CUST1179,Bengaluru,Electronics,Wireless Earbuds,1,1800,0.1,0.0,True,Website,UPI
+ORD11394,2026-05-22,CUST1231,Pune,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Website,UPI
+ORD11470,2026-05-22,CUST1136,Chennai,Home & Kitchen,Water Bottle,2,500,0.1,900.0,False,Website,Credit Card
+ORD10072,2026-05-22,CUST1240,Delhi,Home & Kitchen,Water Bottle,1,500,0.15,425.0,False,Store,Credit Card
+ORD10856,2026-05-23,CUST1355,Hyderabad,Sports,Dumbbells,2,1500,0.0,3000.0,False,Website,UPI
+ORD10838,2026-05-23,CUST1135,Pune,Electronics,Smart Watch,2,3200,0.1,5760.0,False,Store,UPI
+ORD11518,2026-05-24,CUST1258,Pune,Beauty,Hair Dryer,2,1700,0.1,3060.0,False,Store,UPI
+ORD11126,2026-05-24,CUST1357,Pune,Fashion,Backpack,1,1300,0.0,0.0,True,Website,Credit Card
+ORD10539,2026-05-24,CUST1007,Pune,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Mobile App,Debit Card
+ORD11028,2026-05-25,CUST1427,Delhi,Home & Kitchen,Bedsheet Set,1,1100,0.15,935.0,False,Website,Cash on Delivery
+ORD10248,2026-05-25,CUST1296,Chennai,Sports,Cricket Kit,2,2600,0.0,5200.0,False,Store,UPI
+ORD10965,2026-05-25,CUST1101,Delhi,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Mobile App,Credit Card
+ORD11471,2026-05-25,CUST1234,Hyderabad,Fashion,Sneakers,1,2100,0.0,2100.0,False,Mobile App,Debit Card
+ORD11650,2026-05-25,CUST1213,Delhi,Fashion,Casual Shirt,1,900,0.05,855.0,False,Website,UPI
+ORD11045,2026-05-26,CUST1375,Hyderabad,Electronics,Bluetooth Speaker,1,2400,0.15,2040.0,False,Store,UPI
+ORD10047,2026-05-26,CUST1240,Chennai,Sports,Cricket Kit,2,2600,0.0,5200.0,False,Website,UPI
+ORD10434,2026-05-26,CUST1358,Kolkata,Beauty,Skincare Kit,2,1250,0.0,2500.0,False,Mobile App,Credit Card
+ORD10504,2026-05-28,CUST1292,Kolkata,Sports,Dumbbells,2,1500,0.1,2700.0,False,Mobile App,UPI
+ORD10064,2026-05-28,CUST1019,Hyderabad,Beauty,Hair Dryer,1,1700,0.15,1445.0,False,Website,Debit Card
+ORD10566,2026-05-28,CUST1014,Mumbai,Fashion,Casual Shirt,2,900,0.15,1530.0,False,Mobile App,Debit Card
+ORD10930,2026-05-29,CUST1215,Chennai,Electronics,Bluetooth Speaker,1,2400,0.05,2280.0,False,Website,Cash on Delivery
+ORD11641,2026-05-29,CUST1450,Bengaluru,Home & Kitchen,Mixer Grinder,1,2800,0.2,2240.0,False,Mobile App,Credit Card
+ORD10716,2026-05-29,CUST1349,Kolkata,Electronics,Bluetooth Speaker,1,2400,0.15,2040.0,False,Mobile App,UPI
+ORD10218,2026-05-29,CUST1358,Bengaluru,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Website,Cash on Delivery
+ORD10295,2026-05-29,CUST1013,Mumbai,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Store,UPI
+ORD10697,2026-05-30,CUST1156,Kolkata,Sports,Yoga Mat,1,750,0.0,750.0,False,Website,UPI
+ORD10682,2026-05-30,CUST1403,Bengaluru,Fashion,Sneakers,1,2100,0.1,1890.0,False,Store,Credit Card
+ORD10597,2026-05-31,CUST1008,Mumbai,Beauty,Face Serum,2,650,0.05,0.0,True,Website,UPI
+ORD11140,2026-05-31,CUST1064,Mumbai,Fashion,Sneakers,1,2100,0.15,1785.0,False,Mobile App,Cash on Delivery
+ORD11610,2026-05-31,CUST1093,Bengaluru,Beauty,Face Serum,1,650,0.05,617.5,False,Mobile App,UPI
+ORD10808,2026-05-31,CUST1072,Delhi,Beauty,Hair Dryer,1,1700,0.1,1530.0,False,Mobile App,UPI
+ORD10368,2026-05-31,CUST1376,Bengaluru,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Store,UPI
+ORD11635,2026-06-01,CUST1326,Delhi,Fashion,Sneakers,1,2100,0.15,1785.0,False,Mobile App,Cash on Delivery
+ORD11171,2026-06-01,CUST1016,Bengaluru,Fashion,Casual Shirt,2,900,0.05,1710.0,False,Mobile App,Debit Card
+ORD10460,2026-06-01,CUST1417,Pune,Fashion,Casual Shirt,2,900,0.15,1530.0,False,Website,UPI
+ORD10699,2026-06-01,CUST1424,Pune,Sports,Dumbbells,1,1500,0.0,1500.0,False,Mobile App,Debit Card
+ORD11670,2026-06-01,CUST1127,Hyderabad,Beauty,Skincare Kit,2,1250,0.1,2250.0,False,Mobile App,UPI
+ORD11655,2026-06-02,CUST1170,Pune,Home & Kitchen,Bedsheet Set,2,1100,0.0,2200.0,False,Website,UPI
+ORD11298,2026-06-02,CUST1223,Pune,Fashion,Sneakers,1,2100,0.0,2100.0,False,Website,Debit Card
+ORD10081,2026-06-02,CUST1106,Kolkata,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Website,Credit Card
+ORD11567,2026-06-03,CUST1024,Mumbai,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Website,Cash on Delivery
+ORD10263,2026-06-03,CUST1155,Hyderabad,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Store,Cash on Delivery
+ORD10737,2026-06-03,CUST1242,Delhi,Electronics,Bluetooth Speaker,4,2400,0.1,8640.0,False,Website,Debit Card
+ORD10650,2026-06-04,CUST1121,Chennai,Home & Kitchen,Mixer Grinder,3,2800,0.2,6720.0,False,Mobile App,Credit Card
+ORD10488,2026-06-04,CUST1331,Delhi,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,Credit Card
+ORD10639,2026-06-04,CUST1309,Delhi,Fashion,Backpack,1,1300,0.0,1300.0,False,Website,Credit Card
+ORD11219,2026-06-06,CUST1279,Hyderabad,Beauty,Skincare Kit,2,1250,0.15,2125.0,False,Store,Cash on Delivery
+ORD11309,2026-06-06,CUST1310,Bengaluru,Sports,Yoga Mat,1,750,0.0,750.0,False,Website,Credit Card
+ORD11279,2026-06-06,CUST1047,Chennai,Beauty,Skincare Kit,2,1250,0.0,0.0,True,Mobile App,Debit Card
+ORD10387,2026-06-06,CUST1176,Kolkata,Sports,Cricket Kit,3,2600,0.15,6630.0,False,Mobile App,UPI
+ORD11354,2026-06-06,CUST1420,Mumbai,Home & Kitchen,Mixer Grinder,2,2800,0.05,5320.0,False,Mobile App,UPI
+ORD10806,2026-06-07,CUST1009,Bengaluru,Sports,Cricket Kit,2,2600,0.15,4420.0,False,Mobile App,Credit Card
+ORD11204,2026-06-08,CUST1201,Pune,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Mobile App,Cash on Delivery
+ORD10637,2026-06-08,CUST1203,Chennai,Fashion,Backpack,1,1300,0.1,1170.0,False,Store,Credit Card
+ORD11484,2026-06-08,CUST1389,Bengaluru,Home & Kitchen,Water Bottle,1,500,0.15,425.0,False,Website,Credit Card
+ORD10640,2026-06-09,CUST1366,Delhi,Sports,Dumbbells,1,1500,0.15,1275.0,False,Website,Credit Card
+ORD10217,2026-06-09,CUST1243,Bengaluru,Fashion,Casual Shirt,3,900,0.0,2700.0,False,Store,Debit Card
+ORD10129,2026-06-09,CUST1178,Chennai,Fashion,Sneakers,3,2100,0.05,5985.0,False,Mobile App,Debit Card
+ORD10582,2026-06-09,CUST1307,Hyderabad,Fashion,Casual Shirt,2,900,0.15,1530.0,False,Mobile App,Cash on Delivery
+ORD11263,2026-06-10,CUST1344,Delhi,Sports,Yoga Mat,1,750,0.0,750.0,False,Store,Debit Card
+ORD11760,2026-06-11,CUST1239,Chennai,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Mobile App,Credit Card
+ORD10225,2026-06-11,CUST1112,Chennai,Home & Kitchen,Mixer Grinder,3,2800,0.0,8400.0,False,Mobile App,Credit Card
+ORD11411,2026-06-12,CUST1345,Bengaluru,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Store,Cash on Delivery
+ORD11019,2026-06-12,CUST1404,Hyderabad,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Mobile App,Credit Card
+ORD10600,2026-06-12,CUST1201,Mumbai,Sports,Yoga Mat,1,750,0.0,750.0,False,Store,Debit Card
+ORD11728,2026-06-12,CUST1017,Kolkata,Beauty,Hair Dryer,1,1700,0.15,1445.0,False,Website,Debit Card
+ORD10224,2026-06-12,CUST1397,Hyderabad,Beauty,Face Serum,1,650,0.1,585.0,False,Mobile App,UPI
+ORD11093,2026-06-12,CUST1328,Pune,Fashion,Sneakers,2,2100,0.1,0.0,True,Website,Debit Card
+ORD10593,2026-06-13,CUST1008,Bengaluru,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Mobile App,UPI
+ORD10068,2026-06-13,CUST1432,Mumbai,Electronics,Smart Watch,1,3200,0.15,2720.0,False,Store,Cash on Delivery
+ORD10677,2026-06-13,CUST1268,Bengaluru,Beauty,Face Serum,1,650,0.1,585.0,False,Mobile App,Credit Card
+ORD10255,2026-06-13,CUST1147,Hyderabad,Fashion,Sneakers,1,2100,0.15,1785.0,False,Mobile App,Debit Card
+ORD10909,2026-06-14,CUST1307,Chennai,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Store,Cash on Delivery
+ORD11402,2026-06-14,CUST1165,Hyderabad,Electronics,Bluetooth Speaker,2,2400,0.1,4320.0,False,Website,UPI
+ORD10470,2026-06-14,CUST1128,Bengaluru,Beauty,Hair Dryer,1,1700,0.0,1700.0,False,Store,UPI
+ORD10272,2026-06-14,CUST1023,Bengaluru,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Website,Credit Card
+ORD10886,2026-06-15,CUST1329,Delhi,Beauty,Skincare Kit,2,1250,0.0,2500.0,False,Mobile App,UPI
+ORD10686,2026-06-15,CUST1118,Kolkata,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Store,UPI
+ORD11669,2026-06-15,CUST1414,Delhi,Beauty,Face Serum,2,650,0.15,1105.0,False,Mobile App,Cash on Delivery
+ORD11039,2026-06-16,CUST1046,Kolkata,Electronics,Bluetooth Speaker,2,2400,0.1,4320.0,False,Store,UPI
+ORD11425,2026-06-16,CUST1125,Delhi,Fashion,Backpack,3,1300,0.1,3510.0,False,Website,Cash on Delivery
+ORD11078,2026-06-16,CUST1082,Pune,Home & Kitchen,Water Bottle,1,500,0.1,450.0,False,Website,Debit Card
+ORD10661,2026-06-16,CUST1353,Hyderabad,Fashion,Backpack,4,1300,0.05,4940.0,False,Mobile App,Credit Card
+ORD11180,2026-06-17,CUST1242,Delhi,Fashion,Sneakers,2,2100,0.1,3780.0,False,Mobile App,UPI
+ORD11396,2026-06-18,CUST1379,Pune,Beauty,Face Serum,1,650,0.2,520.0,False,Website,Cash on Delivery
+ORD10891,2026-06-18,CUST1439,Kolkata,Electronics,Smart Watch,3,3200,0.15,8160.0,False,Website,Credit Card
+ORD10875,2026-06-18,CUST1238,Chennai,Home & Kitchen,Bedsheet Set,2,1100,0.15,1870.0,False,Store,Debit Card
+ORD10810,2026-06-19,CUST1118,Chennai,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Website,UPI
+ORD10562,2026-06-19,CUST1336,Hyderabad,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Website,UPI
+ORD11163,2026-06-19,CUST1392,Chennai,Sports,Yoga Mat,2,750,0.0,1500.0,False,Website,Credit Card
+ORD11637,2026-06-19,CUST1156,Delhi,Beauty,Skincare Kit,1,1250,0.1,1125.0,False,Mobile App,Credit Card
+ORD10269,2026-06-19,CUST1017,Hyderabad,Sports,Yoga Mat,1,750,0.2,600.0,False,Mobile App,UPI
+ORD11533,2026-06-20,CUST1276,Mumbai,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Mobile App,UPI
+ORD11528,2026-06-20,CUST1153,Mumbai,Fashion,Sneakers,4,2100,0.1,7560.0,False,Mobile App,Debit Card
+ORD10042,2026-06-20,CUST1227,Kolkata,Fashion,Sneakers,2,2100,0.0,4200.0,False,Website,Credit Card
+ORD11357,2026-06-20,CUST1112,Delhi,Home & Kitchen,Bedsheet Set,1,1100,0.05,1045.0,False,Store,UPI
+ORD11107,2026-06-21,CUST1330,Pune,Sports,Dumbbells,1,1500,0.0,1500.0,False,Mobile App,UPI
+ORD10854,2026-06-22,CUST1041,Delhi,Home & Kitchen,Water Bottle,1,500,0.15,425.0,False,Mobile App,Credit Card
+ORD10905,2026-06-22,CUST1238,Pune,Fashion,Casual Shirt,2,900,0.15,1530.0,False,Mobile App,Debit Card
+ORD10378,2026-06-22,CUST1158,Delhi,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Mobile App,Credit Card
+ORD10853,2026-06-23,CUST1443,Kolkata,Electronics,Smart Watch,1,3200,0.2,2560.0,False,Mobile App,UPI
+ORD10667,2026-06-23,CUST1202,Bengaluru,Fashion,Sneakers,2,2100,0.1,3780.0,False,Website,Debit Card
+ORD11237,2026-06-23,CUST1302,Kolkata,Sports,Yoga Mat,1,750,0.05,0.0,True,Mobile App,Debit Card
+ORD10505,2026-06-24,CUST1370,Delhi,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Mobile App,Debit Card
+ORD10115,2026-06-25,CUST1185,Hyderabad,Sports,Dumbbells,4,1500,0.2,4800.0,False,Website,Credit Card
+ORD11717,2026-06-25,CUST1283,Delhi,Sports,Yoga Mat,2,750,0.05,1425.0,False,Store,Debit Card
+ORD11348,2026-06-26,CUST1352,Pune,Fashion,Backpack,2,1300,0.05,2470.0,False,Website,UPI
+ORD11408,2026-06-26,CUST1319,Kolkata,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,UPI
+ORD10396,2026-06-27,CUST1030,Pune,Sports,Dumbbells,1,1500,0.1,1350.0,False,Website,UPI
+ORD10366,2026-06-28,CUST1077,Pune,Electronics,Bluetooth Speaker,1,2400,0.1,0.0,True,Mobile App,Credit Card
+ORD10154,2026-06-28,CUST1214,Hyderabad,Sports,Yoga Mat,1,750,0.05,712.5,False,Website,Credit Card
+ORD10091,2026-06-29,CUST1133,Hyderabad,Fashion,Sneakers,1,2100,0.2,1680.0,False,Website,UPI
+ORD10083,2026-06-29,CUST1248,Kolkata,Fashion,Backpack,2,1300,0.05,2470.0,False,Website,UPI
+ORD11188,2026-06-29,CUST1328,Pune,Electronics,Wireless Earbuds,4,1800,0.0,7200.0,False,Mobile App,UPI
+ORD11400,2026-06-29,CUST1115,Bengaluru,Home & Kitchen,Water Bottle,2,500,0.1,0.0,True,Website,UPI
+ORD11065,2026-06-29,CUST1104,Bengaluru,Sports,Cricket Kit,1,2600,0.1,2340.0,False,Mobile App,UPI
+ORD11792,2026-06-29,CUST1289,Hyderabad,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Website,UPI
+ORD10642,2026-06-30,CUST1150,Mumbai,Sports,Dumbbells,1,1500,0.0,1500.0,False,Store,Credit Card
+ORD10325,2026-06-30,CUST1167,Chennai,Electronics,Smart Watch,1,3200,0.15,2720.0,False,Store,Cash on Delivery
+ORD11276,2026-06-30,CUST1047,Mumbai,Beauty,Hair Dryer,1,1700,0.05,1615.0,False,Mobile App,UPI
+ORD11377,2026-06-30,CUST1352,Chennai,Sports,Cricket Kit,1,2600,0.15,2210.0,False,Store,Credit Card
+ORD10815,2026-06-30,CUST1408,Pune,Beauty,Face Serum,1,650,0.05,617.5,False,Website,UPI
+ORD10618,2026-06-30,CUST1172,Hyderabad,Beauty,Hair Dryer,2,1700,0.0,3400.0,False,Mobile App,Cash on Delivery
+ORD10265,2026-07-01,CUST1117,Hyderabad,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Website,UPI
+ORD11614,2026-07-02,CUST1250,Hyderabad,Sports,Yoga Mat,2,750,0.1,1350.0,False,Mobile App,UPI
+ORD11327,2026-07-02,CUST1052,Hyderabad,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Mobile App,UPI
+ORD10480,2026-07-03,CUST1444,Hyderabad,Fashion,Sneakers,1,2100,0.05,1995.0,False,Mobile App,UPI
+ORD11556,2026-07-03,CUST1370,Bengaluru,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Mobile App,Credit Card
+ORD11330,2026-07-04,CUST1038,Kolkata,Home & Kitchen,Bedsheet Set,2,1100,0.0,2200.0,False,Mobile App,UPI
+ORD10327,2026-07-04,CUST1141,Delhi,Fashion,Sneakers,3,2100,0.15,5355.0,False,Website,Credit Card
+ORD11580,2026-07-05,CUST1316,Delhi,Fashion,Backpack,1,1300,0.1,0.0,True,Mobile App,Credit Card
+ORD11757,2026-07-05,CUST1246,Delhi,Electronics,Smart Watch,1,3200,0.15,2720.0,False,Mobile App,UPI
+ORD10437,2026-07-07,CUST1239,Pune,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Website,Debit Card
+ORD11247,2026-07-07,CUST1263,Chennai,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Mobile App,UPI
+ORD10894,2026-07-08,CUST1139,Pune,Beauty,Skincare Kit,1,1250,0.1,1125.0,False,Mobile App,Debit Card
+ORD11714,2026-07-08,CUST1243,Bengaluru,Beauty,Face Serum,1,650,0.05,617.5,False,Website,Credit Card
+ORD11136,2026-07-09,CUST1007,Hyderabad,Fashion,Sneakers,1,2100,0.0,0.0,True,Website,Debit Card
+ORD10176,2026-07-09,CUST1232,Chennai,Electronics,Smart Watch,4,3200,0.0,12800.0,False,Store,UPI
+ORD10435,2026-07-09,CUST1194,Kolkata,Fashion,Sneakers,1,2100,0.05,1995.0,False,Store,Credit Card
+ORD10102,2026-07-10,CUST1261,Pune,Sports,Cricket Kit,1,2600,0.0,2600.0,False,Website,Cash on Delivery
+ORD10862,2026-07-10,CUST1341,Bengaluru,Home & Kitchen,Water Bottle,2,500,0.0,0.0,True,Website,UPI
+ORD11398,2026-07-11,CUST1378,Hyderabad,Beauty,Hair Dryer,3,1700,0.1,4590.0,False,Mobile App,Cash on Delivery
+ORD10142,2026-07-11,CUST1308,Delhi,Sports,Cricket Kit,4,2600,0.05,9880.0,False,Store,UPI
+ORD10858,2026-07-11,CUST1375,Kolkata,Fashion,Casual Shirt,1,900,0.0,900.0,False,Website,UPI
+ORD10213,2026-07-11,CUST1071,Kolkata,Beauty,Face Serum,4,650,0.1,2340.0,False,Website,Credit Card
+ORD10352,2026-07-12,CUST1189,Hyderabad,Electronics,Wireless Earbuds,1,1800,0.15,1530.0,False,Website,Credit Card
+ORD10889,2026-07-12,CUST1198,Bengaluru,Electronics,Wireless Earbuds,2,1800,0.1,3240.0,False,Store,Credit Card
+ORD11452,2026-07-12,CUST1376,Delhi,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Store,UPI
+ORD11155,2026-07-12,CUST1099,Pune,Sports,Cricket Kit,1,2600,0.0,2600.0,False,Mobile App,Cash on Delivery
+ORD10343,2026-07-13,CUST1136,Delhi,Home & Kitchen,Mixer Grinder,2,2800,0.1,5040.0,False,Website,Debit Card
+ORD10960,2026-07-13,CUST1253,Kolkata,Fashion,Backpack,1,1300,0.05,1235.0,False,Store,Cash on Delivery
+ORD10555,2026-07-14,CUST1173,Bengaluru,Fashion,Backpack,1,1300,0.1,1170.0,False,Website,UPI
+ORD10157,2026-07-14,CUST1207,Pune,Sports,Dumbbells,1,1500,0.0,1500.0,False,Website,Cash on Delivery
+ORD11663,2026-07-14,CUST1211,Kolkata,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Store,Cash on Delivery
+ORD11483,2026-07-14,CUST1442,Kolkata,Home & Kitchen,Mixer Grinder,2,2800,0.05,5320.0,False,Store,Debit Card
+ORD10338,2026-07-14,CUST1303,Mumbai,Electronics,Bluetooth Speaker,1,2400,0.15,2040.0,False,Mobile App,Debit Card
+ORD11633,2026-07-14,CUST1416,Kolkata,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Mobile App,Cash on Delivery
+ORD11439,2026-07-15,CUST1271,Chennai,Fashion,Backpack,1,1300,0.0,1300.0,False,Website,Cash on Delivery
+ORD11420,2026-07-15,CUST1217,Kolkata,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Website,UPI
+ORD10192,2026-07-15,CUST1374,Pune,Fashion,Casual Shirt,1,900,0.0,900.0,False,Website,Credit Card
+ORD11095,2026-07-16,CUST1222,Bengaluru,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Mobile App,UPI
+ORD11046,2026-07-16,CUST1403,Kolkata,Sports,Yoga Mat,1,750,0.05,712.5,False,Website,Debit Card
+ORD10160,2026-07-17,CUST1442,Hyderabad,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Store,Credit Card
+ORD11178,2026-07-17,CUST1216,Hyderabad,Beauty,Hair Dryer,1,1700,0.2,0.0,True,Mobile App,UPI
+ORD10298,2026-07-18,CUST1045,Bengaluru,Home & Kitchen,Bedsheet Set,1,1100,0.1,990.0,False,Website,UPI
+ORD11429,2026-07-18,CUST1320,Kolkata,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Website,UPI
+ORD10233,2026-07-19,CUST1338,Kolkata,Fashion,Casual Shirt,1,900,0.0,900.0,False,Store,Credit Card
+ORD11282,2026-07-19,CUST1404,Chennai,Sports,Yoga Mat,2,750,0.2,1200.0,False,Mobile App,UPI
+ORD11435,2026-07-19,CUST1438,Delhi,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Mobile App,Debit Card
+ORD11783,2026-07-19,CUST1126,Pune,Fashion,Casual Shirt,1,900,0.15,765.0,False,Website,UPI
+ORD10136,2026-07-20,CUST1010,Delhi,Sports,Yoga Mat,3,750,0.15,1912.5,False,Mobile App,Debit Card
+ORD11060,2026-07-21,CUST1206,Mumbai,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Website,Debit Card
+ORD10680,2026-07-21,CUST1215,Bengaluru,Fashion,Sneakers,2,2100,0.0,4200.0,False,Store,UPI
+ORD10490,2026-07-23,CUST1415,Mumbai,Fashion,Backpack,1,1300,0.0,1300.0,False,Mobile App,Credit Card
+ORD11536,2026-07-23,CUST1066,Bengaluru,Sports,Yoga Mat,3,750,0.0,2250.0,False,Mobile App,Debit Card
+ORD11068,2026-07-23,CUST1258,Hyderabad,Sports,Yoga Mat,1,750,0.0,750.0,False,Website,Cash on Delivery
+ORD10997,2026-07-23,CUST1322,Hyderabad,Electronics,Wireless Earbuds,2,1800,0.0,3600.0,False,Mobile App,Cash on Delivery
+ORD10998,2026-07-24,CUST1067,Kolkata,Sports,Dumbbells,3,1500,0.05,4275.0,False,Store,Cash on Delivery
+ORD11264,2026-07-24,CUST1128,Chennai,Fashion,Sneakers,1,2100,0.2,1680.0,False,Mobile App,UPI
+ORD11703,2026-07-24,CUST1276,Mumbai,Sports,Yoga Mat,1,750,0.1,675.0,False,Mobile App,Cash on Delivery
+ORD11265,2026-07-24,CUST1059,Mumbai,Sports,Yoga Mat,1,750,0.05,712.5,False,Mobile App,UPI
+ORD10321,2026-07-25,CUST1146,Chennai,Home & Kitchen,Water Bottle,2,500,0.05,950.0,False,Website,UPI
+ORD11591,2026-07-28,CUST1421,Hyderabad,Electronics,Wireless Earbuds,1,1800,0.2,1440.0,False,Store,Credit Card
+ORD10054,2026-07-28,CUST1302,Delhi,Beauty,Hair Dryer,1,1700,0.15,0.0,True,Store,Debit Card
+ORD11138,2026-07-28,CUST1444,Mumbai,Fashion,Sneakers,1,2100,0.2,1680.0,False,Mobile App,Debit Card
+ORD10065,2026-07-29,CUST1030,Delhi,Fashion,Casual Shirt,1,900,0.0,900.0,False,Website,Debit Card
+ORD11673,2026-07-29,CUST1157,Mumbai,Beauty,Face Serum,2,650,0.15,1105.0,False,Website,UPI
+ORD10199,2026-07-29,CUST1097,Bengaluru,Sports,Cricket Kit,1,2600,0.1,2340.0,False,Website,UPI
+ORD10185,2026-07-29,CUST1125,Kolkata,Home & Kitchen,Mixer Grinder,1,2800,0.05,2660.0,False,Mobile App,Credit Card
+ORD10730,2026-07-30,CUST1400,Mumbai,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Mobile App,UPI
+ORD11372,2026-07-31,CUST1449,Chennai,Fashion,Sneakers,1,2100,0.15,1785.0,False,Mobile App,UPI
+ORD10529,2026-07-31,CUST1185,Bengaluru,Sports,Yoga Mat,2,750,0.0,1500.0,False,Store,UPI
+ORD10739,2026-07-31,CUST1346,Hyderabad,Sports,Cricket Kit,2,2600,0.1,4680.0,False,Store,UPI
+ORD11433,2026-08-01,CUST1307,Chennai,Electronics,Wireless Earbuds,3,1800,0.0,5400.0,False,Mobile App,UPI
+ORD11654,2026-08-01,CUST1042,Delhi,Fashion,Sneakers,2,2100,0.05,3990.0,False,Mobile App,Credit Card
+ORD10675,2026-08-01,CUST1135,Chennai,Fashion,Backpack,1,1300,0.05,1235.0,False,Mobile App,UPI
+ORD10028,2026-08-01,CUST1060,Mumbai,Electronics,Wireless Earbuds,3,1800,0.05,5130.0,False,Mobile App,Cash on Delivery
+ORD10221,2026-08-01,CUST1172,Hyderabad,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Store,UPI
+ORD11129,2026-08-01,CUST1284,Hyderabad,Home & Kitchen,Bedsheet Set,2,1100,0.15,0.0,True,Website,Cash on Delivery
+ORD11117,2026-08-01,CUST1240,Kolkata,Fashion,Sneakers,2,2100,0.0,4200.0,False,Store,Cash on Delivery
+ORD10131,2026-08-02,CUST1400,Chennai,Home & Kitchen,Mixer Grinder,2,2800,0.1,0.0,True,Website,Debit Card
+ORD11698,2026-08-02,CUST1151,Bengaluru,Sports,Cricket Kit,3,2600,0.0,7800.0,False,Mobile App,Credit Card
+ORD11798,2026-08-02,CUST1364,Chennai,Home & Kitchen,Mixer Grinder,3,2800,0.05,7980.0,False,Mobile App,UPI
+ORD11072,2026-08-02,CUST1228,Chennai,Beauty,Skincare Kit,2,1250,0.2,2000.0,False,Store,Credit Card
+ORD11125,2026-08-03,CUST1132,Mumbai,Fashion,Casual Shirt,1,900,0.2,720.0,False,Store,Credit Card
+ORD10759,2026-08-03,CUST1266,Hyderabad,Sports,Yoga Mat,1,750,0.0,750.0,False,Store,UPI
+ORD11112,2026-08-03,CUST1098,Bengaluru,Electronics,Bluetooth Speaker,2,2400,0.1,4320.0,False,Mobile App,UPI
+ORD11206,2026-08-03,CUST1346,Mumbai,Electronics,Bluetooth Speaker,3,2400,0.0,7200.0,False,Mobile App,Credit Card
+ORD10035,2026-08-04,CUST1443,Mumbai,Home & Kitchen,Mixer Grinder,2,2800,0.05,5320.0,False,Store,Cash on Delivery
+ORD10487,2026-08-04,CUST1321,Mumbai,Fashion,Backpack,1,1300,0.1,1170.0,False,Store,Credit Card
+ORD10848,2026-08-04,CUST1031,Chennai,Home & Kitchen,Water Bottle,1,500,0.1,450.0,False,Mobile App,UPI
+ORD10494,2026-08-05,CUST1386,Chennai,Sports,Yoga Mat,1,750,0.0,750.0,False,Mobile App,Cash on Delivery
+ORD10863,2026-08-06,CUST1351,Mumbai,Electronics,Bluetooth Speaker,2,2400,0.2,3840.0,False,Mobile App,UPI
+ORD10330,2026-08-06,CUST1277,Bengaluru,Home & Kitchen,Bedsheet Set,1,1100,0.05,1045.0,False,Store,UPI
+ORD11469,2026-08-07,CUST1281,Delhi,Sports,Cricket Kit,1,2600,0.0,2600.0,False,Store,UPI
+ORD10659,2026-08-07,CUST1064,Mumbai,Electronics,Smart Watch,1,3200,0.15,2720.0,False,Store,Cash on Delivery
+ORD11284,2026-08-09,CUST1265,Bengaluru,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,Cash on Delivery
+ORD10711,2026-08-10,CUST1375,Hyderabad,Fashion,Backpack,1,1300,0.1,1170.0,False,Website,UPI
+ORD10971,2026-08-10,CUST1132,Hyderabad,Sports,Cricket Kit,1,2600,0.0,2600.0,False,Mobile App,UPI
+ORD10124,2026-08-10,CUST1026,Delhi,Sports,Yoga Mat,1,750,0.0,750.0,False,Mobile App,Debit Card
+ORD10567,2026-08-11,CUST1386,Mumbai,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Mobile App,UPI
+ORD10033,2026-08-11,CUST1087,Delhi,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Website,UPI
+ORD10409,2026-08-11,CUST1147,Hyderabad,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Store,Credit Card
+ORD10627,2026-08-11,CUST1436,Delhi,Fashion,Backpack,1,1300,0.05,1235.0,False,Website,UPI
+ORD10841,2026-08-11,CUST1014,Chennai,Fashion,Sneakers,1,2100,0.0,2100.0,False,Website,UPI
+ORD10636,2026-08-12,CUST1037,Chennai,Home & Kitchen,Mixer Grinder,1,2800,0.0,2800.0,False,Mobile App,UPI
+ORD10733,2026-08-12,CUST1257,Hyderabad,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Mobile App,Debit Card
+ORD10612,2026-08-13,CUST1236,Bengaluru,Sports,Cricket Kit,1,2600,0.0,2600.0,False,Mobile App,Credit Card
+ORD11027,2026-08-13,CUST1375,Pune,Sports,Cricket Kit,1,2600,0.2,2080.0,False,Website,UPI
+ORD10291,2026-08-13,CUST1179,Kolkata,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Website,UPI
+ORD10892,2026-08-13,CUST1444,Chennai,Fashion,Backpack,1,1300,0.1,1170.0,False,Website,Debit Card
+ORD10533,2026-08-13,CUST1328,Kolkata,Fashion,Casual Shirt,3,900,0.0,2700.0,False,Website,Debit Card
+ORD11285,2026-08-13,CUST1058,Mumbai,Fashion,Sneakers,1,2100,0.0,2100.0,False,Website,Cash on Delivery
+ORD10300,2026-08-14,CUST1179,Bengaluru,Electronics,Smart Watch,2,3200,0.2,5120.0,False,Website,Credit Card
+ORD11773,2026-08-14,CUST1338,Delhi,Beauty,Hair Dryer,1,1700,0.0,1700.0,False,Mobile App,UPI
+ORD11069,2026-08-14,CUST1333,Pune,Home & Kitchen,Water Bottle,2,500,0.1,900.0,False,Mobile App,Credit Card
+ORD11344,2026-08-14,CUST1175,Bengaluru,Home & Kitchen,Bedsheet Set,1,1100,0.15,935.0,False,Website,UPI
+ORD11644,2026-08-14,CUST1205,Bengaluru,Electronics,Smart Watch,4,3200,0.0,12800.0,False,Mobile App,Debit Card
+ORD10055,2026-08-15,CUST1314,Mumbai,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Mobile App,Credit Card
+ORD11314,2026-08-16,CUST1241,Delhi,Beauty,Skincare Kit,2,1250,0.0,0.0,True,Mobile App,Debit Card
+ORD10907,2026-08-16,CUST1161,Pune,Home & Kitchen,Bedsheet Set,1,1100,0.05,1045.0,False,Mobile App,UPI
+ORD11213,2026-08-17,CUST1275,Hyderabad,Fashion,Sneakers,1,2100,0.0,0.0,True,Store,UPI
+ORD11719,2026-08-17,CUST1315,Pune,Sports,Cricket Kit,3,2600,0.05,7410.0,False,Mobile App,Credit Card
+ORD11308,2026-08-17,CUST1319,Pune,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Website,Debit Card
+ORD10669,2026-08-17,CUST1344,Bengaluru,Electronics,Wireless Earbuds,2,1800,0.1,3240.0,False,Store,Debit Card
+ORD10762,2026-08-18,CUST1060,Pune,Beauty,Hair Dryer,1,1700,0.0,1700.0,False,Store,UPI
+ORD10307,2026-08-18,CUST1129,Delhi,Home & Kitchen,Water Bottle,2,500,0.1,900.0,False,Mobile App,Credit Card
+ORD11191,2026-08-19,CUST1419,Pune,Home & Kitchen,Bedsheet Set,1,1100,0.05,1045.0,False,Mobile App,UPI
+ORD10168,2026-08-19,CUST1176,Delhi,Home & Kitchen,Mixer Grinder,3,2800,0.05,7980.0,False,Mobile App,Credit Card
+ORD10426,2026-08-19,CUST1368,Delhi,Beauty,Face Serum,1,650,0.15,552.5,False,Mobile App,UPI
+ORD11084,2026-08-20,CUST1110,Kolkata,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Website,UPI
+ORD10975,2026-08-21,CUST1400,Kolkata,Fashion,Casual Shirt,2,900,0.1,1620.0,False,Mobile App,UPI
+ORD10662,2026-08-22,CUST1178,Pune,Home & Kitchen,Mixer Grinder,1,2800,0.05,2660.0,False,Mobile App,Credit Card
+ORD10628,2026-08-22,CUST1168,Delhi,Fashion,Sneakers,2,2100,0.05,3990.0,False,Store,Credit Card
+ORD11094,2026-08-23,CUST1357,Mumbai,Fashion,Sneakers,2,2100,0.15,3570.0,False,Mobile App,UPI
+ORD11594,2026-08-23,CUST1073,Chennai,Electronics,Bluetooth Speaker,3,2400,0.0,7200.0,False,Store,UPI
+ORD10250,2026-08-23,CUST1231,Chennai,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Store,Credit Card
+ORD10565,2026-08-24,CUST1390,Chennai,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Mobile App,UPI
+ORD10609,2026-08-24,CUST1414,Pune,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Mobile App,UPI
+ORD10344,2026-08-25,CUST1446,Hyderabad,Beauty,Hair Dryer,1,1700,0.0,1700.0,False,Website,Debit Card
+ORD10746,2026-08-25,CUST1101,Bengaluru,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Mobile App,UPI
+ORD10421,2026-08-26,CUST1311,Chennai,Fashion,Casual Shirt,2,900,0.1,1620.0,False,Mobile App,Credit Card
+ORD11127,2026-08-27,CUST1029,Chennai,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Store,Debit Card
+ORD11038,2026-08-27,CUST1067,Chennai,Fashion,Backpack,1,1300,0.0,1300.0,False,Website,Credit Card
+ORD10096,2026-08-27,CUST1041,Hyderabad,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Website,UPI
+ORD11052,2026-08-28,CUST1287,Chennai,Home & Kitchen,Bedsheet Set,2,1100,0.05,2090.0,False,Website,Debit Card
+ORD10243,2026-08-28,CUST1259,Mumbai,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Mobile App,UPI
+ORD11333,2026-08-28,CUST1154,Pune,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Store,Debit Card
+ORD11076,2026-08-28,CUST1291,Chennai,Electronics,Smart Watch,1,3200,0.2,2560.0,False,Website,Debit Card
+ORD11562,2026-08-30,CUST1408,Delhi,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Mobile App,Cash on Delivery
+ORD11731,2026-08-31,CUST1170,Hyderabad,Home & Kitchen,Mixer Grinder,2,2800,0.1,5040.0,False,Mobile App,UPI
+ORD11517,2026-08-31,CUST1039,Delhi,Sports,Yoga Mat,1,750,0.0,750.0,False,Store,Credit Card
+ORD11623,2026-09-01,CUST1057,Hyderabad,Home & Kitchen,Bedsheet Set,1,1100,0.15,935.0,False,Mobile App,Credit Card
+ORD11628,2026-09-01,CUST1338,Mumbai,Fashion,Backpack,1,1300,0.0,1300.0,False,Mobile App,UPI
+ORD10241,2026-09-01,CUST1331,Hyderabad,Fashion,Sneakers,1,2100,0.05,1995.0,False,Website,Debit Card
+ORD11722,2026-09-02,CUST1368,Mumbai,Fashion,Sneakers,3,2100,0.05,5985.0,False,Store,UPI
+ORD11421,2026-09-02,CUST1306,Kolkata,Fashion,Backpack,3,1300,0.0,3900.0,False,Website,Debit Card
+ORD10315,2026-09-02,CUST1010,Bengaluru,Electronics,Wireless Earbuds,1,1800,0.15,1530.0,False,Mobile App,UPI
+ORD10302,2026-09-02,CUST1089,Mumbai,Sports,Yoga Mat,2,750,0.2,1200.0,False,Mobile App,UPI
+ORD10289,2026-09-02,CUST1285,Kolkata,Fashion,Sneakers,1,2100,0.05,1995.0,False,Store,UPI
+ORD11119,2026-09-03,CUST1198,Bengaluru,Home & Kitchen,Bedsheet Set,1,1100,0.1,990.0,False,Website,Credit Card
+ORD11497,2026-09-03,CUST1022,Chennai,Fashion,Sneakers,2,2100,0.0,4200.0,False,Website,UPI
+ORD11590,2026-09-03,CUST1395,Delhi,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Mobile App,UPI
+ORD10245,2026-09-03,CUST1356,Hyderabad,Sports,Dumbbells,3,1500,0.2,3600.0,False,Store,Credit Card
+ORD10427,2026-09-04,CUST1243,Hyderabad,Electronics,Smart Watch,2,3200,0.0,6400.0,False,Website,UPI
+ORD10126,2026-09-06,CUST1224,Chennai,Fashion,Casual Shirt,1,900,0.0,900.0,False,Store,UPI
+ORD11707,2026-09-06,CUST1038,Chennai,Fashion,Casual Shirt,2,900,0.0,1800.0,False,Website,UPI
+ORD10801,2026-09-06,CUST1054,Delhi,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Store,UPI
+ORD10076,2026-09-07,CUST1281,Delhi,Beauty,Hair Dryer,3,1700,0.1,4590.0,False,Store,UPI
+ORD11480,2026-09-07,CUST1403,Kolkata,Fashion,Sneakers,1,2100,0.15,1785.0,False,Mobile App,UPI
+ORD11335,2026-09-07,CUST1001,Delhi,Beauty,Face Serum,3,650,0.1,1755.0,False,Website,Credit Card
+ORD10305,2026-09-07,CUST1086,Pune,Fashion,Sneakers,2,2100,0.2,3360.0,False,Mobile App,Debit Card
+ORD10775,2026-09-07,CUST1273,Bengaluru,Fashion,Casual Shirt,1,900,0.05,855.0,False,Mobile App,Cash on Delivery
+ORD11255,2026-09-08,CUST1423,Pune,Electronics,Bluetooth Speaker,4,2400,0.2,7680.0,False,Mobile App,Credit Card
+ORD11598,2026-09-08,CUST1177,Delhi,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Mobile App,Credit Card
+ORD10108,2026-09-08,CUST1294,Delhi,Sports,Dumbbells,1,1500,0.05,1425.0,False,Mobile App,Credit Card
+ORD11272,2026-09-09,CUST1435,Bengaluru,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Website,Debit Card
+ORD10946,2026-09-09,CUST1442,Kolkata,Fashion,Backpack,1,1300,0.05,1235.0,False,Website,Credit Card
+ORD10840,2026-09-10,CUST1183,Delhi,Home & Kitchen,Mixer Grinder,2,2800,0.15,4760.0,False,Mobile App,Credit Card
+ORD10941,2026-09-11,CUST1057,Bengaluru,Fashion,Casual Shirt,1,900,0.0,900.0,False,Mobile App,Debit Card
+ORD11473,2026-09-11,CUST1015,Mumbai,Fashion,Casual Shirt,1,900,0.2,0.0,True,Mobile App,Debit Card
+ORD11458,2026-09-11,CUST1011,Chennai,Home & Kitchen,Water Bottle,1,500,0.2,400.0,False,Website,UPI
+ORD11653,2026-09-12,CUST1396,Pune,Home & Kitchen,Bedsheet Set,2,1100,0.05,2090.0,False,Mobile App,UPI
+ORD11401,2026-09-12,CUST1191,Bengaluru,Electronics,Bluetooth Speaker,2,2400,0.0,4800.0,False,Mobile App,Credit Card
+ORD10417,2026-09-13,CUST1036,Bengaluru,Electronics,Smart Watch,3,3200,0.0,0.0,True,Mobile App,UPI
+ORD10515,2026-09-15,CUST1160,Kolkata,Home & Kitchen,Bedsheet Set,2,1100,0.0,2200.0,False,Website,Credit Card
+ORD11031,2026-09-15,CUST1162,Bengaluru,Sports,Yoga Mat,4,750,0.05,2850.0,False,Website,UPI
+ORD10726,2026-09-15,CUST1153,Delhi,Home & Kitchen,Water Bottle,2,500,0.1,900.0,False,Mobile App,Debit Card
+ORD10744,2026-09-16,CUST1348,Pune,Fashion,Casual Shirt,1,900,0.1,810.0,False,Website,Credit Card
+ORD11153,2026-09-17,CUST1398,Chennai,Sports,Dumbbells,2,1500,0.0,3000.0,False,Website,Debit Card
+ORD11603,2026-09-17,CUST1320,Bengaluru,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Website,Credit Card
+ORD10506,2026-09-18,CUST1236,Bengaluru,Beauty,Hair Dryer,1,1700,0.15,1445.0,False,Website,UPI
+ORD10420,2026-09-18,CUST1421,Mumbai,Fashion,Casual Shirt,1,900,0.05,855.0,False,Mobile App,Credit Card
+ORD11071,2026-09-19,CUST1207,Chennai,Fashion,Casual Shirt,3,900,0.0,2700.0,False,Store,Credit Card
+ORD10902,2026-09-19,CUST1441,Pune,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Store,UPI
+ORD10278,2026-09-20,CUST1308,Mumbai,Sports,Yoga Mat,3,750,0.0,2250.0,False,Mobile App,UPI
+ORD10381,2026-09-20,CUST1095,Kolkata,Sports,Cricket Kit,2,2600,0.05,4940.0,False,Mobile App,Credit Card
+ORD11766,2026-09-21,CUST1222,Kolkata,Fashion,Sneakers,1,2100,0.05,1995.0,False,Website,Credit Card
+ORD11022,2026-09-21,CUST1083,Mumbai,Fashion,Casual Shirt,4,900,0.1,3240.0,False,Website,Cash on Delivery
+ORD11291,2026-09-22,CUST1235,Hyderabad,Home & Kitchen,Bedsheet Set,1,1100,0.1,990.0,False,Website,UPI
+ORD10329,2026-09-22,CUST1302,Bengaluru,Fashion,Sneakers,1,2100,0.0,2100.0,False,Website,Credit Card
+ORD11680,2026-09-22,CUST1391,Chennai,Home & Kitchen,Water Bottle,2,500,0.05,950.0,False,Website,UPI
+ORD10430,2026-09-23,CUST1200,Chennai,Fashion,Backpack,1,1300,0.1,1170.0,False,Website,Credit Card
+ORD10256,2026-09-24,CUST1332,Hyderabad,Beauty,Face Serum,2,650,0.15,1105.0,False,Mobile App,Credit Card
+ORD11147,2026-09-26,CUST1119,Bengaluru,Fashion,Casual Shirt,1,900,0.1,0.0,True,Store,Cash on Delivery
+ORD11453,2026-09-26,CUST1227,Chennai,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Mobile App,Debit Card
+ORD10927,2026-09-26,CUST1073,Pune,Electronics,Smart Watch,2,3200,0.1,5760.0,False,Mobile App,Debit Card
+ORD11131,2026-09-27,CUST1002,Hyderabad,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Website,UPI
+ORD10718,2026-09-27,CUST1014,Pune,Home & Kitchen,Water Bottle,3,500,0.05,1425.0,False,Mobile App,Cash on Delivery
+ORD11389,2026-09-27,CUST1028,Chennai,Electronics,Bluetooth Speaker,2,2400,0.05,4560.0,False,Mobile App,Credit Card
+ORD11015,2026-09-27,CUST1360,Chennai,Beauty,Skincare Kit,1,1250,0.2,1000.0,False,Mobile App,Debit Card
+ORD10099,2026-09-28,CUST1051,Pune,Fashion,Backpack,2,1300,0.0,2600.0,False,Website,UPI
+ORD10498,2026-09-28,CUST1269,Mumbai,Electronics,Wireless Earbuds,1,1800,0.1,1620.0,False,Mobile App,UPI
+ORD10903,2026-09-29,CUST1199,Bengaluru,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Mobile App,UPI
+ORD11096,2026-09-30,CUST1335,Chennai,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Mobile App,Cash on Delivery
+ORD10175,2026-09-30,CUST1032,Kolkata,Electronics,Wireless Earbuds,2,1800,0.0,3600.0,False,Mobile App,UPI
+ORD11442,2026-09-30,CUST1359,Delhi,Home & Kitchen,Bedsheet Set,1,1100,0.0,0.0,True,Website,UPI
+ORD11753,2026-10-01,CUST1038,Bengaluru,Fashion,Sneakers,1,2100,0.15,1785.0,False,Mobile App,UPI
+ORD11412,2026-10-01,CUST1299,Mumbai,Electronics,Smart Watch,2,3200,0.05,6080.0,False,Mobile App,Cash on Delivery
+ORD10034,2026-10-02,CUST1244,Hyderabad,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Website,UPI
+ORD10133,2026-10-02,CUST1263,Pune,Electronics,Bluetooth Speaker,1,2400,0.1,2160.0,False,Website,Credit Card
+ORD10688,2026-10-02,CUST1286,Mumbai,Fashion,Backpack,1,1300,0.0,1300.0,False,Website,Credit Card
+ORD10145,2026-10-03,CUST1103,Hyderabad,Electronics,Wireless Earbuds,1,1800,0.0,0.0,True,Mobile App,Debit Card
+ORD10814,2026-10-05,CUST1400,Pune,Electronics,Bluetooth Speaker,3,2400,0.0,7200.0,False,Mobile App,UPI
+ORD11501,2026-10-06,CUST1187,Bengaluru,Fashion,Sneakers,1,2100,0.2,1680.0,False,Website,Cash on Delivery
+ORD11752,2026-10-07,CUST1330,Kolkata,Home & Kitchen,Bedsheet Set,3,1100,0.05,3135.0,False,Mobile App,UPI
+ORD10186,2026-10-07,CUST1276,Hyderabad,Electronics,Smart Watch,2,3200,0.0,6400.0,False,Store,Credit Card
+ORD10201,2026-10-07,CUST1433,Bengaluru,Electronics,Bluetooth Speaker,2,2400,0.15,4080.0,False,Store,UPI
+ORD11535,2026-10-07,CUST1308,Pune,Electronics,Wireless Earbuds,2,1800,0.05,3420.0,False,Mobile App,Credit Card
+ORD10950,2026-10-07,CUST1235,Pune,Beauty,Skincare Kit,2,1250,0.15,2125.0,False,Mobile App,Credit Card
+ORD10679,2026-10-07,CUST1067,Pune,Home & Kitchen,Bedsheet Set,3,1100,0.15,2805.0,False,Website,Credit Card
+ORD10165,2026-10-07,CUST1038,Hyderabad,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Mobile App,Cash on Delivery
+ORD10967,2026-10-08,CUST1280,Bengaluru,Electronics,Smart Watch,2,3200,0.05,6080.0,False,Store,UPI
+ORD11702,2026-10-08,CUST1132,Pune,Fashion,Sneakers,3,2100,0.05,5985.0,False,Store,UPI
+ORD11440,2026-10-08,CUST1267,Mumbai,Electronics,Smart Watch,1,3200,0.05,3040.0,False,Website,Credit Card
+ORD10777,2026-10-09,CUST1285,Pune,Beauty,Face Serum,1,650,0.1,585.0,False,Website,UPI
+ORD10981,2026-10-09,CUST1002,Bengaluru,Fashion,Backpack,1,1300,0.1,1170.0,False,Mobile App,UPI
+ORD11160,2026-10-10,CUST1081,Hyderabad,Home & Kitchen,Bedsheet Set,2,1100,0.0,2200.0,False,Website,Cash on Delivery
+ORD10274,2026-10-10,CUST1075,Kolkata,Electronics,Smart Watch,2,3200,0.1,5760.0,False,Website,Credit Card
+ORD10704,2026-10-10,CUST1289,Chennai,Home & Kitchen,Mixer Grinder,2,2800,0.1,0.0,True,Mobile App,UPI
+ORD10037,2026-10-10,CUST1311,Hyderabad,Electronics,Smart Watch,2,3200,0.0,6400.0,False,Store,Cash on Delivery
+ORD10938,2026-10-11,CUST1257,Delhi,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Website,Credit Card
+ORD11034,2026-10-11,CUST1370,Chennai,Sports,Cricket Kit,3,2600,0.0,7800.0,False,Mobile App,UPI
+ORD11636,2026-10-11,CUST1088,Delhi,Fashion,Sneakers,1,2100,0.1,1890.0,False,Website,UPI
+ORD10534,2026-10-12,CUST1013,Delhi,Home & Kitchen,Bedsheet Set,1,1100,0.15,935.0,False,Store,Credit Card
+ORD10208,2026-10-13,CUST1354,Pune,Beauty,Face Serum,1,650,0.0,650.0,False,Mobile App,UPI
+ORD11349,2026-10-13,CUST1377,Bengaluru,Sports,Dumbbells,2,1500,0.0,0.0,True,Store,Debit Card
+ORD11189,2026-10-13,CUST1040,Hyderabad,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Mobile App,Credit Card
+ORD10619,2026-10-15,CUST1296,Pune,Beauty,Hair Dryer,2,1700,0.15,2890.0,False,Website,Debit Card
+ORD11240,2026-10-15,CUST1132,Chennai,Fashion,Backpack,1,1300,0.0,1300.0,False,Website,Cash on Delivery
+ORD10268,2026-10-15,CUST1077,Mumbai,Beauty,Face Serum,2,650,0.15,1105.0,False,Mobile App,Debit Card
+ORD10926,2026-10-16,CUST1365,Hyderabad,Fashion,Sneakers,1,2100,0.05,1995.0,False,Store,Credit Card
+ORD11172,2026-10-16,CUST1065,Kolkata,Beauty,Skincare Kit,3,1250,0.0,3750.0,False,Mobile App,UPI
+ORD10834,2026-10-16,CUST1399,Delhi,Beauty,Face Serum,2,650,0.05,1235.0,False,Mobile App,UPI
+ORD10758,2026-10-17,CUST1396,Chennai,Home & Kitchen,Mixer Grinder,2,2800,0.15,4760.0,False,Website,UPI
+ORD11449,2026-10-17,CUST1365,Bengaluru,Sports,Dumbbells,2,1500,0.0,3000.0,False,Mobile App,UPI
+ORD11322,2026-10-17,CUST1177,Chennai,Sports,Yoga Mat,1,750,0.05,712.5,False,Store,Debit Card
+ORD10144,2026-10-17,CUST1100,Kolkata,Fashion,Sneakers,2,2100,0.15,3570.0,False,Website,Cash on Delivery
+ORD10832,2026-10-18,CUST1226,Mumbai,Fashion,Backpack,2,1300,0.2,2080.0,False,Mobile App,UPI
+ORD10246,2026-10-18,CUST1319,Hyderabad,Fashion,Sneakers,1,2100,0.0,2100.0,False,Mobile App,Debit Card
+ORD11150,2026-10-18,CUST1127,Bengaluru,Fashion,Sneakers,1,2100,0.0,2100.0,False,Website,Credit Card
+ORD11461,2026-10-18,CUST1154,Delhi,Fashion,Sneakers,3,2100,0.2,5040.0,False,Website,UPI
+ORD11606,2026-10-18,CUST1214,Mumbai,Fashion,Sneakers,3,2100,0.0,6300.0,False,Mobile App,Debit Card
+ORD10955,2026-10-19,CUST1354,Kolkata,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Mobile App,UPI
+ORD10132,2026-10-19,CUST1345,Hyderabad,Fashion,Backpack,2,1300,0.0,2600.0,False,Website,Debit Card
+ORD10223,2026-10-19,CUST1190,Delhi,Fashion,Backpack,1,1300,0.05,1235.0,False,Website,UPI
+ORD11118,2026-10-20,CUST1063,Hyderabad,Electronics,Wireless Earbuds,1,1800,0.2,1440.0,False,Website,Debit Card
+ORD10006,2026-10-20,CUST1196,Delhi,Beauty,Hair Dryer,2,1700,0.0,3400.0,False,Mobile App,UPI
+ORD11233,2026-10-21,CUST1263,Mumbai,Home & Kitchen,Water Bottle,1,500,0.05,475.0,False,Website,Cash on Delivery
+ORD10106,2026-10-21,CUST1348,Kolkata,Beauty,Face Serum,1,650,0.05,617.5,False,Mobile App,Debit Card
+ORD11236,2026-10-21,CUST1270,Kolkata,Electronics,Wireless Earbuds,2,1800,0.0,3600.0,False,Mobile App,Debit Card
+ORD11361,2026-10-22,CUST1399,Bengaluru,Beauty,Face Serum,2,650,0.15,1105.0,False,Mobile App,Debit Card
+ORD11186,2026-10-23,CUST1439,Bengaluru,Fashion,Backpack,4,1300,0.1,4680.0,False,Mobile App,Credit Card
+ORD11519,2026-10-24,CUST1091,Mumbai,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Website,Cash on Delivery
+ORD11634,2026-10-24,CUST1077,Pune,Electronics,Smart Watch,2,3200,0.15,0.0,True,Mobile App,UPI
+ORD10317,2026-10-25,CUST1237,Hyderabad,Home & Kitchen,Bedsheet Set,2,1100,0.1,1980.0,False,Store,Credit Card
+ORD10216,2026-10-25,CUST1214,Hyderabad,Electronics,Wireless Earbuds,2,1800,0.1,3240.0,False,Website,Cash on Delivery
+ORD10767,2026-10-25,CUST1133,Bengaluru,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Website,UPI
+ORD11739,2026-10-26,CUST1342,Chennai,Sports,Yoga Mat,1,750,0.05,712.5,False,Mobile App,UPI
+ORD11415,2026-10-27,CUST1003,Hyderabad,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Mobile App,UPI
+ORD11786,2026-10-28,CUST1437,Bengaluru,Electronics,Smart Watch,2,3200,0.1,5760.0,False,Mobile App,UPI
+ORD11067,2026-10-28,CUST1439,Kolkata,Fashion,Backpack,2,1300,0.0,2600.0,False,Mobile App,UPI
+ORD11662,2026-10-28,CUST1121,Bengaluru,Sports,Cricket Kit,2,2600,0.05,4940.0,False,Website,UPI
+ORD10906,2026-10-29,CUST1316,Kolkata,Fashion,Sneakers,2,2100,0.15,3570.0,False,Store,UPI
+ORD11552,2026-10-29,CUST1422,Kolkata,Home & Kitchen,Water Bottle,2,500,0.15,850.0,False,Mobile App,Cash on Delivery
+ORD10553,2026-10-30,CUST1290,Bengaluru,Electronics,Smart Watch,1,3200,0.05,3040.0,False,Mobile App,UPI
+ORD11426,2026-11-01,CUST1420,Chennai,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Mobile App,UPI
+ORD10465,2026-11-01,CUST1185,Delhi,Beauty,Skincare Kit,3,1250,0.15,3187.5,False,Store,Credit Card
+ORD10844,2026-11-02,CUST1051,Pune,Electronics,Wireless Earbuds,2,1800,0.05,3420.0,False,Website,UPI
+ORD10869,2026-11-03,CUST1377,Kolkata,Beauty,Hair Dryer,2,1700,0.1,3060.0,False,Mobile App,Cash on Delivery
+ORD11162,2026-11-03,CUST1038,Hyderabad,Electronics,Smart Watch,1,3200,0.15,2720.0,False,Website,UPI
+ORD11350,2026-11-03,CUST1088,Chennai,Sports,Cricket Kit,1,2600,0.1,2340.0,False,Store,Cash on Delivery
+ORD11475,2026-11-03,CUST1051,Chennai,Electronics,Smart Watch,2,3200,0.1,5760.0,False,Website,UPI
+ORD10087,2026-11-04,CUST1253,Chennai,Home & Kitchen,Bedsheet Set,1,1100,0.15,935.0,False,Store,Credit Card
+ORD11797,2026-11-04,CUST1286,Hyderabad,Sports,Dumbbells,2,1500,0.0,3000.0,False,Website,Credit Card
+ORD11256,2026-11-04,CUST1312,Mumbai,Home & Kitchen,Mixer Grinder,2,2800,0.1,5040.0,False,Mobile App,Credit Card
+ORD10158,2026-11-04,CUST1095,Chennai,Beauty,Skincare Kit,1,1250,0.2,0.0,True,Website,Cash on Delivery
+ORD11704,2026-11-04,CUST1240,Mumbai,Home & Kitchen,Mixer Grinder,2,2800,0.0,5600.0,False,Website,Cash on Delivery
+ORD10712,2026-11-05,CUST1245,Delhi,Sports,Dumbbells,1,1500,0.0,1500.0,False,Mobile App,UPI
+ORD10022,2026-11-05,CUST1447,Kolkata,Sports,Yoga Mat,1,750,0.05,712.5,False,Website,UPI
+ORD10780,2026-11-05,CUST1372,Pune,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Store,Credit Card
+ORD11616,2026-11-06,CUST1199,Hyderabad,Sports,Cricket Kit,1,2600,0.0,2600.0,False,Mobile App,UPI
+ORD11257,2026-11-06,CUST1366,Chennai,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Store,UPI
+ORD11745,2026-11-06,CUST1102,Chennai,Beauty,Skincare Kit,4,1250,0.1,4500.0,False,Mobile App,UPI
+ORD10632,2026-11-07,CUST1348,Hyderabad,Sports,Yoga Mat,1,750,0.05,712.5,False,Store,UPI
+ORD10039,2026-11-07,CUST1028,Hyderabad,Fashion,Backpack,1,1300,0.1,1170.0,False,Mobile App,UPI
+ORD10781,2026-11-07,CUST1228,Hyderabad,Electronics,Smart Watch,1,3200,0.15,2720.0,False,Store,Cash on Delivery
+ORD10976,2026-11-08,CUST1337,Pune,Beauty,Face Serum,1,650,0.05,617.5,False,Mobile App,UPI
+ORD10439,2026-11-08,CUST1209,Bengaluru,Home & Kitchen,Bedsheet Set,1,1100,0.15,935.0,False,Store,Debit Card
+ORD10846,2026-11-08,CUST1363,Pune,Home & Kitchen,Mixer Grinder,3,2800,0.1,7560.0,False,Store,Credit Card
+ORD10536,2026-11-08,CUST1421,Bengaluru,Fashion,Casual Shirt,2,900,0.0,1800.0,False,Store,UPI
+ORD10861,2026-11-08,CUST1329,Kolkata,Home & Kitchen,Mixer Grinder,1,2800,0.15,2380.0,False,Mobile App,UPI
+ORD10027,2026-11-09,CUST1389,Delhi,Home & Kitchen,Mixer Grinder,2,2800,0.1,5040.0,False,Mobile App,Debit Card
+ORD10772,2026-11-09,CUST1354,Chennai,Home & Kitchen,Water Bottle,4,500,0.05,1900.0,False,Mobile App,Cash on Delivery
+ORD11799,2026-11-10,CUST1385,Hyderabad,Home & Kitchen,Mixer Grinder,1,2800,0.05,2660.0,False,Mobile App,Credit Card
+ORD11041,2026-11-10,CUST1341,Bengaluru,Home & Kitchen,Mixer Grinder,1,2800,0.2,2240.0,False,Mobile App,Credit Card
+ORD10575,2026-11-10,CUST1097,Bengaluru,Electronics,Bluetooth Speaker,1,2400,0.2,1920.0,False,Website,UPI
+ORD11617,2026-11-10,CUST1306,Delhi,Home & Kitchen,Mixer Grinder,1,2800,0.1,2520.0,False,Store,UPI
+ORD11701,2026-11-10,CUST1352,Pune,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Website,Cash on Delivery
+ORD10078,2026-11-10,CUST1434,Mumbai,Fashion,Backpack,1,1300,0.0,1300.0,False,Store,Credit Card
+ORD11364,2026-11-10,CUST1426,Kolkata,Electronics,Wireless Earbuds,2,1800,0.0,3600.0,False,Mobile App,Credit Card
+ORD11570,2026-11-11,CUST1144,Chennai,Home & Kitchen,Water Bottle,3,500,0.05,1425.0,False,Mobile App,UPI
+ORD11566,2026-11-12,CUST1002,Bengaluru,Home & Kitchen,Water Bottle,3,500,0.0,1500.0,False,Mobile App,UPI
+ORD11304,2026-11-12,CUST1410,Pune,Fashion,Sneakers,1,2100,0.15,1785.0,False,Website,Credit Card
+ORD10705,2026-11-12,CUST1049,Pune,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Website,Credit Card
+ORD10354,2026-11-12,CUST1235,Delhi,Beauty,Skincare Kit,1,1250,0.0,1250.0,False,Website,Credit Card
+ORD10665,2026-11-12,CUST1036,Kolkata,Home & Kitchen,Water Bottle,1,500,0.05,0.0,True,Mobile App,UPI
+ORD11010,2026-11-12,CUST1363,Bengaluru,Fashion,Casual Shirt,4,900,0.05,0.0,True,Store,Cash on Delivery
+ORD10104,2026-11-14,CUST1378,Bengaluru,Electronics,Bluetooth Speaker,2,2400,0.0,4800.0,False,Mobile App,Credit Card
+ORD10532,2026-11-14,CUST1207,Mumbai,Beauty,Face Serum,1,650,0.0,650.0,False,Store,UPI
+ORD11651,2026-11-14,CUST1151,Chennai,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Mobile App,Cash on Delivery
+ORD10957,2026-11-15,CUST1440,Hyderabad,Beauty,Face Serum,2,650,0.0,1300.0,False,Website,Debit Card
+ORD10646,2026-11-15,CUST1139,Delhi,Sports,Dumbbells,1,1500,0.05,1425.0,False,Mobile App,Debit Card
+ORD11368,2026-11-16,CUST1120,Kolkata,Home & Kitchen,Bedsheet Set,1,1100,0.15,935.0,False,Mobile App,Credit Card
+ORD10604,2026-11-17,CUST1353,Kolkata,Fashion,Sneakers,1,2100,0.05,1995.0,False,Mobile App,UPI
+ORD11554,2026-11-17,CUST1270,Mumbai,Electronics,Wireless Earbuds,2,1800,0.15,3060.0,False,Website,Cash on Delivery
+ORD11438,2026-11-17,CUST1322,Mumbai,Sports,Yoga Mat,1,750,0.05,712.5,False,Mobile App,Credit Card
+ORD10645,2026-11-18,CUST1238,Pune,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Mobile App,UPI
+ORD10701,2026-11-18,CUST1194,Mumbai,Electronics,Smart Watch,3,3200,0.15,8160.0,False,Website,Credit Card
+ORD10939,2026-11-19,CUST1014,Pune,Beauty,Hair Dryer,4,1700,0.15,5780.0,False,Mobile App,Credit Card
+ORD11615,2026-11-19,CUST1269,Delhi,Sports,Yoga Mat,1,750,0.2,600.0,False,Website,Credit Card
+ORD10088,2026-11-19,CUST1135,Chennai,Home & Kitchen,Bedsheet Set,2,1100,0.0,2200.0,False,Website,Cash on Delivery
+ORD10092,2026-11-20,CUST1287,Chennai,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Website,Debit Card
+ORD10211,2026-11-20,CUST1445,Bengaluru,Beauty,Skincare Kit,2,1250,0.0,2500.0,False,Mobile App,Credit Card
+ORD11667,2026-11-20,CUST1134,Chennai,Home & Kitchen,Mixer Grinder,1,2800,0.05,2660.0,False,Mobile App,UPI
+ORD11668,2026-11-20,CUST1135,Hyderabad,Sports,Yoga Mat,2,750,0.0,1500.0,False,Website,UPI
+ORD10800,2026-11-20,CUST1209,Bengaluru,Electronics,Wireless Earbuds,2,1800,0.1,3240.0,False,Mobile App,Debit Card
+ORD10791,2026-11-20,CUST1169,Bengaluru,Fashion,Casual Shirt,3,900,0.0,2700.0,False,Store,Credit Card
+ORD10783,2026-11-21,CUST1203,Hyderabad,Electronics,Smart Watch,1,3200,0.0,3200.0,False,Website,Debit Card
+ORD11329,2026-11-21,CUST1278,Pune,Home & Kitchen,Water Bottle,1,500,0.0,500.0,False,Website,UPI
+ORD11709,2026-11-21,CUST1020,Pune,Fashion,Backpack,1,1300,0.15,1105.0,False,Store,Cash on Delivery
+ORD10954,2026-11-21,CUST1172,Delhi,Electronics,Smart Watch,3,3200,0.15,0.0,True,Mobile App,Debit Card
+ORD11465,2026-11-21,CUST1210,Delhi,Fashion,Casual Shirt,2,900,0.15,1530.0,False,Mobile App,Cash on Delivery
+ORD11249,2026-11-22,CUST1252,Chennai,Sports,Cricket Kit,2,2600,0.15,4420.0,False,Website,UPI
+ORD11463,2026-11-23,CUST1286,Delhi,Home & Kitchen,Bedsheet Set,2,1100,0.15,1870.0,False,Website,Credit Card
+ORD11199,2026-11-23,CUST1450,Hyderabad,Beauty,Skincare Kit,1,1250,0.05,1187.5,False,Mobile App,UPI
+ORD10616,2026-11-23,CUST1086,Chennai,Electronics,Smart Watch,1,3200,0.15,2720.0,False,Website,Credit Card
+ORD11489,2026-11-23,CUST1001,Pune,Beauty,Face Serum,2,650,0.15,1105.0,False,Store,Cash on Delivery
+ORD11730,2026-11-23,CUST1328,Chennai,Beauty,Hair Dryer,2,1700,0.15,2890.0,False,Mobile App,Credit Card
+ORD11612,2026-11-23,CUST1008,Hyderabad,Fashion,Backpack,2,1300,0.15,2210.0,False,Mobile App,Credit Card
+ORD10478,2026-11-24,CUST1188,Pune,Fashion,Sneakers,2,2100,0.15,3570.0,False,Mobile App,UPI
+ORD10753,2026-11-24,CUST1233,Kolkata,Beauty,Face Serum,2,650,0.2,1040.0,False,Website,Cash on Delivery
+ORD11277,2026-11-24,CUST1008,Mumbai,Fashion,Casual Shirt,1,900,0.05,0.0,True,Mobile App,Credit Card
+ORD10734,2026-11-24,CUST1097,Bengaluru,Fashion,Backpack,2,1300,0.1,2340.0,False,Mobile App,UPI
+ORD11253,2026-11-24,CUST1423,Bengaluru,Beauty,Hair Dryer,1,1700,0.1,1530.0,False,Website,Cash on Delivery
+ORD10707,2026-11-24,CUST1086,Chennai,Electronics,Smart Watch,3,3200,0.05,9120.0,False,Website,UPI
+ORD10010,2026-11-25,CUST1196,Pune,Electronics,Bluetooth Speaker,1,2400,0.0,2400.0,False,Mobile App,Debit Card
+ORD11104,2026-11-25,CUST1326,Kolkata,Sports,Dumbbells,2,1500,0.2,2400.0,False,Website,Credit Card
+ORD10585,2026-11-25,CUST1184,Hyderabad,Fashion,Casual Shirt,2,900,0.0,1800.0,False,Website,Cash on Delivery
+ORD10313,2026-11-25,CUST1283,Pune,Electronics,Smart Watch,2,3200,0.05,0.0,True,Store,Debit Card
+ORD11758,2026-11-25,CUST1419,Bengaluru,Fashion,Sneakers,1,2100,0.0,2100.0,False,Mobile App,UPI
+ORD10896,2026-11-25,CUST1028,Chennai,Fashion,Sneakers,1,2100,0.15,1785.0,False,Mobile App,UPI
+ORD11413,2026-11-25,CUST1201,Kolkata,Sports,Dumbbells,2,1500,0.1,2700.0,False,Store,Debit Card
+ORD10651,2026-11-26,CUST1289,Hyderabad,Electronics,Wireless Earbuds,1,1800,0.05,1710.0,False,Website,Cash on Delivery
+ORD11599,2026-11-26,CUST1015,Bengaluru,Fashion,Sneakers,2,2100,0.1,3780.0,False,Mobile App,UPI
+ORD10525,2026-11-27,CUST1044,Kolkata,Beauty,Hair Dryer,1,1700,0.05,1615.0,False,Website,UPI
+ORD11303,2026-11-27,CUST1298,Bengaluru,Electronics,Smart Watch,1,3200,0.1,2880.0,False,Mobile App,UPI
+ORD11624,2026-11-27,CUST1333,Bengaluru,Home & Kitchen,Water Bottle,3,500,0.0,1500.0,False,Mobile App,Credit Card
+ORD11001,2026-11-28,CUST1010,Pune,Sports,Cricket Kit,1,2600,0.0,2600.0,False,Mobile App,Debit Card
+ORD10011,2026-11-28,CUST1048,Hyderabad,Fashion,Sneakers,2,2100,0.0,0.0,True,Mobile App,Credit Card
+ORD10563,2026-11-28,CUST1303,Mumbai,Home & Kitchen,Water Bottle,3,500,0.1,0.0,True,Mobile App,Credit Card
+ORD11281,2026-11-28,CUST1254,Delhi,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Website,UPI
+ORD10874,2026-11-28,CUST1257,Hyderabad,Home & Kitchen,Mixer Grinder,2,2800,0.0,0.0,True,Website,UPI
+ORD10658,2026-11-28,CUST1149,Pune,Fashion,Sneakers,1,2100,0.0,2100.0,False,Website,Cash on Delivery
+ORD10026,2026-11-29,CUST1079,Bengaluru,Sports,Dumbbells,1,1500,0.0,0.0,True,Website,Debit Card
+ORD11640,2026-11-29,CUST1054,Kolkata,Electronics,Wireless Earbuds,1,1800,0.15,1530.0,False,Mobile App,Credit Card
+ORD10074,2026-11-29,CUST1117,Hyderabad,Home & Kitchen,Bedsheet Set,1,1100,0.0,1100.0,False,Store,Credit Card
+ORD11345,2026-11-29,CUST1325,Mumbai,Electronics,Bluetooth Speaker,2,2400,0.05,4560.0,False,Store,Cash on Delivery
+ORD11302,2026-11-30,CUST1307,Mumbai,Fashion,Sneakers,1,2100,0.0,2100.0,False,Website,Cash on Delivery
+ORD10229,2026-11-30,CUST1151,Mumbai,Electronics,Bluetooth Speaker,1,2400,0.05,2280.0,False,Mobile App,Cash on Delivery
+ORD10985,2026-11-30,CUST1023,Delhi,Electronics,Wireless Earbuds,1,1800,0.0,1800.0,False,Store,Cash on Delivery
